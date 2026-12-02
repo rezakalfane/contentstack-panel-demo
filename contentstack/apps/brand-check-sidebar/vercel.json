@@ -1,0 +1,10 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "Content-Security-Policy", "value": "frame-ancestors 'self' https://*.contentstack.com https://*.contentstack.io https://*.contentstackapps.com" }
+    ] }
+  ]
+}

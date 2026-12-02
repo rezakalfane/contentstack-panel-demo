@@ -1,0 +1,62 @@
+[
+  {
+    "key": "harvest-table-2026",
+    "fields": {
+      "title": "The Harvest Table",
+      "slug": "harvest-table-2026",
+      "kicker": "THE HARVEST TABLE / 2026",
+      "summary": "Single-origin pantry staples from independent European producers.",
+      "cta": {
+        "label": "Explore Collection",
+        "href": "#collections",
+        "style": "primary"
+      },
+      "collections": [
+        {
+          "$ref": "collection:everyday-pantry"
+        },
+        {
+          "$ref": "collection:table-and-gifting"
+        }
+      ],
+      "products": [
+        {
+          "$ref": "product:early-harvest-olive-oil"
+        },
+        {
+          "$ref": "product:piedmont-hazelnut-praline"
+        },
+        {
+          "$ref": "product:bergamot-sparkling-tea"
+        },
+        {
+          "$ref": "product:harvest-tasting-box"
+        }
+      ],
+      "stories": [
+        {
+          "$ref": "story:meet-the-harvest-growers"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "La table des récoltes",
+        "kicker": "LA TABLE DES RÉCOLTES / 2026",
+        "summary": "Épicerie d'origine unique issue de producteurs européens indépendants.",
+        "cta": {
+          "label": "Découvrir"
+        }
+      },
+      "de-de": {
+        "title": "Die Erntetafel",
+        "kicker": "DIE ERNTETAFEL / 2026",
+        "summary": "Sortenreine Vorratsküche von unabhängigen europäischen Erzeugern.",
+        "cta": {
+          "label": "Entdecken"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

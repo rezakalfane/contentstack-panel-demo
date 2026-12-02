@@ -1,0 +1,64 @@
+{
+  "global_field": {
+    "title": "SEO",
+    "uid": "seo",
+    "description": "Meta tags and AI-discoverability summary",
+    "schema": [
+      {
+        "data_type": "text",
+        "display_name": "Meta title",
+        "uid": "meta_title",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Meta description",
+        "uid": "meta_description",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "AI summary (used in llms.txt)",
+        "uid": "ai_summary",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "file",
+        "display_name": "Social image",
+        "uid": "og_image",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "field_metadata": {
+          "description": "",
+          "rich_text_type": "standard",
+          "image": true
+        },
+        "extensions": []
+      }
+    ]
+  }
+}

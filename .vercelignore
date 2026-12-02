@@ -1,0 +1,15 @@
+# Brand storefront deployments (Vercel): upload only the workspace apps and the shared package.
+# Everything else (Launchpad site, scripts, docs, image packs, backups, logs, env files) stays on this machine.
+*
+!apps
+!apps/**
+!packages
+!packages/**
+!package.json
+!package-lock.json
+**/node_modules
+**/.next
+**/.env*
+**/.vercel
+**/*.tsbuildinfo
+**/logs

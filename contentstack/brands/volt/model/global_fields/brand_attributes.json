@@ -1,0 +1,396 @@
+{
+  "global_field": {
+    "title": "Brand attributes",
+    "uid": "brand_attributes",
+    "description": "VOLT typed technical specifications (data only, no compatibility engine)",
+    "schema": [
+      {
+        "data_type": "text",
+        "display_name": "Component category",
+        "uid": "component_category",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "cpu"
+            },
+            {
+              "value": "gpu"
+            },
+            {
+              "value": "motherboard"
+            },
+            {
+              "value": "memory"
+            },
+            {
+              "value": "storage"
+            },
+            {
+              "value": "peripheral"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Manufacturer",
+        "uid": "manufacturer",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "CPU socket",
+        "uid": "cpu_socket",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Chipset",
+        "uid": "chipset",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Memory type",
+        "uid": "memory_type",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "DDR4"
+            },
+            {
+              "value": "DDR5"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "number",
+        "display_name": "Memory capacity (GB)",
+        "uid": "memory_capacity_gb",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "number",
+        "display_name": "Memory speed (MT/s)",
+        "uid": "memory_speed_mts",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Form factor",
+        "uid": "form_factor",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "ATX"
+            },
+            {
+              "value": "Micro-ATX"
+            },
+            {
+              "value": "Mini-ITX"
+            },
+            {
+              "value": "E-ATX"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "number",
+        "display_name": "GPU length (mm)",
+        "uid": "gpu_length_mm",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "number",
+        "display_name": "GPU memory (GB)",
+        "uid": "gpu_memory_gb",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Storage interface",
+        "uid": "storage_interface",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "NVMe"
+            },
+            {
+              "value": "SATA"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "number",
+        "display_name": "Storage capacity (GB)",
+        "uid": "storage_capacity_gb",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "number",
+        "display_name": "TDP (W)",
+        "uid": "tdp_w",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Power connectors",
+        "uid": "power_connectors",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "group",
+        "display_name": "Specification groups",
+        "uid": "spec_groups",
+        "schema": [
+          {
+            "data_type": "text",
+            "display_name": "Group label",
+            "uid": "label",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "group",
+            "display_name": "Rows",
+            "uid": "rows",
+            "schema": [
+              {
+                "data_type": "text",
+                "display_name": "Key",
+                "uid": "key",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false,
+                "non_localizable": true
+              },
+              {
+                "data_type": "text",
+                "display_name": "Label",
+                "uid": "label",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "text",
+                "display_name": "Value (text)",
+                "uid": "value_text",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "number",
+                "display_name": "Value (number)",
+                "uid": "value_number",
+                "mandatory": false,
+                "unique": false,
+                "multiple": false,
+                "non_localizable": true,
+                "field_metadata": {
+                  "description": "",
+                  "default_value": ""
+                }
+              },
+              {
+                "data_type": "text",
+                "display_name": "Unit",
+                "uid": "unit",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false,
+                "non_localizable": true
+              },
+              {
+                "data_type": "boolean",
+                "display_name": "Comparable",
+                "uid": "comparable",
+                "mandatory": false,
+                "unique": false,
+                "multiple": false,
+                "field_metadata": {
+                  "description": "",
+                  "default_value": false
+                },
+                "non_localizable": true
+              }
+            ],
+            "multiple": true,
+            "mandatory": false,
+            "unique": false,
+            "field_metadata": {
+              "description": "",
+              "instruction": ""
+            }
+          }
+        ],
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "instruction": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Compatibility notes",
+        "uid": "compatibility_notes",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+/* Contentstack-style palette (contentstack.com): ink, off-white, amethyst, blue, mint */
+@theme {
+  --color-ink: #1a1919;
+  --color-paper: #f5f5f4;
+  --color-line: #e1e0e0;
+  --color-ameth: #ac75ff;
+  --color-ameth-light: #d2b7f9;
+  --color-ameth-subtle: #eae3f6;
+  --color-ameth-dark: #30283c;
+  --color-ameth-shade: #654a8c;
+  --color-sky: #899cfa;
+  --color-mint: #b0f7ba;
+  --color-cement: #637492;
+  /* Contentstack Venus Design System tokens (for product/tool surfaces: Inspector, Ask AI, Solution Builder, dropdowns) */
+  --color-venus-bg: #f7f9fc;
+  --color-venus-surface: #ffffff;
+  --color-venus-subtle: #f4f6fa;
+  --color-venus-border: #dde3ee;
+  --color-venus-ink: #222222;
+  --color-venus-muted: #647696;
+  --color-venus-primary: #6c5ce7;
+  --color-venus-primary-hover: #5a4ad1;
+  --color-venus-tint: #f5f3ff;
+  --color-venus-tint-border: #c7bff7;
+  --color-venus-success-bg: #ebf9f2;
+  --color-venus-success-fg: #0d7a4d;
+  --color-venus-success-bd: #bfead6;
+  --font-display: var(--font-inter-tight), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.05;
+}
+
+.prose-md p + p {
+  margin-top: 0.75rem;
+}
+
+/* Experience Inspector "Contentstack edit hints" toggle (demo mode only; set by ExperienceInspector on <html>; off by
+   default in presentation mode).
+   The inspector never mounts inside Live Preview / the Visual Editor (live_preview requests), so these rules can only
+   apply on the visitor site: they hide the Live Preview SDK's visitor-site affordances (Start Editing link, hover
+   "Edit" tooltip and hover outline) without changing the SDK configuration. Keyboard focus outlines are kept. */
+html[data-inspector-edit-hints="off"] .visual-builder__start-editing-btn,
+html[data-inspector-edit-hints="off"] #cslp-tooltip {
+  display: none !important;
+}
+html[data-inspector-edit-hints="off"] [data-cslp]:not(:focus-visible) {
+  outline: none !important;
+}
+/* Presentation mode: the inspector carries the analytics on/off control, so the floating site pill (which overlaps
+   page content) is hidden. The first-visit consent banner is unaffected. */
+html[data-inspector-presentation="on"] [data-consent-toggle] {
+  display: none !important;
+}
+
+/* Agentic RAG assistant: while its panel is open on desktop, keep the demo inspector's button clear of it. */
+@media (min-width: 768px) {
+  html[data-assistant-open="true"] button[aria-controls="experience-inspector"] {
+    right: calc(var(--assistant-w, 460px) + 1rem);
+    top: 10rem;
+  }
+}
+
+/* Hero banner: a soft violet-tinted dark fading to ink toward the bottom right (contentstack.com style). */
+.hero-gradient {
+  background-image: linear-gradient(155deg, #2e2b3b 0%, #26242e 35%, #1d1c20 65%, #1a1919 100%);
+}
+
+/* Solution Builder report: print only the document, never the site chrome. */
+@page { size: A4; margin: 14mm 12mm; }
+@media print {
+  html, body { background: #fff !important; }
+  body * { visibility: hidden; }
+  .sb-print-root, .sb-print-root * { visibility: visible; }
+  .sb-print-root { position: absolute; left: 0; top: 0; width: 100%; max-width: none; padding: 0; }
+  .sb-noprint { display: none !important; }
+  .sb-print-root, .sb-print-root * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sb-cover { page-break-after: always; padding-top: 8vh; }
+  .sb-report section { page-break-before: always; }
+  .sb-keep, .sb-figure, .sb-table tr { break-inside: avoid; }
+  .sb-h2, .sb-h3 { break-after: avoid; }
+  .sb-toc-page { page-break-after: always; margin: 0; }
+  .sb-toc a { color: inherit; text-decoration: none; }
+  thead { display: table-header-group; }
+}

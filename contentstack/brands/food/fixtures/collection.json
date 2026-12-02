@@ -1,0 +1,86 @@
+[
+  {
+    "key": "everyday-pantry",
+    "fields": {
+      "title": "Everyday Pantry",
+      "slug": "everyday-pantry",
+      "kind": "category",
+      "image": {
+        "alt": "Everyday Pantry",
+        "licence": "generated",
+        "credit": "TERROIR template fixture"
+      },
+      "products": [
+        {
+          "$ref": "product:early-harvest-olive-oil"
+        },
+        {
+          "$ref": "product:piedmont-hazelnut-praline"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "pantry"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Garde-manger du quotidien",
+        "image": {
+          "alt": "Garde-manger du quotidien"
+        }
+      },
+      "de-de": {
+        "title": "Alltags-Vorratsküche",
+        "image": {
+          "alt": "Alltags-Vorratsküche"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "table-and-gifting",
+    "fields": {
+      "title": "Table & Gifting",
+      "slug": "table-and-gifting",
+      "kind": "category",
+      "image": {
+        "alt": "Table & Gifting",
+        "licence": "generated",
+        "credit": "TERROIR template fixture"
+      },
+      "products": [
+        {
+          "$ref": "product:bergamot-sparkling-tea"
+        },
+        {
+          "$ref": "product:harvest-tasting-box"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "gifts"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Table & coffrets",
+        "image": {
+          "alt": "Table & coffrets"
+        }
+      },
+      "de-de": {
+        "title": "Tafel & Geschenke",
+        "image": {
+          "alt": "Tafel & Geschenke"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

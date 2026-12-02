@@ -1,0 +1,263 @@
+[
+  {
+    "key": "cashmere-ribbed-knit",
+    "fields": {
+      "title": "Cashmere Ribbed Knit",
+      "slug": "cashmere-ribbed-knit",
+      "price_amount": 189,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Cashmere Ribbed Knit",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "clothing"
+        }
+      ],
+      "brand_attributes": {
+        "garment_type": "knitwear",
+        "materials": [
+          "Cashmere"
+        ],
+        "season": "Autumn"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Pull côtelé en cachemire",
+        "image": {
+          "alt": "Pull côtelé en cachemire"
+        },
+        "brand_attributes": {
+          "materials": [
+            "Cachemire"
+          ],
+          "season": "Automne"
+        }
+      },
+      "de-de": {
+        "title": "Gerippter Kaschmirpullover",
+        "image": {
+          "alt": "Gerippter Kaschmirpullover"
+        },
+        "brand_attributes": {
+          "materials": [
+            "Kaschmir"
+          ],
+          "season": "Herbst"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "atelier-leather-bag",
+    "fields": {
+      "title": "Atelier Leather Bag",
+      "slug": "atelier-leather-bag",
+      "price_amount": 320,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Atelier Leather Bag",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "accessories"
+        }
+      ],
+      "brand_attributes": {
+        "garment_type": "bag",
+        "materials": [
+          "Leather"
+        ],
+        "season": "Autumn"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Sac en cuir Atelier",
+        "image": {
+          "alt": "Sac en cuir Atelier"
+        },
+        "brand_attributes": {
+          "materials": [
+            "Cuir"
+          ],
+          "season": "Automne"
+        }
+      },
+      "de-de": {
+        "title": "Atelier-Ledertasche",
+        "image": {
+          "alt": "Atelier-Ledertasche"
+        },
+        "brand_attributes": {
+          "materials": [
+            "Leder"
+          ],
+          "season": "Herbst"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "tailored-wool-coat",
+    "fields": {
+      "title": "Tailored Wool Coat",
+      "slug": "tailored-wool-coat",
+      "price_amount": 450,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Tailored Wool Coat",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "clothing"
+        }
+      ],
+      "brand_attributes": {
+        "garment_type": "outerwear",
+        "materials": [
+          "Wool"
+        ],
+        "season": "Autumn"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Manteau en laine sur mesure",
+        "image": {
+          "alt": "Manteau en laine sur mesure"
+        },
+        "brand_attributes": {
+          "materials": [
+            "Laine"
+          ],
+          "season": "Automne"
+        }
+      },
+      "de-de": {
+        "title": "Maßgeschneiderter Wollmantel",
+        "image": {
+          "alt": "Maßgeschneiderter Wollmantel"
+        },
+        "brand_attributes": {
+          "materials": [
+            "Wolle"
+          ],
+          "season": "Herbst"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "silk-signature-scarf",
+    "fields": {
+      "title": "Silk Signature Scarf",
+      "slug": "silk-signature-scarf",
+      "price_amount": 120,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Silk Signature Scarf",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "accessories"
+        }
+      ],
+      "brand_attributes": {
+        "garment_type": "scarf",
+        "materials": [
+          "Silk"
+        ],
+        "season": "Autumn"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Foulard en soie signature",
+        "image": {
+          "alt": "Foulard en soie signature"
+        },
+        "brand_attributes": {
+          "materials": [
+            "Soie"
+          ],
+          "season": "Automne"
+        }
+      },
+      "de-de": {
+        "title": "Signature-Seidenschal",
+        "image": {
+          "alt": "Signature-Seidenschal"
+        },
+        "brand_attributes": {
+          "materials": [
+            "Seide"
+          ],
+          "season": "Herbst"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "signature-knitwear",
+    "fields": {
+      "title": "Signature Knitwear",
+      "slug": "signature-knitwear",
+      "price_amount": 245,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Signature Knitwear",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "clothing"
+        }
+      ],
+      "brand_attributes": {
+        "garment_type": "knitwear",
+        "season": "Autumn"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Maille signature",
+        "image": {
+          "alt": "Maille signature"
+        },
+        "brand_attributes": {
+          "season": "Automne"
+        }
+      },
+      "de-de": {
+        "title": "Signature-Strickware",
+        "image": {
+          "alt": "Signature-Strickware"
+        },
+        "brand_attributes": {
+          "season": "Herbst"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

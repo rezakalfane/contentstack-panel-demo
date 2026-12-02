@@ -1,0 +1,161 @@
+{
+  "global_field": {
+    "title": "Brand attributes",
+    "uid": "brand_attributes",
+    "description": "MAISON fashion attributes: garment type, materials, season. Sizes live in product.variants",
+    "schema": [
+      {
+        "data_type": "text",
+        "display_name": "Garment type",
+        "uid": "garment_type",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "knitwear"
+            },
+            {
+              "value": "outerwear"
+            },
+            {
+              "value": "tops"
+            },
+            {
+              "value": "bottoms"
+            },
+            {
+              "value": "dresses"
+            },
+            {
+              "value": "bag"
+            },
+            {
+              "value": "scarf"
+            },
+            {
+              "value": "other"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Materials",
+        "uid": "materials",
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "instruction": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Composition",
+        "uid": "composition",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Fit",
+        "uid": "fit",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Care",
+        "uid": "care",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Made in",
+        "uid": "made_in",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Season",
+        "uid": "season",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Colorways",
+        "uid": "colorways",
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "instruction": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Style tags",
+        "uid": "style_tags",
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "instruction": ""
+        }
+      }
+    ]
+  }
+}

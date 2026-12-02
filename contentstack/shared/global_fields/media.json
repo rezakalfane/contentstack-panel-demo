@@ -1,0 +1,131 @@
+{
+  "global_field": {
+    "title": "Media",
+    "uid": "media",
+    "description": "Image with alt text, attribution and rights (shared across stacks)",
+    "schema": [
+      {
+        "data_type": "file",
+        "display_name": "Image",
+        "uid": "image",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "field_metadata": {
+          "description": "",
+          "rich_text_type": "standard",
+          "image": true
+        },
+        "extensions": [],
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Alt text",
+        "uid": "alt",
+        "field_metadata": {
+          "description": "Describe the image for screen readers",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Caption",
+        "uid": "caption",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Credit / attribution",
+        "uid": "credit",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Licence",
+        "uid": "licence",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "owned"
+            },
+            {
+              "value": "licensed"
+            },
+            {
+              "value": "cc-by"
+            },
+            {
+              "value": "cc0"
+            },
+            {
+              "value": "generated"
+            },
+            {
+              "value": "unknown"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "owned",
+          "version": 3
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Source URL",
+        "uid": "source_url",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Focal point (x,y as 0-1)",
+        "uid": "focal_point",
+        "field_metadata": {
+          "description": "e.g. 0.5,0.3",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      }
+    ]
+  }
+}

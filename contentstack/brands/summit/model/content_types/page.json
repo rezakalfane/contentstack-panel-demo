@@ -1,0 +1,610 @@
+{
+  "content_type": {
+    "title": "Page",
+    "uid": "page",
+    "description": "Page built from blocks (the homepage as in the mockup)",
+    "schema": [
+      {
+        "data_type": "text",
+        "display_name": "Title",
+        "uid": "title",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "_default": true
+        },
+        "mandatory": true,
+        "unique": true,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Slug",
+        "uid": "slug",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": true,
+        "unique": true,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "URL (localized path)",
+        "uid": "url",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": true,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "global_field",
+        "display_name": "SEO",
+        "uid": "seo",
+        "reference_to": "seo",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "field_metadata": {
+          "description": ""
+        }
+      },
+      {
+        "data_type": "blocks",
+        "display_name": "Components",
+        "uid": "components",
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "instruction": "",
+          "description": ""
+        },
+        "blocks": [
+          {
+            "title": "Hero",
+            "uid": "hero",
+            "schema": [
+              {
+                "data_type": "text",
+                "display_name": "Eyebrow",
+                "uid": "eyebrow",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "text",
+                "display_name": "Headline (lines separated by a line break)",
+                "uid": "headline",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3,
+                  "multiline": true
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "text",
+                "display_name": "Headline accent line",
+                "uid": "headline_accent",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "text",
+                "display_name": "Subtitle",
+                "uid": "subtitle",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3,
+                  "multiline": true
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "global_field",
+                "display_name": "Image",
+                "uid": "image",
+                "reference_to": "media",
+                "mandatory": false,
+                "unique": false,
+                "multiple": false,
+                "field_metadata": {
+                  "description": ""
+                }
+              },
+              {
+                "data_type": "global_field",
+                "display_name": "Primary CTA",
+                "uid": "cta_primary",
+                "reference_to": "cta",
+                "mandatory": false,
+                "unique": false,
+                "multiple": false,
+                "field_metadata": {
+                  "description": ""
+                }
+              },
+              {
+                "data_type": "global_field",
+                "display_name": "Secondary CTA",
+                "uid": "cta_secondary",
+                "reference_to": "cta",
+                "mandatory": false,
+                "unique": false,
+                "multiple": false,
+                "field_metadata": {
+                  "description": ""
+                }
+              }
+            ]
+          },
+          {
+            "title": "Affinity banner (SUMMIT)",
+            "uid": "affinity_banner",
+            "schema": [
+              {
+                "data_type": "text",
+                "display_name": "Title",
+                "uid": "title",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "text",
+                "display_name": "Subtitle",
+                "uid": "subtitle",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "text",
+                "display_name": "Interest examples",
+                "uid": "interests",
+                "multiple": true,
+                "mandatory": false,
+                "unique": false,
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3,
+                  "instruction": ""
+                }
+              },
+              {
+                "data_type": "text",
+                "display_name": "CTA label",
+                "uid": "cta_label",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              }
+            ]
+          },
+          {
+            "title": "Collection tiles",
+            "uid": "collection_tiles",
+            "schema": [
+              {
+                "data_type": "text",
+                "display_name": "Kicker",
+                "uid": "kicker",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "text",
+                "display_name": "Title",
+                "uid": "title",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "reference",
+                "display_name": "Collections",
+                "uid": "collections",
+                "reference_to": [
+                  "collection"
+                ],
+                "mandatory": false,
+                "unique": false,
+                "multiple": false,
+                "non_localizable": true,
+                "field_metadata": {
+                  "ref_multiple": true,
+                  "ref_multiple_content_types": false
+                }
+              }
+            ]
+          },
+          {
+            "title": "Product grid",
+            "uid": "product_grid",
+            "schema": [
+              {
+                "data_type": "text",
+                "display_name": "Kicker",
+                "uid": "kicker",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "text",
+                "display_name": "Title",
+                "uid": "title",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "group",
+                "display_name": "Filters",
+                "uid": "filters",
+                "schema": [
+                  {
+                    "data_type": "text",
+                    "display_name": "Label",
+                    "uid": "label",
+                    "field_metadata": {
+                      "description": "",
+                      "default_value": "",
+                      "version": 3
+                    },
+                    "mandatory": false,
+                    "unique": false,
+                    "multiple": false
+                  },
+                  {
+                    "data_type": "text",
+                    "display_name": "Value",
+                    "uid": "value",
+                    "field_metadata": {
+                      "description": "",
+                      "default_value": "",
+                      "version": 3
+                    },
+                    "mandatory": false,
+                    "unique": false,
+                    "multiple": false,
+                    "non_localizable": true
+                  },
+                  {
+                    "data_type": "text",
+                    "display_name": "Matching product_categories terms",
+                    "uid": "match_terms",
+                    "multiple": true,
+                    "mandatory": false,
+                    "unique": false,
+                    "field_metadata": {
+                      "description": "",
+                      "default_value": "",
+                      "version": 3,
+                      "instruction": ""
+                    },
+                    "non_localizable": true
+                  }
+                ],
+                "multiple": true,
+                "mandatory": false,
+                "unique": false,
+                "field_metadata": {
+                  "description": "",
+                  "instruction": ""
+                }
+              },
+              {
+                "data_type": "reference",
+                "display_name": "Products",
+                "uid": "products",
+                "reference_to": [
+                  "product"
+                ],
+                "mandatory": false,
+                "unique": false,
+                "multiple": false,
+                "non_localizable": true,
+                "field_metadata": {
+                  "ref_multiple": true,
+                  "ref_multiple_content_types": false
+                }
+              }
+            ]
+          },
+          {
+            "title": "Story feature",
+            "uid": "story_feature",
+            "schema": [
+              {
+                "data_type": "reference",
+                "display_name": "Story",
+                "uid": "story",
+                "reference_to": [
+                  "story"
+                ],
+                "mandatory": false,
+                "unique": false,
+                "multiple": false,
+                "non_localizable": true,
+                "field_metadata": {
+                  "ref_multiple": false,
+                  "ref_multiple_content_types": false
+                }
+              }
+            ]
+          },
+          {
+            "title": "Platform showcase",
+            "uid": "platform_showcase",
+            "schema": [
+              {
+                "data_type": "text",
+                "display_name": "Eyebrow",
+                "uid": "eyebrow",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "text",
+                "display_name": "Title",
+                "uid": "title",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "text",
+                "display_name": "Copy",
+                "uid": "copy",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3,
+                  "multiline": true
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "global_field",
+                "display_name": "CTA",
+                "uid": "cta",
+                "reference_to": "cta",
+                "mandatory": false,
+                "unique": false,
+                "multiple": false,
+                "field_metadata": {
+                  "description": ""
+                }
+              },
+              {
+                "data_type": "group",
+                "display_name": "Features",
+                "uid": "features",
+                "schema": [
+                  {
+                    "data_type": "text",
+                    "display_name": "Icon",
+                    "uid": "icon",
+                    "display_type": "dropdown",
+                    "enum": {
+                      "advanced": false,
+                      "choices": [
+                        {
+                          "value": "shipping"
+                        },
+                        {
+                          "value": "returns"
+                        },
+                        {
+                          "value": "sustainability"
+                        },
+                        {
+                          "value": "quality"
+                        },
+                        {
+                          "value": "performance"
+                        },
+                        {
+                          "value": "delivery"
+                        },
+                        {
+                          "value": "personalization"
+                        },
+                        {
+                          "value": "brands"
+                        },
+                        {
+                          "value": "compatibility"
+                        },
+                        {
+                          "value": "advice"
+                        },
+                        {
+                          "value": "brand_kit"
+                        },
+                        {
+                          "value": "visual_editor"
+                        },
+                        {
+                          "value": "localization"
+                        },
+                        {
+                          "value": "lytics"
+                        },
+                        {
+                          "value": "personalize"
+                        },
+                        {
+                          "value": "search"
+                        },
+                        {
+                          "value": "agentic_rag"
+                        },
+                        {
+                          "value": "orchestration"
+                        }
+                      ]
+                    },
+                    "multiple": false,
+                    "mandatory": false,
+                    "unique": false,
+                    "field_metadata": {
+                      "description": "",
+                      "default_value": ""
+                    },
+                    "non_localizable": true
+                  },
+                  {
+                    "data_type": "text",
+                    "display_name": "Mockup glyph",
+                    "uid": "glyph",
+                    "field_metadata": {
+                      "description": "",
+                      "default_value": "",
+                      "version": 3
+                    },
+                    "mandatory": false,
+                    "unique": false,
+                    "multiple": false,
+                    "non_localizable": true
+                  },
+                  {
+                    "data_type": "text",
+                    "display_name": "Title",
+                    "uid": "title",
+                    "field_metadata": {
+                      "description": "",
+                      "default_value": "",
+                      "version": 3
+                    },
+                    "mandatory": false,
+                    "unique": false,
+                    "multiple": false
+                  },
+                  {
+                    "data_type": "text",
+                    "display_name": "Copy",
+                    "uid": "copy",
+                    "field_metadata": {
+                      "description": "",
+                      "default_value": "",
+                      "version": 3
+                    },
+                    "mandatory": false,
+                    "unique": false,
+                    "multiple": false
+                  }
+                ],
+                "multiple": true,
+                "mandatory": false,
+                "unique": false,
+                "field_metadata": {
+                  "description": "",
+                  "instruction": ""
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "data_type": "global_field",
+        "display_name": "Editorial metadata",
+        "uid": "editorial_metadata",
+        "reference_to": "editorial_metadata",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "field_metadata": {
+          "description": ""
+        }
+      }
+    ],
+    "options": {
+      "is_page": true,
+      "singleton": false,
+      "title": "title",
+      "sub_title": [],
+      "url_pattern": "/:title",
+      "url_prefix": "/"
+    }
+  }
+}

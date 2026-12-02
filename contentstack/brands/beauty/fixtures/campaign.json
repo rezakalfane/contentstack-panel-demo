@@ -1,0 +1,62 @@
+[
+  {
+    "key": "spring-radiance-2026",
+    "fields": {
+      "title": "Spring Radiance Ritual",
+      "slug": "spring-radiance-2026",
+      "kicker": "SPRING RADIANCE RITUAL / 2026",
+      "summary": "Botanical skincare formulated with clinical clarity.",
+      "cta": {
+        "label": "Explore Collection",
+        "href": "#collections",
+        "style": "primary"
+      },
+      "collections": [
+        {
+          "$ref": "collection:daily-barrier"
+        },
+        {
+          "$ref": "collection:luminous-finish"
+        }
+      ],
+      "products": [
+        {
+          "$ref": "product:barrier-repair-serum"
+        },
+        {
+          "$ref": "product:botanical-cleansing-balm"
+        },
+        {
+          "$ref": "product:sheer-mineral-tint"
+        },
+        {
+          "$ref": "product:cedar-neroli-eau"
+        }
+      ],
+      "stories": [
+        {
+          "$ref": "story:inside-the-formula"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Rituel éclat de printemps",
+        "kicker": "RITUEL ÉCLAT DE PRINTEMPS / 2026",
+        "summary": "Soin botanique formulé avec rigueur clinique.",
+        "cta": {
+          "label": "Découvrir"
+        }
+      },
+      "de-de": {
+        "title": "Frühlings-Glow-Ritual",
+        "kicker": "FRÜHLINGS-GLOW-RITUAL / 2026",
+        "summary": "Botanische Hautpflege mit klinischer Klarheit.",
+        "cta": {
+          "label": "Entdecken"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

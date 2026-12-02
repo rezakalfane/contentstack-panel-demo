@@ -1,0 +1,47 @@
+[
+  {
+    "key": "inside-the-formula",
+    "fields": {
+      "title": "Inside the Formula: Why Barrier Lipids Matter",
+      "slug": "inside-the-formula",
+      "kicker": "THE LUMIÈRE JOURNAL",
+      "summary": "Plain-language guide to ceramides, squalane, and gentle daily cleansing.",
+      "cover": {
+        "alt": "Inside the Formula: Why Barrier Lipids Matter",
+        "licence": "generated",
+        "credit": "LUMIÈRE template fixture"
+      },
+      "cta": {
+        "label": "Read the Story",
+        "href": "#newsletter",
+        "style": "primary"
+      },
+      "taxonomies": []
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Au cœur de la formule : l'essentiel des lipides",
+        "kicker": "LE JOURNAL LUMIÈRE",
+        "summary": "Guide clair sur les céramides, le squalane et le nettoyage doux au quotidien.",
+        "cover": {
+          "alt": "Au cœur de la formule : l'essentiel des lipides"
+        },
+        "cta": {
+          "label": "Lire l'article"
+        }
+      },
+      "de-de": {
+        "title": "Hinter der Formel: Warum Hautlipide zählen",
+        "kicker": "DAS LUMIÈRE-JOURNAL",
+        "summary": "Klare Einführung in Ceramide, Squalan und sanfte tägliche Reinigung.",
+        "cover": {
+          "alt": "Hinter der Formel: Warum Hautlipide zählen"
+        },
+        "cta": {
+          "label": "Beitrag lesen"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

@@ -1,0 +1,1 @@
+{"name":"@storefront/core","version":"0.1.0","private":true,"main":"src/index.ts","types":"src/index.ts","dependencies":{"@contentstack/live-preview-utils":"^4.6.1","@contentstack/personalize-edge-sdk":"^1.0.28","@contentstack/utils":"^1.9.1"}}

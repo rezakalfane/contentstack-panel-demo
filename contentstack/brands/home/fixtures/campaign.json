@@ -1,0 +1,62 @@
+[
+  {
+    "key": "autumn-home-2026",
+    "fields": {
+      "title": "Autumn Living Edit",
+      "slug": "autumn-home-2026",
+      "kicker": "AUTUMN LIVING EDIT / 2026",
+      "summary": "Honest materials and calm proportions for lived-in rooms.",
+      "cta": {
+        "label": "Explore Collection",
+        "href": "#collections",
+        "style": "primary"
+      },
+      "collections": [
+        {
+          "$ref": "collection:warm-living"
+        },
+        {
+          "$ref": "collection:gather-and-dine"
+        }
+      ],
+      "products": [
+        {
+          "$ref": "product:fjord-oak-dining-table"
+        },
+        {
+          "$ref": "product:atelier-linen-sofa"
+        },
+        {
+          "$ref": "product:sola-bedside-lamp"
+        },
+        {
+          "$ref": "product:veranda-teak-chair"
+        }
+      ],
+      "stories": [
+        {
+          "$ref": "story:designing-for-daylight"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Sélection maison d'automne",
+        "kicker": "SÉLECTION MAISON D'AUTOMNE / 2026",
+        "summary": "Matières sincères et proportions calmes pour des pièces vivantes.",
+        "cta": {
+          "label": "Découvrir"
+        }
+      },
+      "de-de": {
+        "title": "Herbst-Wohnkollektion",
+        "kicker": "HERBST-WOHNKOLLEKTION / 2026",
+        "summary": "Ehrliche Materialien und ruhige Proportionen für echte Räume.",
+        "cta": {
+          "label": "Entdecken"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "taxonomy": {
+    "uid": "occasions",
+    "name": "Occasions",
+    "description": "TERROIR (food template)"
+  },
+  "terms": [
+    {
+      "uid": "everyday",
+      "name": "Everyday",
+      "order": 1
+    },
+    {
+      "uid": "celebration",
+      "name": "Celebration",
+      "order": 2
+    },
+    {
+      "uid": "gifting",
+      "name": "Gifting",
+      "order": 3
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "taxonomy": {
+    "uid": "concerns",
+    "name": "Concerns",
+    "description": "LUMIÈRE (beauty template)"
+  },
+  "terms": [
+    {
+      "uid": "hydration",
+      "name": "Hydration",
+      "order": 1
+    },
+    {
+      "uid": "sensitivity",
+      "name": "Sensitivity",
+      "order": 2
+    },
+    {
+      "uid": "radiance",
+      "name": "Radiance",
+      "order": 3
+    }
+  ]
+}

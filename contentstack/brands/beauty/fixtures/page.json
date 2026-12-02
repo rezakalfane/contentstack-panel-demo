@@ -1,0 +1,315 @@
+[
+  {
+    "key": "home",
+    "fields": {
+      "title": "LUMIÈRE Home",
+      "slug": "home",
+      "url": "/",
+      "seo": {
+        "meta_title": "MAISON — Experience Showcase",
+        "meta_description": "Maison — independent Contentstack concept homepage"
+      },
+      "components": [
+        {
+          "hero": {
+            "eyebrow": "LUMIÈRE",
+            "headline": "Spring Radiance Ritual",
+            "subtitle": "Botanical skincare formulated with clinical clarity.",
+            "image": {
+              "alt": "Spring Radiance Ritual",
+              "licence": "generated",
+              "credit": "AI-generated mockup image (see asset manifest)"
+            },
+            "cta_primary": {
+              "label": "Shop the Collection",
+              "href": "#collections",
+              "style": "primary"
+            },
+            "cta_secondary": {
+              "label": "Explore the Campaign",
+              "href": "#journal",
+              "style": "secondary"
+            }
+          }
+        },
+        {
+          "collection_tiles": {
+            "kicker": "CURATED FOR YOU",
+            "title": "Featured Collections",
+            "collections": [
+              {
+                "$ref": "collection:daily-barrier"
+              },
+              {
+                "$ref": "collection:luminous-finish"
+              }
+            ]
+          }
+        },
+        {
+          "product_grid": {
+            "kicker": "THE AUTUMN EDIT",
+            "title": "Selected for the Season",
+            "filters": [
+              {
+                "label": "All",
+                "value": "all",
+                "match_terms": []
+              },
+              {
+                "label": "Skincare",
+                "value": "skincare",
+                "match_terms": [
+                  "skincare"
+                ]
+              },
+              {
+                "label": "Makeup",
+                "value": "makeup",
+                "match_terms": [
+                  "makeup"
+                ]
+              },
+              {
+                "label": "Hair",
+                "value": "hair",
+                "match_terms": [
+                  "hair"
+                ]
+              },
+              {
+                "label": "Fragrance",
+                "value": "fragrance",
+                "match_terms": [
+                  "fragrance"
+                ]
+              }
+            ],
+            "products": [
+              {
+                "$ref": "product:barrier-repair-serum"
+              },
+              {
+                "$ref": "product:botanical-cleansing-balm"
+              },
+              {
+                "$ref": "product:sheer-mineral-tint"
+              },
+              {
+                "$ref": "product:cedar-neroli-eau"
+              }
+            ]
+          }
+        },
+        {
+          "story_feature": {
+            "story": [
+              {
+                "$ref": "story:inside-the-formula"
+              }
+            ]
+          }
+        },
+        {
+          "platform_showcase": {
+            "eyebrow": "POWERED BY CONTENTSTACK",
+            "title": "A Composable Fashion Experience",
+            "copy": "Create, personalize and scale rich brand experiences across markets with structured content and visual editing.",
+            "cta": {
+              "label": "Explore the Experience",
+              "href": "#newsletter",
+              "style": "primary"
+            },
+            "features": [
+              {
+                "icon": "brand_kit",
+                "glyph": "▧",
+                "title": "Brand Kit",
+                "copy": "A consistent brand voice across every market."
+              },
+              {
+                "icon": "visual_editor",
+                "glyph": "▣",
+                "title": "Visual Editor",
+                "copy": "Edit content and experiences directly in context."
+              },
+              {
+                "icon": "localization",
+                "glyph": "◎",
+                "title": "Localization",
+                "copy": "Localized campaigns and regional content governance."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "LUMIÈRE Accueil",
+        "url": "/",
+        "seo": {
+          "meta_title": "MAISON — Vitrine d’expérience",
+          "meta_description": "Maison — page d’accueil conceptuelle Contentstack indépendante"
+        },
+        "components": [
+          {
+            "hero": {
+              "eyebrow": "COLLECTION AUTOMNE / 2026",
+              "headline": "Rituel éclat de printemps",
+              "subtitle": "Soin botanique formulé avec rigueur clinique.",
+              "image": {
+                "alt": "Rituel éclat de printemps"
+              },
+              "cta_primary": {
+                "label": "Découvrir la collection"
+              },
+              "cta_secondary": {
+                "label": "Découvrir la campagne"
+              }
+            }
+          },
+          {
+            "collection_tiles": {
+              "kicker": "SÉLECTIONNÉ POUR VOUS",
+              "title": "Collections à la une"
+            }
+          },
+          {
+            "product_grid": {
+              "kicker": "LA SÉLECTION AUTOMNE",
+              "title": "Sélection de la saison",
+              "filters": [
+                {
+                  "label": "Tout"
+                },
+                {
+                  "label": "Skincare"
+                },
+                {
+                  "label": "Makeup"
+                },
+                {
+                  "label": "Hair"
+                },
+                {
+                  "label": "Fragrance"
+                }
+              ]
+            }
+          },
+          {
+            "story_feature": {}
+          },
+          {
+            "platform_showcase": {
+              "eyebrow": "PROPULSÉ PAR CONTENTSTACK",
+              "title": "Une expérience mode composable",
+              "copy": "Créez, personnalisez et déployez des expériences de marque riches sur tous les marchés, avec un contenu structuré et une édition visuelle.",
+              "cta": {
+                "label": "Découvrir l’expérience"
+              },
+              "features": [
+                {
+                  "title": "Brand Kit",
+                  "copy": "Une voix de marque cohérente sur tous les marchés."
+                },
+                {
+                  "title": "Visual Editor",
+                  "copy": "Modifiez contenus et expériences directement en contexte."
+                },
+                {
+                  "title": "Localisation",
+                  "copy": "Campagnes localisées et gouvernance régionale des contenus."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "de-de": {
+        "title": "LUMIÈRE Startseite",
+        "url": "/",
+        "seo": {
+          "meta_title": "MAISON — Erlebnis-Showcase",
+          "meta_description": "Maison — eigenständige Contentstack-Konzept-Startseite"
+        },
+        "components": [
+          {
+            "hero": {
+              "eyebrow": "HERBSTKOLLEKTION / 2026",
+              "headline": "Frühlings-Glow-Ritual",
+              "subtitle": "Botanische Hautpflege mit klinischer Klarheit.",
+              "image": {
+                "alt": "Frühlings-Glow-Ritual"
+              },
+              "cta_primary": {
+                "label": "Zur Kollektion"
+              },
+              "cta_secondary": {
+                "label": "Kampagne entdecken"
+              }
+            }
+          },
+          {
+            "collection_tiles": {
+              "kicker": "FÜR SIE AUSGEWÄHLT",
+              "title": "Ausgewählte Kollektionen"
+            }
+          },
+          {
+            "product_grid": {
+              "kicker": "DIE HERBST-AUSWAHL",
+              "title": "Ausgewählt für die Saison",
+              "filters": [
+                {
+                  "label": "Alle"
+                },
+                {
+                  "label": "Skincare"
+                },
+                {
+                  "label": "Makeup"
+                },
+                {
+                  "label": "Hair"
+                },
+                {
+                  "label": "Fragrance"
+                }
+              ]
+            }
+          },
+          {
+            "story_feature": {}
+          },
+          {
+            "platform_showcase": {
+              "eyebrow": "MIT CONTENTSTACK",
+              "title": "Ein modular aufgebautes Mode-Erlebnis",
+              "copy": "Gestalten, personalisieren und skalieren Sie reichhaltige Markenerlebnisse über alle Märkte hinweg, mit strukturiertem Content und visueller Bearbeitung.",
+              "cta": {
+                "label": "Entdecken Sie das Erlebnis"
+              },
+              "features": [
+                {
+                  "title": "Brand Kit",
+                  "copy": "Eine einheitliche Markenstimme auf allen Märkten."
+                },
+                {
+                  "title": "Visual Editor",
+                  "copy": "Bearbeiten Sie Inhalte und Erlebnisse direkt im Kontext."
+                },
+                {
+                  "title": "Lokalisierung",
+                  "copy": "Lokalisierte Kampagnen und regionale Content-Steuerung."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "publish": "preview"
+  }
+]

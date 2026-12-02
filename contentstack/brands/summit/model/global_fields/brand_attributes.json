@@ -1,0 +1,266 @@
+{
+  "global_field": {
+    "title": "Brand attributes",
+    "uid": "brand_attributes",
+    "description": "SUMMIT product attributes: activities, gear type, outdoor conditions, ratings",
+    "schema": [
+      {
+        "data_type": "text",
+        "display_name": "Activities",
+        "uid": "activities",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "hiking"
+            },
+            {
+              "value": "camping"
+            },
+            {
+              "value": "ski_snow"
+            },
+            {
+              "value": "biking"
+            }
+          ]
+        },
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Gear type",
+        "uid": "gear_type",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "backpack"
+            },
+            {
+              "value": "jacket"
+            },
+            {
+              "value": "footwear"
+            },
+            {
+              "value": "shelter"
+            },
+            {
+              "value": "wearable"
+            },
+            {
+              "value": "other"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Outdoor conditions",
+        "uid": "conditions",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "alpine"
+            },
+            {
+              "value": "snow"
+            },
+            {
+              "value": "rain"
+            },
+            {
+              "value": "wind"
+            },
+            {
+              "value": "hot"
+            },
+            {
+              "value": "cold"
+            }
+          ]
+        },
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Season rating",
+        "uid": "season_rating",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "summer"
+            },
+            {
+              "value": "three_season"
+            },
+            {
+              "value": "four_season"
+            },
+            {
+              "value": "winter"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "number",
+        "display_name": "Weight (g)",
+        "uid": "weight_grams",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "number",
+        "display_name": "Capacity (L)",
+        "uid": "capacity_liters",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "number",
+        "display_name": "Sleeps (persons)",
+        "uid": "sleeps",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "number",
+        "display_name": "Waterproof rating (mm)",
+        "uid": "waterproof_rating_mm",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "number",
+        "display_name": "Temperature rating (°C)",
+        "uid": "temperature_rating_c",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Materials",
+        "uid": "materials",
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "instruction": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Fit notes",
+        "uid": "fit_notes",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Care",
+        "uid": "care",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Gear checklist",
+        "uid": "gear_checklist",
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "instruction": ""
+        }
+      }
+    ]
+  }
+}

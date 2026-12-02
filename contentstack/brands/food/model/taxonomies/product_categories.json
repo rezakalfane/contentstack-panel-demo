@@ -1,0 +1,29 @@
+{
+  "taxonomy": {
+    "uid": "product_categories",
+    "name": "Product categories",
+    "description": "TERROIR (food template)"
+  },
+  "terms": [
+    {
+      "uid": "pantry",
+      "name": "Pantry",
+      "order": 1
+    },
+    {
+      "uid": "drinks",
+      "name": "Drinks",
+      "order": 2
+    },
+    {
+      "uid": "sweets",
+      "name": "Sweets",
+      "order": 3
+    },
+    {
+      "uid": "gifts",
+      "name": "Gifts",
+      "order": 4
+    }
+  ]
+}

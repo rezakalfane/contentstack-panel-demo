@@ -1,0 +1,56 @@
+{
+  "experiences": {
+    "0": {
+      "name": "Launchpad home by partner context",
+      "kind": "persona",
+      "slots": [
+        "page.hero",
+        "announcement"
+      ],
+      "variants": {
+        "0": {
+          "name": "New partner developer",
+          "audience": "New partner developer",
+          "audienceSource": "Personalize",
+          "persona": "new-partner-developer"
+        },
+        "1": {
+          "name": "Partner seller",
+          "audience": "Partner seller",
+          "audienceSource": "Personalize",
+          "persona": "partner-seller"
+        },
+        "2": {
+          "name": "Elite partner",
+          "audience": "Elite partner",
+          "audienceSource": "Personalize",
+          "persona": "elite-partner"
+        }
+      }
+    },
+    "1": {
+      "name": "Launchpad behavioral resources (Lytics)",
+      "kind": "behavioral",
+      "slots": [
+        "behavioral_slot"
+      ],
+      "variants": {
+        "0": {
+          "name": "Developer Interest (Lytics)",
+          "audience": "Developer Interest — Demo",
+          "audienceSource": "Lytics",
+          "lyticsSlug": "developer_interest_demo"
+        }
+      },
+      "rule": {
+        "audience": "Developer Interest — Demo",
+        "field": "developer_resources",
+        "allOf": [
+          "developer-foundations",
+          "build-day-munich"
+        ],
+        "segmentQL": "FILTER AND(developer_resources CONTAINS \"developer-foundations\", developer_resources CONTAINS \"build-day-munich\") FROM user"
+      }
+    }
+  }
+}

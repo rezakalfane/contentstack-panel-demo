@@ -1,0 +1,34 @@
+{
+  "note": "non-sensitive profile read from the live Assets API (GET only); no identifiers",
+  "brand": "summit",
+  "space_title": "summit-assets",
+  "default_locale": "en-us",
+  "default_workspace": "main",
+  "space_settings": {
+    "privacy_settings": {},
+    "ai_metadata": {
+      "alt_text_field_uid": null,
+      "auto_populate_alt_text": true,
+      "auto_populate_tags": true,
+      "tags_confidence_level": 0.8,
+      "tags_max_count": 10
+    }
+  },
+  "workspace": {
+    "uid": "main",
+    "title": "Main Workspace",
+    "description": "Main workspace for the space",
+    "external_sharing_enabled": false,
+    "locales_read_from_api": [
+      {
+        "code": "en-us",
+        "fallback": null
+      }
+    ]
+  },
+  "folders": [],
+  "assets_count": 0,
+  "cms_link_state": "linked",
+  "cma_assets_status": 200,
+  "link_heuristic_same_second": true
+}

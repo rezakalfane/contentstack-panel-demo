@@ -1,0 +1,29 @@
+{
+  "taxonomy": {
+    "uid": "themes",
+    "name": "Editorial themes",
+    "description": ""
+  },
+  "terms": [
+    {
+      "uid": "craftsmanship",
+      "name": "Craftsmanship",
+      "order": 1
+    },
+    {
+      "uid": "interiors",
+      "name": "Interiors",
+      "order": 2
+    },
+    {
+      "uid": "lifestyle",
+      "name": "Lifestyle",
+      "order": 3
+    },
+    {
+      "uid": "materials",
+      "name": "Materials",
+      "order": 4
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "brand": "beauty",
+  "upload_status": "READY (local high-res template assets)",
+  "entries": [
+    {
+      "brand": "beauty",
+      "local_file": "contentstack/brands/beauty/assets/images/hero.jpg",
+      "format": "jpeg",
+      "width": 1376,
+      "height": 768,
+      "bytes": 851919,
+      "sha256": "89b5e7342f7b24110255c84ce13b2b1f35a77520808e3266cdbf18350004d8b1",
+      "content_type": "page",
+      "entry": "home",
+      "field": "components[0].hero.image.image"
+    },
+    {
+      "brand": "beauty",
+      "local_file": "contentstack/brands/beauty/assets/images/barrier-repair-serum.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 586728,
+      "sha256": "cc006862d27710a22e983f2a1138ad2fb35023373c2e997e522ee5952aa91747",
+      "content_type": "product",
+      "entry": "barrier-repair-serum",
+      "field": "image.image"
+    },
+    {
+      "brand": "beauty",
+      "local_file": "contentstack/brands/beauty/assets/images/botanical-cleansing-balm.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 743217,
+      "sha256": "dbace72dc14dc2f995b9aba11631fb66d6aeb7c0ac667b0b500f9d0a46cc8cdb",
+      "content_type": "product",
+      "entry": "botanical-cleansing-balm",
+      "field": "image.image"
+    },
+    {
+      "brand": "beauty",
+      "local_file": "contentstack/brands/beauty/assets/images/sheer-mineral-tint.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 579824,
+      "sha256": "4ad8926b02534bbbb3b9e24419bfa630a5af7a6a941956a4b43173aa53d0fe89",
+      "content_type": "product",
+      "entry": "sheer-mineral-tint",
+      "field": "image.image"
+    },
+    {
+      "brand": "beauty",
+      "local_file": "contentstack/brands/beauty/assets/images/cedar-neroli-eau.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 661464,
+      "sha256": "7475ddcded871552768271b9009d9095b9b2fc0761626aa7bc5cb77ec1041b29",
+      "content_type": "product",
+      "entry": "cedar-neroli-eau",
+      "field": "image.image"
+    },
+    {
+      "brand": "beauty",
+      "local_file": "contentstack/brands/beauty/assets/images/barrier-repair-serum.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 586728,
+      "sha256": "cc006862d27710a22e983f2a1138ad2fb35023373c2e997e522ee5952aa91747",
+      "content_type": "collection",
+      "entry": "daily-barrier",
+      "field": "image.image"
+    },
+    {
+      "brand": "beauty",
+      "local_file": "contentstack/brands/beauty/assets/images/sheer-mineral-tint.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 579824,
+      "sha256": "4ad8926b02534bbbb3b9e24419bfa630a5af7a6a941956a4b43173aa53d0fe89",
+      "content_type": "collection",
+      "entry": "luminous-finish",
+      "field": "image.image"
+    },
+    {
+      "brand": "beauty",
+      "local_file": "contentstack/brands/beauty/assets/images/story-formula.jpg",
+      "format": "jpeg",
+      "width": 1376,
+      "height": 768,
+      "bytes": 796209,
+      "sha256": "ff6b19e7e02f7e95d56e152c6548e8a97030e3dc0d9a824ea52ed0ed8afac5cd",
+      "content_type": "story",
+      "entry": "inside-the-formula",
+      "field": "cover.image"
+    }
+  ]
+}

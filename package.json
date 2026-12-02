@@ -1,0 +1,24 @@
+{
+  "name": "partner-experience-lab-storefronts",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:summit": "npm run dev -w @storefront/summit",
+    "dev:maison": "npm run dev -w @storefront/maison",
+    "dev:volt": "npm run dev -w @storefront/volt",
+    "build": "npm run build -w @storefront/summit && npm run build -w @storefront/maison && npm run build -w @storefront/volt",
+    "dev:solutions": "npm run dev -w @storefront/solutions"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "typescript": "^5"
+  }
+}

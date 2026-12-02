@@ -1,0 +1,29 @@
+{
+  "taxonomy": {
+    "uid": "activities",
+    "name": "Activities",
+    "description": "SUMMIT (MB-1A.2)"
+  },
+  "terms": [
+    {
+      "uid": "hiking",
+      "name": "Hiking",
+      "order": 1
+    },
+    {
+      "uid": "camping",
+      "name": "Camping",
+      "order": 2
+    },
+    {
+      "uid": "ski_snow",
+      "name": "Ski & Snow",
+      "order": 3
+    },
+    {
+      "uid": "biking",
+      "name": "Biking",
+      "order": 4
+    }
+  ]
+}

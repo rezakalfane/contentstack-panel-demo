@@ -1,0 +1,225 @@
+[
+  {
+    "key": "summit-trail-35l-backpack",
+    "fields": {
+      "title": "Summit Trail 35L Backpack",
+      "slug": "summit-trail-35l-backpack",
+      "price_amount": 159,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Summit Trail 35L Backpack",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "equipment"
+        },
+        {
+          "taxonomy_uid": "activities",
+          "term_uid": "hiking"
+        }
+      ],
+      "brand_attributes": {
+        "activities": [
+          "hiking"
+        ],
+        "gear_type": "backpack",
+        "capacity_liters": 35
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Sac à dos Summit Trail 35 L",
+        "image": {
+          "alt": "Sac à dos Summit Trail 35 L"
+        },
+        "brand_attributes": {}
+      },
+      "de-de": {
+        "title": "Summit Trail 35L Rucksack",
+        "image": {
+          "alt": "Summit Trail 35L Rucksack"
+        },
+        "brand_attributes": {}
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "alpine-pro-shell-jacket",
+    "fields": {
+      "title": "Alpine Pro Shell Jacket",
+      "slug": "alpine-pro-shell-jacket",
+      "price_amount": 279,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Alpine Pro Shell Jacket",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "apparel"
+        }
+      ],
+      "brand_attributes": {
+        "gear_type": "jacket"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Veste coquille Alpine Pro",
+        "image": {
+          "alt": "Veste coquille Alpine Pro"
+        },
+        "brand_attributes": {}
+      },
+      "de-de": {
+        "title": "Alpine Pro Shell Jacke",
+        "image": {
+          "alt": "Alpine Pro Shell Jacke"
+        },
+        "brand_attributes": {}
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "summit-hike-pro-boots",
+    "fields": {
+      "title": "Summit Hike Pro Boots",
+      "slug": "summit-hike-pro-boots",
+      "price_amount": 189,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Summit Hike Pro Boots",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "apparel"
+        },
+        {
+          "taxonomy_uid": "activities",
+          "term_uid": "hiking"
+        }
+      ],
+      "brand_attributes": {
+        "activities": [
+          "hiking"
+        ],
+        "gear_type": "footwear"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Chaussures de randonnée Summit Hike Pro",
+        "image": {
+          "alt": "Chaussures de randonnée Summit Hike Pro"
+        },
+        "brand_attributes": {}
+      },
+      "de-de": {
+        "title": "Summit Hike Pro Wanderstiefel",
+        "image": {
+          "alt": "Summit Hike Pro Wanderstiefel"
+        },
+        "brand_attributes": {}
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "basecamp-3-tent",
+    "fields": {
+      "title": "BaseCamp 3 Tent",
+      "slug": "basecamp-3-tent",
+      "price_amount": 349,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "BaseCamp 3 Tent",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "equipment"
+        },
+        {
+          "taxonomy_uid": "activities",
+          "term_uid": "camping"
+        }
+      ],
+      "brand_attributes": {
+        "activities": [
+          "camping"
+        ],
+        "gear_type": "shelter",
+        "sleeps": 3
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Tente BaseCamp 3",
+        "image": {
+          "alt": "Tente BaseCamp 3"
+        },
+        "brand_attributes": {}
+      },
+      "de-de": {
+        "title": "BaseCamp 3 Zelt",
+        "image": {
+          "alt": "BaseCamp 3 Zelt"
+        },
+        "brand_attributes": {}
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "summit-trail-gps-watch",
+    "fields": {
+      "title": "Summit Trail GPS Watch",
+      "slug": "summit-trail-gps-watch",
+      "price_amount": 349,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Summit Trail GPS Watch",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "accessories"
+        }
+      ],
+      "brand_attributes": {
+        "gear_type": "wearable"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Montre GPS Summit Trail",
+        "image": {
+          "alt": "Montre GPS Summit Trail"
+        },
+        "brand_attributes": {}
+      },
+      "de-de": {
+        "title": "Summit Trail GPS-Uhr",
+        "image": {
+          "alt": "Summit Trail GPS-Uhr"
+        },
+        "brand_attributes": {}
+      }
+    },
+    "publish": "preview"
+  }
+]

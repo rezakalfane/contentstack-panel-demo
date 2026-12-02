@@ -1,0 +1,226 @@
+{
+  "brand": "volt",
+  "upload_status": "READY (HD template assets in assets/images/)",
+  "entries": [
+    {
+      "brand": "volt",
+      "local_file": "contentstack/brands/volt/assets/images/cpu.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2562,
+      "bytes": 2881014,
+      "sha256": "56c64a99c69257fdfe7863f61cfbc8995dc0f593ceadb7604b7f3e6540788733",
+      "content_type": "product",
+      "entry": "amd-ryzen-9-9950x",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "volt",
+      "local_file": "contentstack/brands/volt/assets/images/gpu.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2880,
+      "bytes": 1981625,
+      "sha256": "1a3a9fcb323b9ce5782a4646637fc992715043bead057bd086dbcb843704a62f",
+      "content_type": "product",
+      "entry": "nvidia-geforce-rtx-5080",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "volt",
+      "local_file": "contentstack/brands/volt/assets/images/board.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2560,
+      "bytes": 1369122,
+      "sha256": "b3c6cdb236bf88b58770814ad7f15c60b8e186aa1278bfb4b6ec2b9c625368b6",
+      "content_type": "product",
+      "entry": "asus-rog-strix-x870e-e",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "volt",
+      "local_file": "contentstack/brands/volt/assets/images/ram.jpg",
+      "format": "jpeg",
+      "width": 2304,
+      "height": 1728,
+      "bytes": 1271190,
+      "sha256": "50721a20b999b77c083a66a1a15c1d4f5ddc12caae87310907a71290a97f17b6",
+      "content_type": "product",
+      "entry": "corsair-dominator-ddr5-64gb",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "volt",
+      "local_file": "contentstack/brands/volt/assets/images/board.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2560,
+      "bytes": 1369122,
+      "sha256": "b3c6cdb236bf88b58770814ad7f15c60b8e186aa1278bfb4b6ec2b9c625368b6",
+      "content_type": "product",
+      "entry": "samsung-990-pro-2-tb",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "volt",
+      "local_file": "contentstack/brands/volt/assets/images/cpu.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2562,
+      "bytes": 2881014,
+      "sha256": "56c64a99c69257fdfe7863f61cfbc8995dc0f593ceadb7604b7f3e6540788733",
+      "content_type": "collection",
+      "entry": "processors",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        312,
+        300
+      ]
+    },
+    {
+      "brand": "volt",
+      "local_file": "contentstack/brands/volt/assets/images/gpu.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2880,
+      "bytes": 1981625,
+      "sha256": "1a3a9fcb323b9ce5782a4646637fc992715043bead057bd086dbcb843704a62f",
+      "content_type": "collection",
+      "entry": "graphics-cards",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        312,
+        300
+      ]
+    },
+    {
+      "brand": "volt",
+      "local_file": "contentstack/brands/volt/assets/images/board.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2560,
+      "bytes": 1369122,
+      "sha256": "b3c6cdb236bf88b58770814ad7f15c60b8e186aa1278bfb4b6ec2b9c625368b6",
+      "content_type": "collection",
+      "entry": "motherboards",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        312,
+        300
+      ]
+    },
+    {
+      "brand": "volt",
+      "local_file": "contentstack/brands/volt/assets/images/ram.jpg",
+      "format": "jpeg",
+      "width": 2304,
+      "height": 1728,
+      "bytes": 1271190,
+      "sha256": "50721a20b999b77c083a66a1a15c1d4f5ddc12caae87310907a71290a97f17b6",
+      "content_type": "collection",
+      "entry": "memory-storage",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        312,
+        300
+      ]
+    },
+    {
+      "brand": "volt",
+      "local_file": "contentstack/brands/volt/assets/images/setup.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 3072,
+      "bytes": 3224944,
+      "sha256": "349696525dad13539b41600e48a732ccfff136fc8e05227f290c105f5b50a95b",
+      "content_type": "story",
+      "entry": "build-for-what-you-do",
+      "field": "cover.image",
+      "displayed_px_at_1440": [
+        623,
+        400
+      ]
+    },
+    {
+      "brand": "volt",
+      "local_file": "contentstack/brands/volt/assets/images/hero.jpg",
+      "format": "jpeg",
+      "width": 1376,
+      "height": 768,
+      "bytes": 559088,
+      "sha256": "ecc71b0c41e97b16841424101ba968acfaa5659b2a89a7609000c1741bb267b2",
+      "content_type": "page",
+      "entry": "home",
+      "field": "components.hero.image.image",
+      "displayed_px_at_1440": [
+        1440,
+        677
+      ]
+    }
+  ],
+  "unmapped": [
+    {
+      "local_file": "contentstack-homepages/volt/assets/assistant.webp",
+      "width": 241,
+      "height": 213,
+      "reason": "present in the folder but not used by config.js; belongs to a reference-only section (see doc 19)"
+    },
+    {
+      "local_file": "contentstack-homepages/volt/assets/gpu1.webp",
+      "width": 201,
+      "height": 187,
+      "reason": "present in the folder but not used by config.js; belongs to a reference-only section (see doc 19)"
+    },
+    {
+      "local_file": "contentstack-homepages/volt/assets/gpu2.webp",
+      "width": 232,
+      "height": 187,
+      "reason": "present in the folder but not used by config.js; belongs to a reference-only section (see doc 19)"
+    },
+    {
+      "local_file": "contentstack-homepages/volt/assets/reference.webp",
+      "width": 1024,
+      "height": 1536,
+      "reason": "design reference (full-page mockup), not content: never upload as an asset"
+    }
+  ],
+  "shared_files": {
+    "8df60f106dc1": [
+      "product:amd-ryzen-9-9950x",
+      "collection:processors"
+    ],
+    "7366d33e9fed": [
+      "product:nvidia-geforce-rtx-5080",
+      "collection:graphics-cards"
+    ],
+    "acb470f00724": [
+      "product:asus-rog-strix-x870e-e",
+      "collection:motherboards"
+    ],
+    "73640948fff0": [
+      "product:corsair-dominator-ddr5-64gb",
+      "collection:memory-storage"
+    ]
+  }
+}

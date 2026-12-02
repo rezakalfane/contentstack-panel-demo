@@ -1,0 +1,117 @@
+{
+  "global_field": {
+    "title": "Assistant configuration",
+    "uid": "assistant_configuration",
+    "description": "Contextual welcome, suggested questions and retrieval hints for the Ask AI assistant. Empty fields inherit the global defaults.",
+    "schema": [
+      {
+        "data_type": "boolean",
+        "display_name": "Show the assistant on this page",
+        "uid": "enabled",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": true
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Welcome title",
+        "uid": "welcome_title",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Welcome description",
+        "uid": "welcome_description",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Suggested questions",
+        "uid": "suggested_questions",
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "instruction": "One question per entry, as a visitor would ask it. Up to 6 are shown."
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Context label",
+        "uid": "context_label",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Context summary",
+        "uid": "context_summary",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Documentation topics",
+        "uid": "documentation_topics",
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "instruction": "Short phrases that help search find the right documentation. Hints only: they never restrict answers."
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Assistant call-to-action label",
+        "uid": "assistant_cta_label",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      }
+    ]
+  }
+}

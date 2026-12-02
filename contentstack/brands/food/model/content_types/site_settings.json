@@ -1,0 +1,784 @@
+{
+  "content_type": {
+    "title": "Site settings",
+    "uid": "site_settings",
+    "description": "Brand settings: navigation, benefits, footer, UI strings (theme tokens stay in CSS)",
+    "schema": [
+      {
+        "data_type": "text",
+        "display_name": "Title",
+        "uid": "title",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "_default": true
+        },
+        "mandatory": true,
+        "unique": true,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Slug",
+        "uid": "slug",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": true,
+        "unique": true,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Brand name",
+        "uid": "brand_name",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Tagline",
+        "uid": "tagline",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Announcement bar",
+        "uid": "announcement",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "group",
+        "display_name": "Navigation",
+        "uid": "navigation",
+        "schema": [
+          {
+            "data_type": "text",
+            "display_name": "Label",
+            "uid": "label",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Link",
+            "uid": "href",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false,
+            "non_localizable": true
+          }
+        ],
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "instruction": ""
+        }
+      },
+      {
+        "data_type": "group",
+        "display_name": "Benefits strip",
+        "uid": "usps",
+        "schema": [
+          {
+            "data_type": "text",
+            "display_name": "Icon",
+            "uid": "icon",
+            "display_type": "dropdown",
+            "enum": {
+              "advanced": false,
+              "choices": [
+                {
+                  "value": "shipping"
+                },
+                {
+                  "value": "returns"
+                },
+                {
+                  "value": "sustainability"
+                },
+                {
+                  "value": "quality"
+                },
+                {
+                  "value": "performance"
+                },
+                {
+                  "value": "delivery"
+                },
+                {
+                  "value": "personalization"
+                },
+                {
+                  "value": "brands"
+                },
+                {
+                  "value": "compatibility"
+                },
+                {
+                  "value": "advice"
+                },
+                {
+                  "value": "brand_kit"
+                },
+                {
+                  "value": "visual_editor"
+                },
+                {
+                  "value": "localization"
+                },
+                {
+                  "value": "lytics"
+                },
+                {
+                  "value": "personalize"
+                },
+                {
+                  "value": "search"
+                },
+                {
+                  "value": "agentic_rag"
+                },
+                {
+                  "value": "orchestration"
+                }
+              ]
+            },
+            "multiple": false,
+            "mandatory": false,
+            "unique": false,
+            "field_metadata": {
+              "description": "",
+              "default_value": ""
+            },
+            "non_localizable": true
+          },
+          {
+            "data_type": "text",
+            "display_name": "Mockup glyph",
+            "uid": "glyph",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false,
+            "non_localizable": true
+          },
+          {
+            "data_type": "text",
+            "display_name": "Title",
+            "uid": "title",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Detail",
+            "uid": "detail",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          }
+        ],
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "instruction": ""
+        }
+      },
+      {
+        "data_type": "group",
+        "display_name": "Newsletter",
+        "uid": "newsletter",
+        "schema": [
+          {
+            "data_type": "text",
+            "display_name": "Title",
+            "uid": "title",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Copy",
+            "uid": "copy",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3,
+              "multiline": true
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          }
+        ],
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "instruction": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Footer copy",
+        "uid": "footer_copy",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "group",
+        "display_name": "Footer columns",
+        "uid": "footer_columns",
+        "schema": [
+          {
+            "data_type": "text",
+            "display_name": "Title",
+            "uid": "title",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "group",
+            "display_name": "Links",
+            "uid": "links",
+            "schema": [
+              {
+                "data_type": "text",
+                "display_name": "Label",
+                "uid": "label",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false
+              },
+              {
+                "data_type": "text",
+                "display_name": "Link",
+                "uid": "href",
+                "field_metadata": {
+                  "description": "",
+                  "default_value": "",
+                  "version": 3
+                },
+                "mandatory": false,
+                "unique": false,
+                "multiple": false,
+                "non_localizable": true
+              }
+            ],
+            "multiple": true,
+            "mandatory": false,
+            "unique": false,
+            "field_metadata": {
+              "description": "",
+              "instruction": ""
+            }
+          }
+        ],
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "instruction": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Footer legal line",
+        "uid": "footer_legal",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Default currency",
+        "uid": "default_currency",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "EUR"
+            },
+            {
+              "value": "USD"
+            },
+            {
+              "value": "GBP"
+            },
+            {
+              "value": "CHF"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "group",
+        "display_name": "UI strings",
+        "uid": "ui_strings",
+        "schema": [
+          {
+            "data_type": "text",
+            "display_name": "Menu label",
+            "uid": "menu_label",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Search label",
+            "uid": "search_label",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Search placeholder",
+            "uid": "search_placeholder",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Search close",
+            "uid": "search_close",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Search no results",
+            "uid": "search_no_results",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Account label",
+            "uid": "account_label",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Account toast",
+            "uid": "account_toast",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Cart label",
+            "uid": "cart_label",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Cart title",
+            "uid": "cart_title",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Cart empty",
+            "uid": "cart_empty",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Cart total",
+            "uid": "cart_total",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Cart checkout",
+            "uid": "cart_checkout",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Checkout toast",
+            "uid": "checkout_toast",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Add label",
+            "uid": "add_label",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Remove label",
+            "uid": "remove_label",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Added toast",
+            "uid": "added_toast",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "View all",
+            "uid": "view_all",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Product caption",
+            "uid": "product_caption",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Collection toast",
+            "uid": "collection_toast",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Newsletter placeholder",
+            "uid": "newsletter_placeholder",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Newsletter button",
+            "uid": "newsletter_button",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Newsletter toast",
+            "uid": "newsletter_toast",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Locale label",
+            "uid": "locale_label",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Affinity toast",
+            "uid": "affinity_toast",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Question required",
+            "uid": "question_required",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "Demo suggestion prefix",
+            "uid": "demo_suggestion_prefix",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          }
+        ],
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "instruction": ""
+        }
+      },
+      {
+        "data_type": "global_field",
+        "display_name": "SEO",
+        "uid": "seo",
+        "reference_to": "seo",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "field_metadata": {
+          "description": ""
+        }
+      }
+    ],
+    "options": {
+      "is_page": false,
+      "singleton": true,
+      "title": "title",
+      "sub_title": [],
+      "url_pattern": "",
+      "url_prefix": ""
+    }
+  }
+}

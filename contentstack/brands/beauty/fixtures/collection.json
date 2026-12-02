@@ -1,0 +1,86 @@
+[
+  {
+    "key": "daily-barrier",
+    "fields": {
+      "title": "Daily Barrier Ritual",
+      "slug": "daily-barrier",
+      "kind": "category",
+      "image": {
+        "alt": "Daily Barrier Ritual",
+        "licence": "generated",
+        "credit": "LUMIÈRE template fixture"
+      },
+      "products": [
+        {
+          "$ref": "product:barrier-repair-serum"
+        },
+        {
+          "$ref": "product:botanical-cleansing-balm"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "skincare"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Rituel barrière quotidien",
+        "image": {
+          "alt": "Rituel barrière quotidien"
+        }
+      },
+      "de-de": {
+        "title": "Tägliches Barriere-Ritual",
+        "image": {
+          "alt": "Tägliches Barriere-Ritual"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "luminous-finish",
+    "fields": {
+      "title": "Luminous Finish",
+      "slug": "luminous-finish",
+      "kind": "category",
+      "image": {
+        "alt": "Luminous Finish",
+        "licence": "generated",
+        "credit": "LUMIÈRE template fixture"
+      },
+      "products": [
+        {
+          "$ref": "product:sheer-mineral-tint"
+        },
+        {
+          "$ref": "product:cedar-neroli-eau"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "makeup"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Éclat naturel",
+        "image": {
+          "alt": "Éclat naturel"
+        }
+      },
+      "de-de": {
+        "title": "Natürlicher Glow",
+        "image": {
+          "alt": "Natürlicher Glow"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

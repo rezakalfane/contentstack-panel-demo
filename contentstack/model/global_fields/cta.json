@@ -1,0 +1,64 @@
+{
+  "global_field": {
+    "title": "Call to action",
+    "uid": "cta",
+    "description": "Button label, link and style",
+    "schema": [
+      {
+        "data_type": "text",
+        "display_name": "Label",
+        "uid": "label",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Link (path or URL)",
+        "uid": "href",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Style",
+        "uid": "style",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "primary"
+            },
+            {
+              "value": "secondary"
+            },
+            {
+              "value": "ghost"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "primary"
+        },
+        "non_localizable": true
+      }
+    ]
+  }
+}

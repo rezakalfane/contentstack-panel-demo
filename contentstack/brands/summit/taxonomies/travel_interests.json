@@ -1,0 +1,34 @@
+{
+  "taxonomy": {
+    "uid": "travel_interests",
+    "name": "Travel interests",
+    "description": ""
+  },
+  "terms": [
+    {
+      "uid": "hiking",
+      "name": "Hiking",
+      "order": 1
+    },
+    {
+      "uid": "climbing",
+      "name": "Climbing",
+      "order": 2
+    },
+    {
+      "uid": "skiing",
+      "name": "Skiing",
+      "order": 3
+    },
+    {
+      "uid": "wellness",
+      "name": "Wellness",
+      "order": 4
+    },
+    {
+      "uid": "family",
+      "name": "Family",
+      "order": 5
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+[
+  {
+    "key": "site-settings",
+    "fields": {
+      "title": "VOLT",
+      "slug": "site-settings",
+      "brand_name": "⌁ VOLT",
+      "tagline": "High Performance Components",
+      "navigation": [
+        {
+          "label": "Components",
+          "href": "#products"
+        },
+        {
+          "label": "PC Builds",
+          "href": "#smarttools"
+        },
+        {
+          "label": "Deals",
+          "href": "#products"
+        },
+        {
+          "label": "Guides & Insights",
+          "href": "#journal"
+        },
+        {
+          "label": "Support",
+          "href": "#technology"
+        }
+      ],
+      "usps": [
+        {
+          "icon": "brands",
+          "glyph": "ϟ",
+          "title": "Top Brands",
+          "detail": "Latest technology"
+        },
+        {
+          "icon": "compatibility",
+          "glyph": "⬡",
+          "title": "Compatibility",
+          "detail": "Verified component fit"
+        },
+        {
+          "icon": "delivery",
+          "glyph": "▱",
+          "title": "Fast Delivery",
+          "detail": "Track every order"
+        },
+        {
+          "icon": "advice",
+          "glyph": "✧",
+          "title": "Expert Advice",
+          "detail": "Search and guided discovery"
+        }
+      ],
+      "newsletter": {
+        "title": "Stay Ahead with VOLT",
+        "copy": "New products, build guides, expert tips and exclusive offers — straight to your inbox."
+      },
+      "footer_copy": "High-performance PC components, expert guidance and personalized build experiences.",
+      "footer_columns": [
+        {
+          "title": "Shop",
+          "links": [
+            {
+              "label": "All Products",
+              "href": "#collections"
+            },
+            {
+              "label": "New Arrivals",
+              "href": "#collections"
+            },
+            {
+              "label": "Featured",
+              "href": "#collections"
+            },
+            {
+              "label": "Gift Cards",
+              "href": "#collections"
+            }
+          ]
+        },
+        {
+          "title": "Discover",
+          "links": [
+            {
+              "label": "Stories",
+              "href": "#collections"
+            },
+            {
+              "label": "Guides",
+              "href": "#collections"
+            },
+            {
+              "label": "Our Story",
+              "href": "#collections"
+            },
+            {
+              "label": "Sustainability",
+              "href": "#collections"
+            }
+          ]
+        },
+        {
+          "title": "Support",
+          "links": [
+            {
+              "label": "Contact Us",
+              "href": "#collections"
+            },
+            {
+              "label": "Shipping & Returns",
+              "href": "#collections"
+            },
+            {
+              "label": "FAQs",
+              "href": "#collections"
+            },
+            {
+              "label": "Warranty",
+              "href": "#collections"
+            }
+          ]
+        },
+        {
+          "title": "Company",
+          "links": [
+            {
+              "label": "About",
+              "href": "#collections"
+            },
+            {
+              "label": "Partners",
+              "href": "#collections"
+            },
+            {
+              "label": "Careers",
+              "href": "#collections"
+            },
+            {
+              "label": "Press",
+              "href": "#collections"
+            }
+          ]
+        }
+      ],
+      "footer_legal": "Privacy · Terms · Cookies · Accessibility · © 2026 ⌁ VOLT — Demo Concept",
+      "default_currency": "EUR",
+      "ui_strings": {
+        "menu_label": "Open menu",
+        "search_label": "Search",
+        "search_placeholder": "Search products, guides and collections…",
+        "search_close": "Close",
+        "search_no_results": "No results",
+        "account_label": "Account",
+        "account_toast": "Account sign-in is a demo placeholder",
+        "cart_label": "Cart",
+        "cart_title": "Your Cart",
+        "cart_empty": "Your cart is empty.",
+        "cart_total": "Total",
+        "cart_checkout": "Checkout",
+        "checkout_toast": "Checkout is intentionally disabled in this demo",
+        "add_label": "Add",
+        "remove_label": "Remove",
+        "added_toast": "Added to cart",
+        "view_all": "View All",
+        "product_caption": "Curated for you",
+        "collection_toast": "{name}: curated collection preview",
+        "newsletter_placeholder": "Your email address",
+        "newsletter_button": "Subscribe",
+        "newsletter_toast": "Thanks! Your subscription has been recorded for this demo.",
+        "locale_label": "English (EN) · Europe (EUR)",
+        "affinity_toast": "Audience preview: {value}",
+        "question_required": "Enter a question first.",
+        "demo_suggestion_prefix": "Demo suggestion:"
+      },
+      "seo": {
+        "meta_title": "VOLT — Experience Showcase",
+        "meta_description": "Volt — independent Contentstack concept homepage"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "VOLT",
+        "tagline": "Composants haute performance",
+        "navigation": [
+          {
+            "label": "Composants"
+          },
+          {
+            "label": "Configurations PC"
+          },
+          {
+            "label": "Promotions"
+          },
+          {
+            "label": "Guides et analyses"
+          },
+          {
+            "label": "Assistance"
+          }
+        ],
+        "usps": [
+          {
+            "title": "Grandes marques",
+            "detail": "Dernières technologies"
+          },
+          {
+            "title": "Compatibilité",
+            "detail": "Compatibilité des composants vérifiée"
+          },
+          {
+            "title": "Livraison rapide",
+            "detail": "Suivi de chaque commande"
+          },
+          {
+            "title": "Conseils d’experts",
+            "detail": "Recherche et découverte guidée"
+          }
+        ],
+        "newsletter": {
+          "title": "Gardez une longueur d’avance avec VOLT",
+          "copy": "Nouveautés produits, guides de configuration, conseils d’experts et offres exclusives directement dans votre boîte mail."
+        },
+        "footer_copy": "Composants PC haute performance, conseils d’experts et expériences de configuration personnalisées.",
+        "footer_columns": [
+          {
+            "title": "Boutique",
+            "links": [
+              {
+                "label": "Tous les produits"
+              },
+              {
+                "label": "Nouveautés"
+              },
+              {
+                "label": "En vedette"
+              },
+              {
+                "label": "Cartes cadeaux"
+              }
+            ]
+          },
+          {
+            "title": "Découvrir",
+            "links": [
+              {
+                "label": "Histoires"
+              },
+              {
+                "label": "Guides"
+              },
+              {
+                "label": "Notre histoire"
+              },
+              {
+                "label": "Durabilité"
+              }
+            ]
+          },
+          {
+            "title": "Assistance",
+            "links": [
+              {
+                "label": "Nous contacter"
+              },
+              {
+                "label": "Livraison et retours"
+              },
+              {
+                "label": "FAQ"
+              },
+              {
+                "label": "Garantie"
+              }
+            ]
+          },
+          {
+            "title": "Entreprise",
+            "links": [
+              {
+                "label": "À propos"
+              },
+              {
+                "label": "Partenaires"
+              },
+              {
+                "label": "Carrières"
+              },
+              {
+                "label": "Presse"
+              }
+            ]
+          }
+        ],
+        "footer_legal": "Confidentialité · Conditions · Cookies · Accessibilité · © 2026 ⌁ VOLT — Concept de démonstration",
+        "ui_strings": {
+          "menu_label": "Ouvrir le menu",
+          "search_label": "Rechercher",
+          "search_placeholder": "Rechercher produits, guides et collections…",
+          "search_close": "Fermer",
+          "search_no_results": "Aucun résultat",
+          "account_label": "Compte",
+          "account_toast": "La connexion au compte n’est qu’un espace de démonstration",
+          "cart_label": "Panier",
+          "cart_title": "Votre panier",
+          "cart_empty": "Votre panier est vide.",
+          "cart_total": "Total",
+          "cart_checkout": "Commander",
+          "checkout_toast": "Le paiement est volontairement désactivé dans cette démo",
+          "add_label": "Ajouter",
+          "remove_label": "Retirer",
+          "added_toast": "Ajouté au panier",
+          "view_all": "Tout voir",
+          "product_caption": "Sélectionné pour vous",
+          "collection_toast": "{name} : aperçu de la collection sélectionnée",
+          "newsletter_placeholder": "Votre adresse e-mail",
+          "newsletter_button": "S’inscrire",
+          "newsletter_toast": "Merci ! Votre inscription a bien été enregistrée pour cette démo.",
+          "locale_label": "Français (FR) · Europe (EUR)",
+          "affinity_toast": "Aperçu de l’audience : {value}",
+          "question_required": "Saisissez d’abord une question.",
+          "demo_suggestion_prefix": "Suggestion de démo :"
+        },
+        "seo": {
+          "meta_title": "VOLT — Vitrine d’expérience",
+          "meta_description": "Volt — page d’accueil conceptuelle Contentstack indépendante"
+        }
+      },
+      "de-de": {
+        "title": "VOLT",
+        "tagline": "Hochleistungskomponenten",
+        "navigation": [
+          {
+            "label": "Komponenten"
+          },
+          {
+            "label": "PC-Konfigurationen"
+          },
+          {
+            "label": "Angebote"
+          },
+          {
+            "label": "Ratgeber & Insights"
+          },
+          {
+            "label": "Support"
+          }
+        ],
+        "usps": [
+          {
+            "title": "Top-Marken",
+            "detail": "Neueste Technologie"
+          },
+          {
+            "title": "Kompatibilität",
+            "detail": "Geprüfte Komponentenkompatibilität"
+          },
+          {
+            "title": "Schnelle Lieferung",
+            "detail": "Jede Bestellung verfolgen"
+          },
+          {
+            "title": "Expertenberatung",
+            "detail": "Suche und geführte Auswahl"
+          }
+        ],
+        "newsletter": {
+          "title": "Bleiben Sie mit VOLT vorne",
+          "copy": "Neue Produkte, Konfigurationsleitfäden, Expertentipps und exklusive Angebote direkt in Ihr Postfach."
+        },
+        "footer_copy": "Hochleistungs-PC-Komponenten, Expertenberatung und personalisierte Konfigurationserlebnisse.",
+        "footer_columns": [
+          {
+            "title": "Shop",
+            "links": [
+              {
+                "label": "Alle Produkte"
+              },
+              {
+                "label": "Neuheiten"
+              },
+              {
+                "label": "Empfohlen"
+              },
+              {
+                "label": "Geschenkkarten"
+              }
+            ]
+          },
+          {
+            "title": "Entdecken",
+            "links": [
+              {
+                "label": "Geschichten"
+              },
+              {
+                "label": "Ratgeber"
+              },
+              {
+                "label": "Unsere Geschichte"
+              },
+              {
+                "label": "Nachhaltigkeit"
+              }
+            ]
+          },
+          {
+            "title": "Support",
+            "links": [
+              {
+                "label": "Kontakt"
+              },
+              {
+                "label": "Versand & Rückgabe"
+              },
+              {
+                "label": "FAQ"
+              },
+              {
+                "label": "Garantie"
+              }
+            ]
+          },
+          {
+            "title": "Unternehmen",
+            "links": [
+              {
+                "label": "Über uns"
+              },
+              {
+                "label": "Partner"
+              },
+              {
+                "label": "Karriere"
+              },
+              {
+                "label": "Presse"
+              }
+            ]
+          }
+        ],
+        "footer_legal": "Datenschutz · AGB · Cookies · Barrierefreiheit · © 2026 ⌁ VOLT — Demo-Konzept",
+        "ui_strings": {
+          "menu_label": "Menü öffnen",
+          "search_label": "Suche",
+          "search_placeholder": "Produkte, Ratgeber und Kollektionen suchen…",
+          "search_close": "Schließen",
+          "search_no_results": "Keine Ergebnisse",
+          "account_label": "Konto",
+          "account_toast": "Die Kontoanmeldung ist in dieser Demo nur ein Platzhalter",
+          "cart_label": "Warenkorb",
+          "cart_title": "Ihr Warenkorb",
+          "cart_empty": "Ihr Warenkorb ist leer.",
+          "cart_total": "Gesamt",
+          "cart_checkout": "Zur Kasse",
+          "checkout_toast": "Der Bezahlvorgang ist in dieser Demo bewusst deaktiviert",
+          "add_label": "Hinzufügen",
+          "remove_label": "Entfernen",
+          "added_toast": "Zum Warenkorb hinzugefügt",
+          "view_all": "Alle anzeigen",
+          "product_caption": "Für Sie ausgewählt",
+          "collection_toast": "{name}: Vorschau der ausgewählten Kollektion",
+          "newsletter_placeholder": "Ihre E-Mail-Adresse",
+          "newsletter_button": "Abonnieren",
+          "newsletter_toast": "Danke! Ihre Anmeldung wurde für diese Demo gespeichert.",
+          "locale_label": "Deutsch (DE) · Europa (EUR)",
+          "affinity_toast": "Zielgruppenvorschau: {value}",
+          "question_required": "Bitte geben Sie zuerst eine Frage ein.",
+          "demo_suggestion_prefix": "Demo-Vorschlag:"
+        },
+        "seo": {
+          "meta_title": "VOLT — Erlebnis-Showcase",
+          "meta_description": "Volt — eigenständige Contentstack-Konzept-Startseite"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

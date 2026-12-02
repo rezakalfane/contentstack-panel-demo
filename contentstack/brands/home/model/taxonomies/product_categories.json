@@ -1,0 +1,29 @@
+{
+  "taxonomy": {
+    "uid": "product_categories",
+    "name": "Product categories",
+    "description": "NORDHAUS (home template)"
+  },
+  "terms": [
+    {
+      "uid": "living",
+      "name": "Living",
+      "order": 1
+    },
+    {
+      "uid": "bedroom",
+      "name": "Bedroom",
+      "order": 2
+    },
+    {
+      "uid": "dining",
+      "name": "Dining",
+      "order": 3
+    },
+    {
+      "uid": "outdoor",
+      "name": "Outdoor",
+      "order": 4
+    }
+  ]
+}

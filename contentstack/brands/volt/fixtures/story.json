@@ -1,0 +1,47 @@
+[
+  {
+    "key": "build-for-what-you-do",
+    "fields": {
+      "title": "Build for What You Do",
+      "slug": "build-for-what-you-do",
+      "kicker": "PERFORMANCE INSIGHTS",
+      "summary": "Gaming, creation, AI or professional workloads — choose the right components and get the most from your system.",
+      "cover": {
+        "alt": "Gaming desktop setup",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "cta": {
+        "label": "Explore Build Guides",
+        "href": "#newsletter",
+        "style": "primary"
+      },
+      "taxonomies": []
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Une configuration pour chaque usage",
+        "kicker": "ANALYSES DE PERFORMANCE",
+        "summary": "Jeu, création, IA ou usages professionnels : choisissez les bons composants et tirez le meilleur de votre système.",
+        "cover": {
+          "alt": "Poste de jeu complet"
+        },
+        "cta": {
+          "label": "Explorer les guides de configuration"
+        }
+      },
+      "de-de": {
+        "title": "Die passende Konfiguration für jeden Einsatz",
+        "kicker": "PERFORMANCE-EINBLICKE",
+        "summary": "Gaming, Content-Erstellung, KI oder professionelle Workloads: Wählen Sie die passenden Komponenten und holen Sie das Maximum aus Ihrem System heraus.",
+        "cover": {
+          "alt": "Gaming-Desktop-Setup"
+        },
+        "cta": {
+          "label": "Konfigurationsleitfäden entdecken"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

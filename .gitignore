@@ -1,0 +1,35 @@
+node_modules/
+.next/
+.DS_Store
+
+# Local credentials (never commit). Only the documented examples are tracked.
+.env*
+!.env.example
+**/.env*
+!**/.env.example
+*.pem
+*.key
+*.token
+.contentstack/
+contentstack/.credentials/
+
+# Contentstack CLI logs (contain account emails) and session files
+logs/
+**/logs/
+*.log
+
+# Exports and seed state that can contain stack data or UIDs
+contentstack/exports/
+contentstack/.state/
+contentstack/seed/.state/
+_backup_*/
+
+# Solution Builder real run: generated content and state (API keys of sb- stacks)
+contentstack/solution/runs/
+*.tsbuildinfo
+__pycache__/
+*.pyc
+AGENTS.md
+.hub-data/
+**/.hub-data/
+.vercel

@@ -1,0 +1,47 @@
+[
+  {
+    "key": "designing-for-daylight",
+    "fields": {
+      "title": "Designing Rooms Around Northern Daylight",
+      "slug": "designing-for-daylight",
+      "kicker": "THE NORDHAUS JOURNAL",
+      "summary": "How timber grain, matte textiles, and honest dimensions age gracefully over decades.",
+      "cover": {
+        "alt": "Designing Rooms Around Northern Daylight",
+        "licence": "generated",
+        "credit": "NORDHAUS template fixture"
+      },
+      "cta": {
+        "label": "Read the Story",
+        "href": "#newsletter",
+        "style": "primary"
+      },
+      "taxonomies": []
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Concevoir des pièces autour de la lumière du jour",
+        "kicker": "LE JOURNAL NORDHAUS",
+        "summary": "Comment le veinage du bois, les textiles mats et les justes proportions traversent les décennies.",
+        "cover": {
+          "alt": "Concevoir des pièces autour de la lumière du jour"
+        },
+        "cta": {
+          "label": "Lire l'article"
+        }
+      },
+      "de-de": {
+        "title": "Räume rund um das Tageslicht gestalten",
+        "kicker": "DAS NORDHAUS-JOURNAL",
+        "summary": "Wie Holzmaserung, matte Textilien und ehrliche Maße über Jahrzehnte hinweg reifen.",
+        "cover": {
+          "alt": "Räume rund um das Tageslicht gestalten"
+        },
+        "cta": {
+          "label": "Beitrag lesen"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

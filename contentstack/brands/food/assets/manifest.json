@@ -1,0 +1,102 @@
+{
+  "brand": "food",
+  "upload_status": "READY (local high-res template assets)",
+  "entries": [
+    {
+      "brand": "food",
+      "local_file": "contentstack/brands/food/assets/images/hero.jpg",
+      "format": "jpeg",
+      "width": 1376,
+      "height": 768,
+      "bytes": 879165,
+      "sha256": "8e8b576d8e588873d291886fea49fb73e8922174f8258f4aa2d0a11c8cc77809",
+      "content_type": "page",
+      "entry": "home",
+      "field": "components[0].hero.image.image"
+    },
+    {
+      "brand": "food",
+      "local_file": "contentstack/brands/food/assets/images/early-harvest-olive-oil.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 706528,
+      "sha256": "3de4c23803c499908e701408df218df3d646a2fa8e5cd03954e4270defb77d26",
+      "content_type": "product",
+      "entry": "early-harvest-olive-oil",
+      "field": "image.image"
+    },
+    {
+      "brand": "food",
+      "local_file": "contentstack/brands/food/assets/images/piedmont-hazelnut-praline.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 749093,
+      "sha256": "f2f84ac3ad7cf2cc80d67c15195bce791d3076ec01f9fce5bb95c10a8fdb0d84",
+      "content_type": "product",
+      "entry": "piedmont-hazelnut-praline",
+      "field": "image.image"
+    },
+    {
+      "brand": "food",
+      "local_file": "contentstack/brands/food/assets/images/bergamot-sparkling-tea.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 750310,
+      "sha256": "795ee95c118675310a551a16c35664234a6e24ef5365c040a438d862b1fe202e",
+      "content_type": "product",
+      "entry": "bergamot-sparkling-tea",
+      "field": "image.image"
+    },
+    {
+      "brand": "food",
+      "local_file": "contentstack/brands/food/assets/images/harvest-tasting-box.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 838478,
+      "sha256": "a2054cdec6db0dd01efacb353da4ce915722d6da41292d07c4b31b6619b2e48f",
+      "content_type": "product",
+      "entry": "harvest-tasting-box",
+      "field": "image.image"
+    },
+    {
+      "brand": "food",
+      "local_file": "contentstack/brands/food/assets/images/early-harvest-olive-oil.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 706528,
+      "sha256": "3de4c23803c499908e701408df218df3d646a2fa8e5cd03954e4270defb77d26",
+      "content_type": "collection",
+      "entry": "everyday-pantry",
+      "field": "image.image"
+    },
+    {
+      "brand": "food",
+      "local_file": "contentstack/brands/food/assets/images/harvest-tasting-box.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 838478,
+      "sha256": "a2054cdec6db0dd01efacb353da4ce915722d6da41292d07c4b31b6619b2e48f",
+      "content_type": "collection",
+      "entry": "table-and-gifting",
+      "field": "image.image"
+    },
+    {
+      "brand": "food",
+      "local_file": "contentstack/brands/food/assets/images/story-growers.jpg",
+      "format": "jpeg",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1109100,
+      "sha256": "d9386dbc07eff50275190e644238d45695f8d361f65be9adb910ce5b7da1d10a",
+      "content_type": "story",
+      "entry": "meet-the-harvest-growers",
+      "field": "cover.image"
+    }
+  ]
+}

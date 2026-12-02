@@ -1,0 +1,24 @@
+{
+  "taxonomy": {
+    "uid": "styles",
+    "name": "Styles",
+    "description": "NORDHAUS (home template)"
+  },
+  "terms": [
+    {
+      "uid": "scandinavian",
+      "name": "Scandinavian",
+      "order": 1
+    },
+    {
+      "uid": "industrial",
+      "name": "Industrial",
+      "order": 2
+    },
+    {
+      "uid": "classic",
+      "name": "Classic",
+      "order": 3
+    }
+  ]
+}

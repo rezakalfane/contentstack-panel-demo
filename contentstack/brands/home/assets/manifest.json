@@ -1,0 +1,102 @@
+{
+  "brand": "home",
+  "upload_status": "READY (local high-res template assets)",
+  "entries": [
+    {
+      "brand": "home",
+      "local_file": "contentstack/brands/home/assets/images/hero.jpg",
+      "format": "jpeg",
+      "width": 1376,
+      "height": 768,
+      "bytes": 758778,
+      "sha256": "eeb07714c617bdd3c44cf43aacfebaa6ae7c398bed0788495e37a595a6d6f825",
+      "content_type": "page",
+      "entry": "home",
+      "field": "components[0].hero.image.image"
+    },
+    {
+      "brand": "home",
+      "local_file": "contentstack/brands/home/assets/images/fjord-oak-dining-table.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 739956,
+      "sha256": "48574cac345c821655ab11713c18406eda1070bb12a5e6f3fe6fd4d1aab2b34a",
+      "content_type": "product",
+      "entry": "fjord-oak-dining-table",
+      "field": "image.image"
+    },
+    {
+      "brand": "home",
+      "local_file": "contentstack/brands/home/assets/images/atelier-linen-sofa.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 750522,
+      "sha256": "7b42282acb81718c12a728b10ef288b1fac50825233097f5436c2759bab1f3c8",
+      "content_type": "product",
+      "entry": "atelier-linen-sofa",
+      "field": "image.image"
+    },
+    {
+      "brand": "home",
+      "local_file": "contentstack/brands/home/assets/images/sola-bedside-lamp.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 690700,
+      "sha256": "8e998775fb3bd2bcde1436f17d226afb2519866a60e9976b057510713c6292be",
+      "content_type": "product",
+      "entry": "sola-bedside-lamp",
+      "field": "image.image"
+    },
+    {
+      "brand": "home",
+      "local_file": "contentstack/brands/home/assets/images/veranda-teak-chair.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 823414,
+      "sha256": "9375e384ecea81d88be58bd05762b8a300c2c6e2f175ca440f16a02a82c08222",
+      "content_type": "product",
+      "entry": "veranda-teak-chair",
+      "field": "image.image"
+    },
+    {
+      "brand": "home",
+      "local_file": "contentstack/brands/home/assets/images/atelier-linen-sofa.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 750522,
+      "sha256": "7b42282acb81718c12a728b10ef288b1fac50825233097f5436c2759bab1f3c8",
+      "content_type": "collection",
+      "entry": "warm-living",
+      "field": "image.image"
+    },
+    {
+      "brand": "home",
+      "local_file": "contentstack/brands/home/assets/images/fjord-oak-dining-table.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 739956,
+      "sha256": "48574cac345c821655ab11713c18406eda1070bb12a5e6f3fe6fd4d1aab2b34a",
+      "content_type": "collection",
+      "entry": "gather-and-dine",
+      "field": "image.image"
+    },
+    {
+      "brand": "home",
+      "local_file": "contentstack/brands/home/assets/images/story-daylight.jpg",
+      "format": "jpeg",
+      "width": 1376,
+      "height": 768,
+      "bytes": 690587,
+      "sha256": "b14526caed5d961ce900a30de83c48ed8807b37293dd210dbb3902c66c45cd83",
+      "content_type": "story",
+      "entry": "designing-for-daylight",
+      "field": "cover.image"
+    }
+  ]
+}

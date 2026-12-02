@@ -1,0 +1,19 @@
+{
+  "taxonomy": {
+    "uid": "audience",
+    "name": "Audience",
+    "description": "MAISON (MB-1A.2)"
+  },
+  "terms": [
+    {
+      "uid": "women",
+      "name": "Women",
+      "order": 1
+    },
+    {
+      "uid": "men",
+      "name": "Men",
+      "order": 2
+    }
+  ]
+}

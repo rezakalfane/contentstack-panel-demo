@@ -1,0 +1,152 @@
+[
+  {
+    "key": "knitwear",
+    "fields": {
+      "title": "Knitwear",
+      "slug": "knitwear",
+      "kind": "category",
+      "image": {
+        "alt": "Knitwear",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "products": [
+        {
+          "$ref": "product:cashmere-ribbed-knit"
+        },
+        {
+          "$ref": "product:signature-knitwear"
+        }
+      ],
+      "taxonomies": []
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Maille",
+        "image": {
+          "alt": "Maille"
+        }
+      },
+      "de-de": {
+        "title": "Strickware",
+        "image": {
+          "alt": "Strickware"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "accessories",
+    "fields": {
+      "title": "Accessories",
+      "slug": "accessories",
+      "kind": "category",
+      "image": {
+        "alt": "Accessories",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "products": [
+        {
+          "$ref": "product:atelier-leather-bag"
+        },
+        {
+          "$ref": "product:silk-signature-scarf"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "accessories"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Accessoires",
+        "image": {
+          "alt": "Accessoires"
+        }
+      },
+      "de-de": {
+        "title": "Accessoires",
+        "image": {
+          "alt": "Accessoires"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "outerwear",
+    "fields": {
+      "title": "Outerwear",
+      "slug": "outerwear",
+      "kind": "category",
+      "image": {
+        "alt": "Outerwear",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "products": [
+        {
+          "$ref": "product:tailored-wool-coat"
+        }
+      ],
+      "taxonomies": []
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Vestes et manteaux",
+        "image": {
+          "alt": "Vestes et manteaux"
+        }
+      },
+      "de-de": {
+        "title": "Oberbekleidung",
+        "image": {
+          "alt": "Oberbekleidung"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "signature-pieces",
+    "fields": {
+      "title": "Signature Pieces",
+      "slug": "signature-pieces",
+      "kind": "curated",
+      "image": {
+        "alt": "Signature Pieces",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "products": [
+        {
+          "$ref": "product:silk-signature-scarf"
+        },
+        {
+          "$ref": "product:signature-knitwear"
+        }
+      ],
+      "taxonomies": []
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Pièces signature",
+        "image": {
+          "alt": "Pièces signature"
+        }
+      },
+      "de-de": {
+        "title": "Signature-Stücke",
+        "image": {
+          "alt": "Signature-Stücke"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

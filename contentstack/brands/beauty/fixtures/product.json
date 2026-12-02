@@ -1,0 +1,369 @@
+[
+  {
+    "key": "barrier-repair-serum",
+    "fields": {
+      "title": "Barrier Repair Serum",
+      "slug": "barrier-repair-serum",
+      "price_amount": 68,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Barrier Repair Serum",
+        "licence": "generated",
+        "credit": "LUMIÈRE template fixture"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "skincare"
+        },
+        {
+          "taxonomy_uid": "concerns",
+          "term_uid": "hydration"
+        }
+      ],
+      "brand_attributes": {
+        "product_type": "Serum",
+        "skin_types": [
+          "Dry",
+          "Sensitive"
+        ],
+        "key_ingredients": [
+          "Ceramides",
+          "Squalane"
+        ],
+        "volume_ml": 30,
+        "finish": "Dewy",
+        "routine_step": "Treat",
+        "certifications": [
+          "Vegan",
+          "Fragrance-free"
+        ],
+        "usage": "Apply 3 drops morning and evening to damp skin."
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Sérum réparateur barrière",
+        "image": {
+          "alt": "Sérum réparateur barrière"
+        },
+        "brand_attributes": {
+          "product_type": "Sérum",
+          "skin_types": [
+            "Sèche",
+            "Sensible"
+          ],
+          "key_ingredients": [
+            "Céramides",
+            "Squalane"
+          ],
+          "finish": "Lumineux",
+          "routine_step": "Traiter",
+          "certifications": [
+            "Végan",
+            "Sans parfum"
+          ],
+          "usage": "Appliquer 3 gouttes matin et soir sur peau humide."
+        }
+      },
+      "de-de": {
+        "title": "Barriere-Reparaturserum",
+        "image": {
+          "alt": "Barriere-Reparaturserum"
+        },
+        "brand_attributes": {
+          "product_type": "Serum",
+          "skin_types": [
+            "Trocken",
+            "Empfindlich"
+          ],
+          "key_ingredients": [
+            "Ceramide",
+            "Squalan"
+          ],
+          "finish": "Strahlend",
+          "routine_step": "Pflegen",
+          "certifications": [
+            "Vegan",
+            "Parfümfrei"
+          ],
+          "usage": "Morgens und abends 3 Tropfen auf feuchte Haut auftragen."
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "botanical-cleansing-balm",
+    "fields": {
+      "title": "Botanical Cleansing Balm",
+      "slug": "botanical-cleansing-balm",
+      "price_amount": 44,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Botanical Cleansing Balm",
+        "licence": "generated",
+        "credit": "LUMIÈRE template fixture"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "skincare"
+        },
+        {
+          "taxonomy_uid": "concerns",
+          "term_uid": "sensitivity"
+        }
+      ],
+      "brand_attributes": {
+        "product_type": "Cleanser",
+        "skin_types": [
+          "All skin types",
+          "Sensitive"
+        ],
+        "key_ingredients": [
+          "Oat lipid",
+          "Chamomile"
+        ],
+        "volume_ml": 100,
+        "finish": "Soft",
+        "routine_step": "Cleanse",
+        "certifications": [
+          "Dermatologist tested"
+        ],
+        "usage": "Massage onto dry skin and rinse with warm water."
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Baume démaquillant botanique",
+        "image": {
+          "alt": "Baume démaquillant botanique"
+        },
+        "brand_attributes": {
+          "product_type": "Nettoyant",
+          "skin_types": [
+            "Tous types",
+            "Sensible"
+          ],
+          "key_ingredients": [
+            "Lipide d'avoine",
+            "Camomille"
+          ],
+          "finish": "Doux",
+          "routine_step": "Nettoyer",
+          "certifications": [
+            "Testé dermatologiquement"
+          ],
+          "usage": "Masser sur peau sèche puis rincer à l'eau tiède."
+        }
+      },
+      "de-de": {
+        "title": "Botanischer Reinigungsbalsam",
+        "image": {
+          "alt": "Botanischer Reinigungsbalsam"
+        },
+        "brand_attributes": {
+          "product_type": "Reiniger",
+          "skin_types": [
+            "Alle Hauttypen",
+            "Empfindlich"
+          ],
+          "key_ingredients": [
+            "Haferlipid",
+            "Kamille"
+          ],
+          "finish": "Sanft",
+          "routine_step": "Reinigen",
+          "certifications": [
+            "Dermatologisch getestet"
+          ],
+          "usage": "Auf trockene Haut einmassieren und warm abspülen."
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "sheer-mineral-tint",
+    "fields": {
+      "title": "Sheer Mineral Skin Tint",
+      "slug": "sheer-mineral-tint",
+      "price_amount": 52,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Sheer Mineral Skin Tint",
+        "licence": "generated",
+        "credit": "LUMIÈRE template fixture"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "makeup"
+        },
+        {
+          "taxonomy_uid": "concerns",
+          "term_uid": "radiance"
+        }
+      ],
+      "brand_attributes": {
+        "product_type": "Skin tint",
+        "skin_types": [
+          "Normal",
+          "Combination"
+        ],
+        "key_ingredients": [
+          "Zinc oxide",
+          "Niacinamide"
+        ],
+        "volume_ml": 35,
+        "shade": "Warm Ivory",
+        "finish": "Natural satin",
+        "routine_step": "Protect",
+        "certifications": [
+          "Non-comedogenic"
+        ],
+        "usage": "Blend evenly across face as the last morning step."
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Voile minéral teinté",
+        "image": {
+          "alt": "Voile minéral teinté"
+        },
+        "brand_attributes": {
+          "product_type": "Fluide teinté",
+          "skin_types": [
+            "Normale",
+            "Mixte"
+          ],
+          "key_ingredients": [
+            "Oxyde de zinc",
+            "Niacinamide"
+          ],
+          "shade": "Ivoire chaud",
+          "finish": "Satiné naturel",
+          "routine_step": "Protéger",
+          "certifications": [
+            "Non comédogène"
+          ],
+          "usage": "Estomper uniformément en dernière étape du matin."
+        }
+      },
+      "de-de": {
+        "title": "Leichter Mineral-Hautton",
+        "image": {
+          "alt": "Leichter Mineral-Hautton"
+        },
+        "brand_attributes": {
+          "product_type": "Skin Tint",
+          "skin_types": [
+            "Normal",
+            "Mischhaut"
+          ],
+          "key_ingredients": [
+            "Zinkoxid",
+            "Niacinamid"
+          ],
+          "shade": "Warmes Elfenbein",
+          "finish": "Natürliches Satin",
+          "routine_step": "Schützen",
+          "certifications": [
+            "Nicht komedogen"
+          ],
+          "usage": "Als letzten Schritt morgens gleichmäßig verblenden."
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "cedar-neroli-eau",
+    "fields": {
+      "title": "Cedar & Neroli Eau de Parfum",
+      "slug": "cedar-neroli-eau",
+      "price_amount": 115,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Cedar & Neroli Eau de Parfum",
+        "licence": "generated",
+        "credit": "LUMIÈRE template fixture"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "fragrance"
+        },
+        {
+          "taxonomy_uid": "concerns",
+          "term_uid": "radiance"
+        }
+      ],
+      "brand_attributes": {
+        "product_type": "Eau de parfum",
+        "skin_types": [
+          "All skin types"
+        ],
+        "key_ingredients": [
+          "Atlas cedar",
+          "Bitter orange blossom"
+        ],
+        "volume_ml": 50,
+        "finish": "Dry woody",
+        "routine_step": "Finish",
+        "certifications": [
+          "Cruelty-free"
+        ],
+        "usage": "Mist onto pulse points."
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Eau de parfum Cèdre & Néroli",
+        "image": {
+          "alt": "Eau de parfum Cèdre & Néroli"
+        },
+        "brand_attributes": {
+          "product_type": "Eau de parfum",
+          "skin_types": [
+            "Tous types"
+          ],
+          "key_ingredients": [
+            "Cèdre de l'Atlas",
+            "Fleur d'oranger"
+          ],
+          "finish": "Boisé sec",
+          "routine_step": "Finaliser",
+          "certifications": [
+            "Cruelty-free"
+          ],
+          "usage": "Vaporiser sur les points de pulsation."
+        }
+      },
+      "de-de": {
+        "title": "Eau de Parfum Zeder & Neroli",
+        "image": {
+          "alt": "Eau de Parfum Zeder & Neroli"
+        },
+        "brand_attributes": {
+          "product_type": "Eau de Parfum",
+          "skin_types": [
+            "Alle Hauttypen"
+          ],
+          "key_ingredients": [
+            "Atlaszeder",
+            "Bitterorangenblüte"
+          ],
+          "finish": "Holzig-trocken",
+          "routine_step": "Finish",
+          "certifications": [
+            "Tierversuchsfrei"
+          ],
+          "usage": "Auf Pulspunkte aufsprühen."
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

@@ -1,0 +1,165 @@
+[
+  {
+    "key": "processors",
+    "fields": {
+      "title": "Processors",
+      "slug": "processors",
+      "kind": "category",
+      "image": {
+        "alt": "Processors",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "products": [
+        {
+          "$ref": "product:amd-ryzen-9-9950x"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "cpus"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Processeurs",
+        "image": {
+          "alt": "Processeurs"
+        }
+      },
+      "de-de": {
+        "title": "Prozessoren",
+        "image": {
+          "alt": "Prozessoren"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "graphics-cards",
+    "fields": {
+      "title": "Graphics Cards",
+      "slug": "graphics-cards",
+      "kind": "category",
+      "image": {
+        "alt": "Graphics Cards",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "products": [
+        {
+          "$ref": "product:nvidia-geforce-rtx-5080"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "gpus"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Cartes graphiques",
+        "image": {
+          "alt": "Cartes graphiques"
+        }
+      },
+      "de-de": {
+        "title": "Grafikkarten",
+        "image": {
+          "alt": "Grafikkarten"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "motherboards",
+    "fields": {
+      "title": "Motherboards",
+      "slug": "motherboards",
+      "kind": "category",
+      "image": {
+        "alt": "Motherboards",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "products": [
+        {
+          "$ref": "product:asus-rog-strix-x870e-e"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "motherboards"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Cartes mères",
+        "image": {
+          "alt": "Cartes mères"
+        }
+      },
+      "de-de": {
+        "title": "Mainboards",
+        "image": {
+          "alt": "Mainboards"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "memory-storage",
+    "fields": {
+      "title": "Memory & Storage",
+      "slug": "memory-storage",
+      "kind": "category",
+      "image": {
+        "alt": "Memory & Storage",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "products": [
+        {
+          "$ref": "product:corsair-dominator-ddr5-64gb"
+        },
+        {
+          "$ref": "product:samsung-990-pro-2-tb"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "memory"
+        },
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "storage"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Mémoire et stockage",
+        "image": {
+          "alt": "Mémoire et stockage"
+        }
+      },
+      "de-de": {
+        "title": "Arbeitsspeicher & Speicher",
+        "image": {
+          "alt": "Arbeitsspeicher & Speicher"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

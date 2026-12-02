@@ -1,0 +1,2131 @@
+{
+ "brand": "volt",
+ "stack": "volt-experience",
+ "region": "eu",
+ "source": "cma-readonly-export",
+ "note": "TEMPORARY source: Content Management API, read-only. Delivery API tokens do not exist yet for this stack.",
+ "exported_at": "2026-11-19T22:46:09Z",
+ "locales": {
+  "en-us": {
+   "product": [
+    {
+     "title": "NVIDIA GeForce RTX 5080",
+     "slug": "nvidia-geforce-rtx-5080",
+     "price_amount": 1199,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "NVIDIA GeForce RTX 5080",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/volt-gpu.webp",
+       "filename": "volt-gpu.webp",
+       "content_type": "image/webp",
+       "title": "volt-gpu",
+       "description": "NVIDIA GeForce RTX 5080",
+       "dimensions": null,
+       "file_size": "6794"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "gpus"
+      }
+     ],
+     "brand_attributes": {
+      "component_category": "gpu",
+      "manufacturer": "NVIDIA"
+     },
+     "uid": "sample_uid_002",
+     "tags": []
+    },
+    {
+     "title": "Corsair Dominator DDR5 64GB",
+     "slug": "corsair-dominator-ddr5-64gb",
+     "price_amount": 329,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "Corsair Dominator DDR5 64GB",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/volt-ram.webp",
+       "filename": "volt-ram.webp",
+       "content_type": "image/webp",
+       "title": "volt-ram",
+       "description": "Corsair Dominator DDR5 64GB",
+       "dimensions": null,
+       "file_size": "7170"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "memory"
+      }
+     ],
+     "brand_attributes": {
+      "component_category": "memory",
+      "manufacturer": "Corsair",
+      "memory_type": "DDR5",
+      "memory_capacity_gb": 64
+     },
+     "uid": "sample_uid_004",
+     "tags": []
+    },
+    {
+     "title": "ASUS ROG Strix X870E-E",
+     "slug": "asus-rog-strix-x870e-e",
+     "price_amount": 499,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "ASUS ROG Strix X870E-E",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/volt-board.webp",
+       "filename": "volt-board.webp",
+       "content_type": "image/webp",
+       "title": "volt-board",
+       "description": "ASUS ROG Strix X870E-E",
+       "dimensions": null,
+       "file_size": "6732"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "motherboards"
+      }
+     ],
+     "brand_attributes": {
+      "component_category": "motherboard",
+      "manufacturer": "ASUS"
+     },
+     "uid": "sample_uid_006",
+     "tags": []
+    },
+    {
+     "title": "AMD Ryzen 9 9950X",
+     "slug": "amd-ryzen-9-9950x",
+     "price_amount": 699,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "AMD Ryzen 9 9950X",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_007",
+       "url": "/presentation/volt-cpu.webp",
+       "filename": "volt-cpu.webp",
+       "content_type": "image/webp",
+       "title": "volt-cpu",
+       "description": "AMD Ryzen 9 9950X",
+       "dimensions": null,
+       "file_size": "6352"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "cpus"
+      }
+     ],
+     "brand_attributes": {
+      "component_category": "cpu",
+      "manufacturer": "AMD"
+     },
+     "uid": "sample_uid_008",
+     "tags": []
+    },
+    {
+     "title": "Samsung 990 PRO 2 TB",
+     "slug": "samsung-990-pro-2-tb",
+     "price_amount": 169,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "Samsung 990 PRO 2 TB",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_009",
+       "url": "/presentation/volt-ssd.webp",
+       "filename": "volt-ssd.webp",
+       "content_type": "image/webp",
+       "title": "volt-ssd",
+       "description": "Samsung 990 PRO 2 TB",
+       "dimensions": null,
+       "file_size": "6116"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "storage"
+      }
+     ],
+     "brand_attributes": {
+      "component_category": "storage",
+      "manufacturer": "Samsung",
+      "storage_capacity_gb": 2000
+     },
+     "uid": "sample_uid_010",
+     "tags": []
+    }
+   ],
+   "collection": [
+    {
+     "title": "Processors",
+     "slug": "processors",
+     "kind": "category",
+     "image": {
+      "alt": "Processors",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_007",
+       "url": "/presentation/volt-cpu.webp",
+       "filename": "volt-cpu.webp",
+       "content_type": "image/webp",
+       "title": "volt-cpu",
+       "description": "AMD Ryzen 9 9950X",
+       "dimensions": null,
+       "file_size": "6352"
+      }
+     },
+     "products": [
+      {
+       "slug": "amd-ryzen-9-9950x"
+      }
+     ],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "cpus"
+      }
+     ],
+     "uid": "sample_uid_011",
+     "tags": []
+    },
+    {
+     "title": "Motherboards",
+     "slug": "motherboards",
+     "kind": "category",
+     "image": {
+      "alt": "Motherboards",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/volt-board.webp",
+       "filename": "volt-board.webp",
+       "content_type": "image/webp",
+       "title": "volt-board",
+       "description": "ASUS ROG Strix X870E-E",
+       "dimensions": null,
+       "file_size": "6732"
+      }
+     },
+     "products": [
+      {
+       "slug": "asus-rog-strix-x870e-e"
+      }
+     ],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "motherboards"
+      }
+     ],
+     "uid": "sample_uid_012",
+     "tags": []
+    },
+    {
+     "title": "Memory & Storage",
+     "slug": "memory-storage",
+     "kind": "category",
+     "image": {
+      "alt": "Memory & Storage",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/volt-ram.webp",
+       "filename": "volt-ram.webp",
+       "content_type": "image/webp",
+       "title": "volt-ram",
+       "description": "Corsair Dominator DDR5 64GB",
+       "dimensions": null,
+       "file_size": "7170"
+      }
+     },
+     "products": [
+      {
+       "slug": "corsair-dominator-ddr5-64gb"
+      },
+      {
+       "slug": "samsung-990-pro-2-tb"
+      }
+     ],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "memory"
+      },
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "storage"
+      }
+     ],
+     "uid": "sample_uid_013",
+     "tags": []
+    },
+    {
+     "title": "Graphics Cards",
+     "slug": "graphics-cards",
+     "kind": "category",
+     "image": {
+      "alt": "Graphics Cards",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/volt-gpu.webp",
+       "filename": "volt-gpu.webp",
+       "content_type": "image/webp",
+       "title": "volt-gpu",
+       "description": "NVIDIA GeForce RTX 5080",
+       "dimensions": null,
+       "file_size": "6794"
+      }
+     },
+     "products": [
+      {
+       "slug": "nvidia-geforce-rtx-5080"
+      }
+     ],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "gpus"
+      }
+     ],
+     "uid": "sample_uid_014",
+     "tags": []
+    }
+   ],
+   "story": [
+    {
+     "title": "Build for What You Do",
+     "slug": "build-for-what-you-do",
+     "kicker": "PERFORMANCE INSIGHTS",
+     "summary": "Gaming, creation, AI or professional workloads — choose the right components and get the most from your system.",
+     "cover": {
+      "alt": "Gaming desktop setup",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_015",
+       "url": "/presentation/volt-setup.webp",
+       "filename": "volt-setup.webp",
+       "content_type": "image/webp",
+       "title": "volt-setup",
+       "description": "Gaming desktop setup",
+       "dimensions": null,
+       "file_size": "18084"
+      }
+     },
+     "cta": {
+      "label": "Explore Build Guides",
+      "href": "#newsletter",
+      "style": "primary"
+     },
+     "taxonomies": [],
+     "uid": "sample_uid_016",
+     "tags": []
+    }
+   ],
+   "page": [
+    {
+     "title": "Home",
+     "slug": "home",
+     "url": "/",
+     "seo": {
+      "meta_title": "VOLT — Experience Showcase",
+      "meta_description": "Volt — independent Contentstack concept homepage"
+     },
+     "components": [
+      {
+       "hero": {
+        "eyebrow": "PC COMPONENTS & BUILDS",
+        "headline": "BUILD HIGHER",
+        "headline_accent": "PERFORMANCE",
+        "subtitle": "Next-generation components, expert guidance and AI-powered recommendations.",
+        "image": {
+         "alt": "Premium RGB gaming PC build with neon blue and lime lighting",
+         "licence": "generated",
+         "credit": "AI-generated mockup image (see asset manifest)"
+        },
+        "cta_primary": {
+         "label": "Build Your PC",
+         "href": "#smarttools",
+         "style": "primary"
+        },
+        "cta_secondary": {
+         "label": "Explore Components",
+         "href": "#products",
+         "style": "secondary"
+        }
+       }
+      },
+      {
+       "collection_tiles": {
+        "kicker": "DISCOVER HARDWARE",
+        "title": "Shop by Component",
+        "collections": [
+         {
+          "uid": "sample_uid_011",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_014",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_012",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_013",
+          "_content_type_uid": "collection"
+         }
+        ]
+       }
+      },
+      {
+       "product_grid": {
+        "kicker": "PUSH THE LIMITS",
+        "title": "Featured Components",
+        "filters": [
+         {
+          "label": "All",
+          "value": "all",
+          "match_terms": []
+         },
+         {
+          "label": "CPU / GPU",
+          "value": "compute",
+          "match_terms": [
+           "cpus",
+           "gpus",
+           "motherboards"
+          ]
+         },
+         {
+          "label": "Memory",
+          "value": "memory",
+          "match_terms": [
+           "memory"
+          ]
+         },
+         {
+          "label": "Storage",
+          "value": "storage",
+          "match_terms": [
+           "storage"
+          ]
+         }
+        ],
+        "products": [
+         {
+          "uid": "sample_uid_008",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_002",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_006",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_004",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_010",
+          "_content_type_uid": "product"
+         }
+        ]
+       }
+      },
+      {
+       "assistant_panel": {
+        "eyebrow": "HYBRID DISCOVERY · CONCEPT",
+        "title": "Search & Build Smarter",
+        "copy": "Use product specifications, compatibility data and expert knowledge to refine your next build.",
+        "placeholder": "Ask about GPU, CPU or compatibility…",
+        "button": "Explore Recommendation",
+        "demo_response": "Start with your primary workload, budget, platform socket and GPU clearance; verify compatibility against structured specifications before purchase.",
+        "secondary_eyebrow": "EXPERIENCE CAPABILITIES",
+        "secondary_title": "VOLT Assistant",
+        "points": [
+         "Hybrid keyword and semantic search",
+         "Knowledge-grounded technical advice",
+         "Deterministic compatibility checks",
+         "Side-by-side product comparison"
+        ]
+       }
+      },
+      {
+       "story_feature": {
+        "story": [
+         {
+          "uid": "sample_uid_016",
+          "_content_type_uid": "story"
+         }
+        ]
+       }
+      },
+      {
+       "platform_showcase": {
+        "eyebrow": "POWERED BY CONTENTSTACK",
+        "title": "Composable Product Discovery",
+        "copy": "A modular showcase of search, agentic knowledge, product content, and external orchestration services.",
+        "cta": {
+         "label": "Explore the Experience",
+         "href": "#newsletter",
+         "style": "primary"
+        },
+        "features": [
+         {
+          "icon": "search",
+          "glyph": "⌕",
+          "title": "Search Engine",
+          "copy": "Hybrid keyword and semantic discovery."
+         },
+         {
+          "icon": "agentic_rag",
+          "glyph": "✦",
+          "title": "Agentic RAG",
+          "copy": "Technical answers grounded in source material."
+         },
+         {
+          "icon": "orchestration",
+          "glyph": "⇄",
+          "title": "Orchestration",
+          "copy": "Connect specialized tools through explicit interfaces."
+         }
+        ]
+       }
+      }
+     ],
+     "uid": "sample_uid_017",
+     "tags": []
+    }
+   ],
+   "site_settings": [
+    {
+     "title": "VOLT",
+     "slug": "site-settings",
+     "brand_name": "⌁ VOLT",
+     "tagline": "High Performance Components",
+     "navigation": [
+      {
+       "label": "Components",
+       "href": "#products"
+      },
+      {
+       "label": "PC Builds",
+       "href": "#smarttools"
+      },
+      {
+       "label": "Deals",
+       "href": "#products"
+      },
+      {
+       "label": "Guides & Insights",
+       "href": "#journal"
+      },
+      {
+       "label": "Support",
+       "href": "#technology"
+      }
+     ],
+     "usps": [
+      {
+       "icon": "brands",
+       "glyph": "ϟ",
+       "title": "Top Brands",
+       "detail": "Latest technology"
+      },
+      {
+       "icon": "compatibility",
+       "glyph": "⬡",
+       "title": "Compatibility",
+       "detail": "Verified component fit"
+      },
+      {
+       "icon": "delivery",
+       "glyph": "▱",
+       "title": "Fast Delivery",
+       "detail": "Track every order"
+      },
+      {
+       "icon": "advice",
+       "glyph": "✧",
+       "title": "Expert Advice",
+       "detail": "Search and guided discovery"
+      }
+     ],
+     "newsletter": {
+      "title": "Stay Ahead with VOLT",
+      "copy": "New products, build guides, expert tips and exclusive offers — straight to your inbox."
+     },
+     "footer_copy": "High-performance PC components, expert guidance and personalized build experiences.",
+     "footer_columns": [
+      {
+       "title": "Shop",
+       "links": [
+        {
+         "label": "All Products",
+         "href": "#collections"
+        },
+        {
+         "label": "New Arrivals",
+         "href": "#collections"
+        },
+        {
+         "label": "Featured",
+         "href": "#collections"
+        },
+        {
+         "label": "Gift Cards",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Discover",
+       "links": [
+        {
+         "label": "Stories",
+         "href": "#collections"
+        },
+        {
+         "label": "Guides",
+         "href": "#collections"
+        },
+        {
+         "label": "Our Story",
+         "href": "#collections"
+        },
+        {
+         "label": "Sustainability",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Support",
+       "links": [
+        {
+         "label": "Contact Us",
+         "href": "#collections"
+        },
+        {
+         "label": "Shipping & Returns",
+         "href": "#collections"
+        },
+        {
+         "label": "FAQs",
+         "href": "#collections"
+        },
+        {
+         "label": "Warranty",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Company",
+       "links": [
+        {
+         "label": "About",
+         "href": "#collections"
+        },
+        {
+         "label": "Partners",
+         "href": "#collections"
+        },
+        {
+         "label": "Careers",
+         "href": "#collections"
+        },
+        {
+         "label": "Press",
+         "href": "#collections"
+        }
+       ]
+      }
+     ],
+     "footer_legal": "Privacy · Terms · Cookies · Accessibility · © 2026 ⌁ VOLT — Demo Concept",
+     "default_currency": "EUR",
+     "ui_strings": {
+      "menu_label": "Open menu",
+      "search_label": "Search",
+      "search_placeholder": "Search products, guides and collections…",
+      "search_close": "Close",
+      "search_no_results": "No results",
+      "account_label": "Account",
+      "account_toast": "Account sign-in is a demo placeholder",
+      "cart_label": "Cart",
+      "cart_title": "Your Cart",
+      "cart_empty": "Your cart is empty.",
+      "cart_total": "Total",
+      "cart_checkout": "Checkout",
+      "checkout_toast": "Checkout is intentionally disabled in this demo",
+      "add_label": "Add",
+      "remove_label": "Remove",
+      "added_toast": "Added to cart",
+      "view_all": "View All",
+      "product_caption": "Curated for you",
+      "collection_toast": "{name}: curated collection preview",
+      "newsletter_placeholder": "Your email address",
+      "newsletter_button": "Subscribe",
+      "newsletter_toast": "Thanks! Your subscription has been recorded for this demo.",
+      "locale_label": "English (EN) · Europe (EUR)",
+      "affinity_toast": "Audience preview: {value}",
+      "question_required": "Enter a question first.",
+      "demo_suggestion_prefix": "Demo suggestion:"
+     },
+     "seo": {
+      "meta_title": "VOLT — Experience Showcase",
+      "meta_description": "Volt — independent Contentstack concept homepage"
+     },
+     "uid": "sample_uid_018",
+     "tags": []
+    }
+   ]
+  },
+  "fr-fr": {
+   "product": [
+    {
+     "uid": "sample_uid_010",
+     "brand_attributes": {
+      "component_category": "storage",
+      "manufacturer": "Samsung",
+      "storage_capacity_gb": 2000
+     },
+     "image": {
+      "alt": "Samsung 990 PRO 2 TB",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_009",
+       "url": "/presentation/volt-ssd.webp",
+       "filename": "volt-ssd.webp",
+       "content_type": "image/webp",
+       "title": "volt-ssd",
+       "description": "Samsung 990 PRO 2 TB",
+       "dimensions": null,
+       "file_size": "6116"
+      }
+     },
+     "price_amount": 169,
+     "price_currency": "EUR",
+     "slug": "samsung-990-pro-2-tb",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "storage"
+      }
+     ],
+     "title": "Samsung 990 PRO 2 TB"
+    },
+    {
+     "uid": "sample_uid_004",
+     "brand_attributes": {
+      "component_category": "memory",
+      "manufacturer": "Corsair",
+      "memory_type": "DDR5",
+      "memory_capacity_gb": 64
+     },
+     "image": {
+      "alt": "Corsair Dominator DDR5 64GB",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/volt-ram.webp",
+       "filename": "volt-ram.webp",
+       "content_type": "image/webp",
+       "title": "volt-ram",
+       "description": "Corsair Dominator DDR5 64GB",
+       "dimensions": null,
+       "file_size": "7170"
+      }
+     },
+     "price_amount": 329,
+     "price_currency": "EUR",
+     "slug": "corsair-dominator-ddr5-64gb",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "memory"
+      }
+     ],
+     "title": "Corsair Dominator DDR5 64GB"
+    },
+    {
+     "uid": "sample_uid_006",
+     "brand_attributes": {
+      "component_category": "motherboard",
+      "manufacturer": "ASUS"
+     },
+     "image": {
+      "alt": "ASUS ROG Strix X870E-E",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/volt-board.webp",
+       "filename": "volt-board.webp",
+       "content_type": "image/webp",
+       "title": "volt-board",
+       "description": "ASUS ROG Strix X870E-E",
+       "dimensions": null,
+       "file_size": "6732"
+      }
+     },
+     "price_amount": 499,
+     "price_currency": "EUR",
+     "slug": "asus-rog-strix-x870e-e",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "motherboards"
+      }
+     ],
+     "title": "ASUS ROG Strix X870E-E"
+    },
+    {
+     "uid": "sample_uid_002",
+     "brand_attributes": {
+      "component_category": "gpu",
+      "manufacturer": "NVIDIA"
+     },
+     "image": {
+      "alt": "NVIDIA GeForce RTX 5080",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/volt-gpu.webp",
+       "filename": "volt-gpu.webp",
+       "content_type": "image/webp",
+       "title": "volt-gpu",
+       "description": "NVIDIA GeForce RTX 5080",
+       "dimensions": null,
+       "file_size": "6794"
+      }
+     },
+     "price_amount": 1199,
+     "price_currency": "EUR",
+     "slug": "nvidia-geforce-rtx-5080",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "gpus"
+      }
+     ],
+     "title": "NVIDIA GeForce RTX 5080"
+    },
+    {
+     "uid": "sample_uid_008",
+     "brand_attributes": {
+      "component_category": "cpu",
+      "manufacturer": "AMD"
+     },
+     "image": {
+      "alt": "AMD Ryzen 9 9950X",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_007",
+       "url": "/presentation/volt-cpu.webp",
+       "filename": "volt-cpu.webp",
+       "content_type": "image/webp",
+       "title": "volt-cpu",
+       "description": "AMD Ryzen 9 9950X",
+       "dimensions": null,
+       "file_size": "6352"
+      }
+     },
+     "price_amount": 699,
+     "price_currency": "EUR",
+     "slug": "amd-ryzen-9-9950x",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "cpus"
+      }
+     ],
+     "title": "AMD Ryzen 9 9950X"
+    }
+   ],
+   "collection": [
+    {
+     "uid": "sample_uid_013",
+     "image": {
+      "alt": "Mémoire et stockage",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/volt-ram.webp",
+       "filename": "volt-ram.webp",
+       "content_type": "image/webp",
+       "title": "volt-ram",
+       "description": "Corsair Dominator DDR5 64GB",
+       "dimensions": null,
+       "file_size": "7170"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "corsair-dominator-ddr5-64gb"
+      },
+      {
+       "slug": "samsung-990-pro-2-tb"
+      }
+     ],
+     "slug": "memory-storage",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "memory"
+      },
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "storage"
+      }
+     ],
+     "title": "Mémoire et stockage"
+    },
+    {
+     "uid": "sample_uid_012",
+     "image": {
+      "alt": "Cartes mères",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/volt-board.webp",
+       "filename": "volt-board.webp",
+       "content_type": "image/webp",
+       "title": "volt-board",
+       "description": "ASUS ROG Strix X870E-E",
+       "dimensions": null,
+       "file_size": "6732"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "asus-rog-strix-x870e-e"
+      }
+     ],
+     "slug": "motherboards",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "motherboards"
+      }
+     ],
+     "title": "Cartes mères"
+    },
+    {
+     "uid": "sample_uid_014",
+     "image": {
+      "alt": "Cartes graphiques",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/volt-gpu.webp",
+       "filename": "volt-gpu.webp",
+       "content_type": "image/webp",
+       "title": "volt-gpu",
+       "description": "NVIDIA GeForce RTX 5080",
+       "dimensions": null,
+       "file_size": "6794"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "nvidia-geforce-rtx-5080"
+      }
+     ],
+     "slug": "graphics-cards",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "gpus"
+      }
+     ],
+     "title": "Cartes graphiques"
+    },
+    {
+     "uid": "sample_uid_011",
+     "image": {
+      "alt": "Processeurs",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_007",
+       "url": "/presentation/volt-cpu.webp",
+       "filename": "volt-cpu.webp",
+       "content_type": "image/webp",
+       "title": "volt-cpu",
+       "description": "AMD Ryzen 9 9950X",
+       "dimensions": null,
+       "file_size": "6352"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "amd-ryzen-9-9950x"
+      }
+     ],
+     "slug": "processors",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "cpus"
+      }
+     ],
+     "title": "Processeurs"
+    }
+   ],
+   "story": [
+    {
+     "uid": "sample_uid_016",
+     "cover": {
+      "alt": "Poste de jeu complet",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_015",
+       "url": "/presentation/volt-setup.webp",
+       "filename": "volt-setup.webp",
+       "content_type": "image/webp",
+       "title": "volt-setup",
+       "description": "Gaming desktop setup",
+       "dimensions": null,
+       "file_size": "18084"
+      }
+     },
+     "cta": {
+      "label": "Explorer les guides de configuration",
+      "href": "#newsletter",
+      "style": "primary"
+     },
+     "kicker": "ANALYSES DE PERFORMANCE",
+     "slug": "build-for-what-you-do",
+     "summary": "Jeu, création, IA ou usages professionnels : choisissez les bons composants et tirez le meilleur de votre système.",
+     "tags": [],
+     "taxonomies": [],
+     "title": "Une configuration pour chaque usage"
+    }
+   ],
+   "page": [
+    {
+     "uid": "sample_uid_017",
+     "components": [
+      {
+       "hero": {
+        "eyebrow": "COMPOSANTS ET CONFIGURATIONS PC",
+        "headline": "ATTEIGNEZ",
+        "headline_accent": "PERFORMANCE",
+        "subtitle": "Composants de nouvelle génération, conseils d’experts et recommandations propulsées par l’IA.",
+        "image": {
+         "alt": "Configuration PC gaming RGB haut de gamme, éclairage bleu néon et vert citron",
+         "licence": "generated",
+         "credit": "AI-generated mockup image (see asset manifest)"
+        },
+        "cta_primary": {
+         "label": "Configurez votre PC",
+         "href": "#smarttools",
+         "style": "primary"
+        },
+        "cta_secondary": {
+         "label": "Explorer les composants",
+         "href": "#products",
+         "style": "secondary"
+        }
+       }
+      },
+      {
+       "collection_tiles": {
+        "kicker": "DÉCOUVREZ LE MATÉRIEL",
+        "title": "Acheter par composant",
+        "collections": [
+         {
+          "uid": "sample_uid_011",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_014",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_012",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_013",
+          "_content_type_uid": "collection"
+         }
+        ]
+       }
+      },
+      {
+       "product_grid": {
+        "kicker": "REPOUSSEZ LES LIMITES",
+        "title": "Composants phares",
+        "filters": [
+         {
+          "label": "Tout",
+          "value": "all",
+          "match_terms": []
+         },
+         {
+          "label": "CPU / GPU",
+          "value": "compute",
+          "match_terms": [
+           "cpus",
+           "gpus",
+           "motherboards"
+          ]
+         },
+         {
+          "label": "Mémoire",
+          "value": "memory",
+          "match_terms": [
+           "memory"
+          ]
+         },
+         {
+          "label": "Stockage",
+          "value": "storage",
+          "match_terms": [
+           "storage"
+          ]
+         }
+        ],
+        "products": [
+         {
+          "uid": "sample_uid_008",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_002",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_006",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_004",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_010",
+          "_content_type_uid": "product"
+         }
+        ]
+       }
+      },
+      {
+       "assistant_panel": {
+        "eyebrow": "DÉCOUVERTE HYBRIDE · CONCEPT",
+        "title": "Rechercher et configurer plus intelligemment",
+        "copy": "Utilisez les caractéristiques produits, les données de compatibilité et l’expertise pour affiner votre prochaine configuration.",
+        "placeholder": "Posez une question sur le GPU, le CPU ou la compatibilité…",
+        "button": "Voir la recommandation",
+        "demo_response": "Commencez par votre usage principal, votre budget, le socket de votre plateforme et l’espace disponible pour le GPU ; vérifiez la compatibilité à partir des caractéristiques structurées avant l’achat.",
+        "secondary_eyebrow": "FONCTIONNALITÉS DE L’EXPÉRIENCE",
+        "secondary_title": "Assistant VOLT",
+        "points": [
+         "Recherche hybride par mots-clés et sémantique",
+         "Conseils techniques fondés sur la documentation",
+         "Contrôles de compatibilité déterministes",
+         "Comparaison de produits côte à côte"
+        ]
+       }
+      },
+      {
+       "story_feature": {
+        "story": [
+         {
+          "uid": "sample_uid_016",
+          "_content_type_uid": "story"
+         }
+        ]
+       }
+      },
+      {
+       "platform_showcase": {
+        "eyebrow": "PROPULSÉ PAR CONTENTSTACK",
+        "title": "Découverte produit composable",
+        "copy": "Une vitrine modulaire de la recherche, des connaissances agentiques, du contenu produit et des services d’orchestration externes.",
+        "cta": {
+         "label": "Découvrir l’expérience",
+         "href": "#newsletter",
+         "style": "primary"
+        },
+        "features": [
+         {
+          "icon": "search",
+          "glyph": "⌕",
+          "title": "Moteur de recherche",
+          "copy": "Découverte hybride par mots-clés et sémantique."
+         },
+         {
+          "icon": "agentic_rag",
+          "glyph": "✦",
+          "title": "Agentic RAG",
+          "copy": "Réponses techniques fondées sur les sources."
+         },
+         {
+          "icon": "orchestration",
+          "glyph": "⇄",
+          "title": "Orchestration",
+          "copy": "Connectez des outils spécialisés via des interfaces explicites."
+         }
+        ]
+       }
+      }
+     ],
+     "seo": {
+      "meta_title": "VOLT — Vitrine d’expérience",
+      "meta_description": "Volt — page d’accueil conceptuelle Contentstack indépendante"
+     },
+     "slug": "home",
+     "tags": [],
+     "title": "Accueil",
+     "url": "/"
+    }
+   ],
+   "site_settings": [
+    {
+     "uid": "sample_uid_018",
+     "brand_name": "⌁ VOLT",
+     "default_currency": "EUR",
+     "footer_columns": [
+      {
+       "title": "Boutique",
+       "links": [
+        {
+         "label": "Tous les produits",
+         "href": "#collections"
+        },
+        {
+         "label": "Nouveautés",
+         "href": "#collections"
+        },
+        {
+         "label": "En vedette",
+         "href": "#collections"
+        },
+        {
+         "label": "Cartes cadeaux",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Découvrir",
+       "links": [
+        {
+         "label": "Histoires",
+         "href": "#collections"
+        },
+        {
+         "label": "Guides",
+         "href": "#collections"
+        },
+        {
+         "label": "Notre histoire",
+         "href": "#collections"
+        },
+        {
+         "label": "Durabilité",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Assistance",
+       "links": [
+        {
+         "label": "Nous contacter",
+         "href": "#collections"
+        },
+        {
+         "label": "Livraison et retours",
+         "href": "#collections"
+        },
+        {
+         "label": "FAQ",
+         "href": "#collections"
+        },
+        {
+         "label": "Garantie",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Entreprise",
+       "links": [
+        {
+         "label": "À propos",
+         "href": "#collections"
+        },
+        {
+         "label": "Partenaires",
+         "href": "#collections"
+        },
+        {
+         "label": "Carrières",
+         "href": "#collections"
+        },
+        {
+         "label": "Presse",
+         "href": "#collections"
+        }
+       ]
+      }
+     ],
+     "footer_copy": "Composants PC haute performance, conseils d’experts et expériences de configuration personnalisées.",
+     "footer_legal": "Confidentialité · Conditions · Cookies · Accessibilité · © 2026 ⌁ VOLT — Concept de démonstration",
+     "navigation": [
+      {
+       "label": "Composants",
+       "href": "#products"
+      },
+      {
+       "label": "Configurations PC",
+       "href": "#smarttools"
+      },
+      {
+       "label": "Promotions",
+       "href": "#products"
+      },
+      {
+       "label": "Guides et analyses",
+       "href": "#journal"
+      },
+      {
+       "label": "Assistance",
+       "href": "#technology"
+      }
+     ],
+     "newsletter": {
+      "title": "Gardez une longueur d’avance avec VOLT",
+      "copy": "Nouveautés produits, guides de configuration, conseils d’experts et offres exclusives directement dans votre boîte mail."
+     },
+     "seo": {
+      "meta_title": "VOLT — Vitrine d’expérience",
+      "meta_description": "Volt — page d’accueil conceptuelle Contentstack indépendante"
+     },
+     "slug": "site-settings",
+     "tagline": "Composants haute performance",
+     "tags": [],
+     "title": "VOLT",
+     "ui_strings": {
+      "menu_label": "Ouvrir le menu",
+      "search_label": "Rechercher",
+      "search_placeholder": "Rechercher produits, guides et collections…",
+      "search_close": "Fermer",
+      "search_no_results": "Aucun résultat",
+      "account_label": "Compte",
+      "account_toast": "La connexion au compte n’est qu’un espace de démonstration",
+      "cart_label": "Panier",
+      "cart_title": "Votre panier",
+      "cart_empty": "Votre panier est vide.",
+      "cart_total": "Total",
+      "cart_checkout": "Commander",
+      "checkout_toast": "Le paiement est volontairement désactivé dans cette démo",
+      "add_label": "Ajouter",
+      "remove_label": "Retirer",
+      "added_toast": "Ajouté au panier",
+      "view_all": "Tout voir",
+      "product_caption": "Sélectionné pour vous",
+      "collection_toast": "{name} : aperçu de la collection sélectionnée",
+      "newsletter_placeholder": "Votre adresse e-mail",
+      "newsletter_button": "S’inscrire",
+      "newsletter_toast": "Merci ! Votre inscription a bien été enregistrée pour cette démo.",
+      "locale_label": "Français (FR) · Europe (EUR)",
+      "affinity_toast": "Aperçu de l’audience : {value}",
+      "question_required": "Saisissez d’abord une question.",
+      "demo_suggestion_prefix": "Suggestion de démo :"
+     },
+     "usps": [
+      {
+       "icon": "brands",
+       "glyph": "ϟ",
+       "title": "Grandes marques",
+       "detail": "Dernières technologies"
+      },
+      {
+       "icon": "compatibility",
+       "glyph": "⬡",
+       "title": "Compatibilité",
+       "detail": "Compatibilité des composants vérifiée"
+      },
+      {
+       "icon": "delivery",
+       "glyph": "▱",
+       "title": "Livraison rapide",
+       "detail": "Suivi de chaque commande"
+      },
+      {
+       "icon": "advice",
+       "glyph": "✧",
+       "title": "Conseils d’experts",
+       "detail": "Recherche et découverte guidée"
+      }
+     ]
+    }
+   ]
+  },
+  "de-de": {
+   "product": [
+    {
+     "uid": "sample_uid_010",
+     "brand_attributes": {
+      "component_category": "storage",
+      "manufacturer": "Samsung",
+      "storage_capacity_gb": 2000
+     },
+     "image": {
+      "alt": "Samsung 990 PRO 2 TB",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_009",
+       "url": "/presentation/volt-ssd.webp",
+       "filename": "volt-ssd.webp",
+       "content_type": "image/webp",
+       "title": "volt-ssd",
+       "description": "Samsung 990 PRO 2 TB",
+       "dimensions": null,
+       "file_size": "6116"
+      }
+     },
+     "price_amount": 169,
+     "price_currency": "EUR",
+     "slug": "samsung-990-pro-2-tb",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "storage"
+      }
+     ],
+     "title": "Samsung 990 PRO 2 TB"
+    },
+    {
+     "uid": "sample_uid_004",
+     "brand_attributes": {
+      "component_category": "memory",
+      "manufacturer": "Corsair",
+      "memory_type": "DDR5",
+      "memory_capacity_gb": 64
+     },
+     "image": {
+      "alt": "Corsair Dominator DDR5 64GB",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/volt-ram.webp",
+       "filename": "volt-ram.webp",
+       "content_type": "image/webp",
+       "title": "volt-ram",
+       "description": "Corsair Dominator DDR5 64GB",
+       "dimensions": null,
+       "file_size": "7170"
+      }
+     },
+     "price_amount": 329,
+     "price_currency": "EUR",
+     "slug": "corsair-dominator-ddr5-64gb",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "memory"
+      }
+     ],
+     "title": "Corsair Dominator DDR5 64GB"
+    },
+    {
+     "uid": "sample_uid_006",
+     "brand_attributes": {
+      "component_category": "motherboard",
+      "manufacturer": "ASUS"
+     },
+     "image": {
+      "alt": "ASUS ROG Strix X870E-E",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/volt-board.webp",
+       "filename": "volt-board.webp",
+       "content_type": "image/webp",
+       "title": "volt-board",
+       "description": "ASUS ROG Strix X870E-E",
+       "dimensions": null,
+       "file_size": "6732"
+      }
+     },
+     "price_amount": 499,
+     "price_currency": "EUR",
+     "slug": "asus-rog-strix-x870e-e",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "motherboards"
+      }
+     ],
+     "title": "ASUS ROG Strix X870E-E"
+    },
+    {
+     "uid": "sample_uid_002",
+     "brand_attributes": {
+      "component_category": "gpu",
+      "manufacturer": "NVIDIA"
+     },
+     "image": {
+      "alt": "NVIDIA GeForce RTX 5080",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/volt-gpu.webp",
+       "filename": "volt-gpu.webp",
+       "content_type": "image/webp",
+       "title": "volt-gpu",
+       "description": "NVIDIA GeForce RTX 5080",
+       "dimensions": null,
+       "file_size": "6794"
+      }
+     },
+     "price_amount": 1199,
+     "price_currency": "EUR",
+     "slug": "nvidia-geforce-rtx-5080",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "gpus"
+      }
+     ],
+     "title": "NVIDIA GeForce RTX 5080"
+    },
+    {
+     "uid": "sample_uid_008",
+     "brand_attributes": {
+      "component_category": "cpu",
+      "manufacturer": "AMD"
+     },
+     "image": {
+      "alt": "AMD Ryzen 9 9950X",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_007",
+       "url": "/presentation/volt-cpu.webp",
+       "filename": "volt-cpu.webp",
+       "content_type": "image/webp",
+       "title": "volt-cpu",
+       "description": "AMD Ryzen 9 9950X",
+       "dimensions": null,
+       "file_size": "6352"
+      }
+     },
+     "price_amount": 699,
+     "price_currency": "EUR",
+     "slug": "amd-ryzen-9-9950x",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "cpus"
+      }
+     ],
+     "title": "AMD Ryzen 9 9950X"
+    }
+   ],
+   "collection": [
+    {
+     "uid": "sample_uid_013",
+     "image": {
+      "alt": "Arbeitsspeicher & Speicher",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/volt-ram.webp",
+       "filename": "volt-ram.webp",
+       "content_type": "image/webp",
+       "title": "volt-ram",
+       "description": "Corsair Dominator DDR5 64GB",
+       "dimensions": null,
+       "file_size": "7170"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "corsair-dominator-ddr5-64gb"
+      },
+      {
+       "slug": "samsung-990-pro-2-tb"
+      }
+     ],
+     "slug": "memory-storage",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "memory"
+      },
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "storage"
+      }
+     ],
+     "title": "Arbeitsspeicher & Speicher"
+    },
+    {
+     "uid": "sample_uid_012",
+     "image": {
+      "alt": "Mainboards",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/volt-board.webp",
+       "filename": "volt-board.webp",
+       "content_type": "image/webp",
+       "title": "volt-board",
+       "description": "ASUS ROG Strix X870E-E",
+       "dimensions": null,
+       "file_size": "6732"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "asus-rog-strix-x870e-e"
+      }
+     ],
+     "slug": "motherboards",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "motherboards"
+      }
+     ],
+     "title": "Mainboards"
+    },
+    {
+     "uid": "sample_uid_014",
+     "image": {
+      "alt": "Grafikkarten",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/volt-gpu.webp",
+       "filename": "volt-gpu.webp",
+       "content_type": "image/webp",
+       "title": "volt-gpu",
+       "description": "NVIDIA GeForce RTX 5080",
+       "dimensions": null,
+       "file_size": "6794"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "nvidia-geforce-rtx-5080"
+      }
+     ],
+     "slug": "graphics-cards",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "gpus"
+      }
+     ],
+     "title": "Grafikkarten"
+    },
+    {
+     "uid": "sample_uid_011",
+     "image": {
+      "alt": "Prozessoren",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_007",
+       "url": "/presentation/volt-cpu.webp",
+       "filename": "volt-cpu.webp",
+       "content_type": "image/webp",
+       "title": "volt-cpu",
+       "description": "AMD Ryzen 9 9950X",
+       "dimensions": null,
+       "file_size": "6352"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "amd-ryzen-9-9950x"
+      }
+     ],
+     "slug": "processors",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "cpus"
+      }
+     ],
+     "title": "Prozessoren"
+    }
+   ],
+   "story": [
+    {
+     "uid": "sample_uid_016",
+     "cover": {
+      "alt": "Gaming-Desktop-Setup",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_015",
+       "url": "/presentation/volt-setup.webp",
+       "filename": "volt-setup.webp",
+       "content_type": "image/webp",
+       "title": "volt-setup",
+       "description": "Gaming desktop setup",
+       "dimensions": null,
+       "file_size": "18084"
+      }
+     },
+     "cta": {
+      "label": "Konfigurationsleitfäden entdecken",
+      "href": "#newsletter",
+      "style": "primary"
+     },
+     "kicker": "PERFORMANCE-EINBLICKE",
+     "slug": "build-for-what-you-do",
+     "summary": "Gaming, Content-Erstellung, KI oder professionelle Workloads: Wählen Sie die passenden Komponenten und holen Sie das Maximum aus Ihrem System heraus.",
+     "tags": [],
+     "taxonomies": [],
+     "title": "Die passende Konfiguration für jeden Einsatz"
+    }
+   ],
+   "page": [
+    {
+     "uid": "sample_uid_017",
+     "components": [
+      {
+       "hero": {
+        "eyebrow": "PC-KOMPONENTEN & KONFIGURATIONEN",
+        "headline": "STEIGERN SIE",
+        "headline_accent": "LEISTUNG",
+        "subtitle": "Komponenten der nächsten Generation, Expertenberatung und KI-gestützte Empfehlungen.",
+        "image": {
+         "alt": "Premium-RGB-Gaming-PC mit neonblauer und limettengrüner Beleuchtung",
+         "licence": "generated",
+         "credit": "AI-generated mockup image (see asset manifest)"
+        },
+        "cta_primary": {
+         "label": "Ihren PC konfigurieren",
+         "href": "#smarttools",
+         "style": "primary"
+        },
+        "cta_secondary": {
+         "label": "Komponenten entdecken",
+         "href": "#products",
+         "style": "secondary"
+        }
+       }
+      },
+      {
+       "collection_tiles": {
+        "kicker": "HARDWARE ENTDECKEN",
+        "title": "Nach Komponente einkaufen",
+        "collections": [
+         {
+          "uid": "sample_uid_011",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_014",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_012",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_013",
+          "_content_type_uid": "collection"
+         }
+        ]
+       }
+      },
+      {
+       "product_grid": {
+        "kicker": "GRENZEN ÜBERWINDEN",
+        "title": "Empfohlene Komponenten",
+        "filters": [
+         {
+          "label": "Alle",
+          "value": "all",
+          "match_terms": []
+         },
+         {
+          "label": "CPU / GPU",
+          "value": "compute",
+          "match_terms": [
+           "cpus",
+           "gpus",
+           "motherboards"
+          ]
+         },
+         {
+          "label": "Speicher",
+          "value": "memory",
+          "match_terms": [
+           "memory"
+          ]
+         },
+         {
+          "label": "Massenspeicher",
+          "value": "storage",
+          "match_terms": [
+           "storage"
+          ]
+         }
+        ],
+        "products": [
+         {
+          "uid": "sample_uid_008",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_002",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_006",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_004",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_010",
+          "_content_type_uid": "product"
+         }
+        ]
+       }
+      },
+      {
+       "assistant_panel": {
+        "eyebrow": "HYBRIDE SUCHE · KONZEPT",
+        "title": "Intelligenter suchen und konfigurieren",
+        "copy": "Nutzen Sie Produktspezifikationen, Kompatibilitätsdaten und Expertenwissen, um Ihre nächste Konfiguration zu verfeinern.",
+        "placeholder": "Fragen Sie nach GPU, CPU oder Kompatibilität…",
+        "button": "Empfehlung ansehen",
+        "demo_response": "Beginnen Sie mit Ihrem Hauptanwendungsfall, Budget, dem Sockel Ihrer Plattform und dem verfügbaren Platz für die GPU; prüfen Sie die Kompatibilität anhand strukturierter Spezifikationen, bevor Sie kaufen.",
+        "secondary_eyebrow": "FUNKTIONEN DES ERLEBNISSES",
+        "secondary_title": "VOLT-Assistent",
+        "points": [
+         "Hybride Stichwort- und semantische Suche",
+         "Technische Beratung auf Basis von Quellenwissen",
+         "Deterministische Kompatibilitätsprüfungen",
+         "Produktvergleich nebeneinander"
+        ]
+       }
+      },
+      {
+       "story_feature": {
+        "story": [
+         {
+          "uid": "sample_uid_016",
+          "_content_type_uid": "story"
+         }
+        ]
+       }
+      },
+      {
+       "platform_showcase": {
+        "eyebrow": "MIT CONTENTSTACK",
+        "title": "Modulare Produktentdeckung",
+        "copy": "Eine modulare Präsentation von Suche, agentischem Wissen, Produktinhalten und externen Orchestrierungsdiensten.",
+        "cta": {
+         "label": "Entdecken Sie das Erlebnis",
+         "href": "#newsletter",
+         "style": "primary"
+        },
+        "features": [
+         {
+          "icon": "search",
+          "glyph": "⌕",
+          "title": "Suchmaschine",
+          "copy": "Hybride Stichwort- und semantische Suche."
+         },
+         {
+          "icon": "agentic_rag",
+          "glyph": "✦",
+          "title": "Agentic RAG",
+          "copy": "Technische Antworten auf Basis der Quellen."
+         },
+         {
+          "icon": "orchestration",
+          "glyph": "⇄",
+          "title": "Orchestrierung",
+          "copy": "Spezialisierte Werkzeuge über klar definierte Schnittstellen verbinden."
+         }
+        ]
+       }
+      }
+     ],
+     "seo": {
+      "meta_title": "VOLT — Erlebnis-Showcase",
+      "meta_description": "Volt — eigenständige Contentstack-Konzept-Startseite"
+     },
+     "slug": "home",
+     "tags": [],
+     "title": "Startseite",
+     "url": "/"
+    }
+   ],
+   "site_settings": [
+    {
+     "uid": "sample_uid_018",
+     "brand_name": "⌁ VOLT",
+     "default_currency": "EUR",
+     "footer_columns": [
+      {
+       "title": "Shop",
+       "links": [
+        {
+         "label": "Alle Produkte",
+         "href": "#collections"
+        },
+        {
+         "label": "Neuheiten",
+         "href": "#collections"
+        },
+        {
+         "label": "Empfohlen",
+         "href": "#collections"
+        },
+        {
+         "label": "Geschenkkarten",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Entdecken",
+       "links": [
+        {
+         "label": "Geschichten",
+         "href": "#collections"
+        },
+        {
+         "label": "Ratgeber",
+         "href": "#collections"
+        },
+        {
+         "label": "Unsere Geschichte",
+         "href": "#collections"
+        },
+        {
+         "label": "Nachhaltigkeit",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Support",
+       "links": [
+        {
+         "label": "Kontakt",
+         "href": "#collections"
+        },
+        {
+         "label": "Versand & Rückgabe",
+         "href": "#collections"
+        },
+        {
+         "label": "FAQ",
+         "href": "#collections"
+        },
+        {
+         "label": "Garantie",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Unternehmen",
+       "links": [
+        {
+         "label": "Über uns",
+         "href": "#collections"
+        },
+        {
+         "label": "Partner",
+         "href": "#collections"
+        },
+        {
+         "label": "Karriere",
+         "href": "#collections"
+        },
+        {
+         "label": "Presse",
+         "href": "#collections"
+        }
+       ]
+      }
+     ],
+     "footer_copy": "Hochleistungs-PC-Komponenten, Expertenberatung und personalisierte Konfigurationserlebnisse.",
+     "footer_legal": "Datenschutz · AGB · Cookies · Barrierefreiheit · © 2026 ⌁ VOLT — Demo-Konzept",
+     "navigation": [
+      {
+       "label": "Komponenten",
+       "href": "#products"
+      },
+      {
+       "label": "PC-Konfigurationen",
+       "href": "#smarttools"
+      },
+      {
+       "label": "Angebote",
+       "href": "#products"
+      },
+      {
+       "label": "Ratgeber & Insights",
+       "href": "#journal"
+      },
+      {
+       "label": "Support",
+       "href": "#technology"
+      }
+     ],
+     "newsletter": {
+      "title": "Bleiben Sie mit VOLT vorne",
+      "copy": "Neue Produkte, Konfigurationsleitfäden, Expertentipps und exklusive Angebote direkt in Ihr Postfach."
+     },
+     "seo": {
+      "meta_title": "VOLT — Erlebnis-Showcase",
+      "meta_description": "Volt — eigenständige Contentstack-Konzept-Startseite"
+     },
+     "slug": "site-settings",
+     "tagline": "Hochleistungskomponenten",
+     "tags": [],
+     "title": "VOLT",
+     "ui_strings": {
+      "menu_label": "Menü öffnen",
+      "search_label": "Suche",
+      "search_placeholder": "Produkte, Ratgeber und Kollektionen suchen…",
+      "search_close": "Schließen",
+      "search_no_results": "Keine Ergebnisse",
+      "account_label": "Konto",
+      "account_toast": "Die Kontoanmeldung ist in dieser Demo nur ein Platzhalter",
+      "cart_label": "Warenkorb",
+      "cart_title": "Ihr Warenkorb",
+      "cart_empty": "Ihr Warenkorb ist leer.",
+      "cart_total": "Gesamt",
+      "cart_checkout": "Zur Kasse",
+      "checkout_toast": "Der Bezahlvorgang ist in dieser Demo bewusst deaktiviert",
+      "add_label": "Hinzufügen",
+      "remove_label": "Entfernen",
+      "added_toast": "Zum Warenkorb hinzugefügt",
+      "view_all": "Alle anzeigen",
+      "product_caption": "Für Sie ausgewählt",
+      "collection_toast": "{name}: Vorschau der ausgewählten Kollektion",
+      "newsletter_placeholder": "Ihre E-Mail-Adresse",
+      "newsletter_button": "Abonnieren",
+      "newsletter_toast": "Danke! Ihre Anmeldung wurde für diese Demo gespeichert.",
+      "locale_label": "Deutsch (DE) · Europa (EUR)",
+      "affinity_toast": "Zielgruppenvorschau: {value}",
+      "question_required": "Bitte geben Sie zuerst eine Frage ein.",
+      "demo_suggestion_prefix": "Demo-Vorschlag:"
+     },
+     "usps": [
+      {
+       "icon": "brands",
+       "glyph": "ϟ",
+       "title": "Top-Marken",
+       "detail": "Neueste Technologie"
+      },
+      {
+       "icon": "compatibility",
+       "glyph": "⬡",
+       "title": "Kompatibilität",
+       "detail": "Geprüfte Komponentenkompatibilität"
+      },
+      {
+       "icon": "delivery",
+       "glyph": "▱",
+       "title": "Schnelle Lieferung",
+       "detail": "Jede Bestellung verfolgen"
+      },
+      {
+       "icon": "advice",
+       "glyph": "✧",
+       "title": "Expertenberatung",
+       "detail": "Suche und geführte Auswahl"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

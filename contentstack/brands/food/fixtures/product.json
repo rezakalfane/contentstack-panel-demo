@@ -1,0 +1,321 @@
+[
+  {
+    "key": "early-harvest-olive-oil",
+    "fields": {
+      "title": "Early Harvest Koroneiki Olive Oil",
+      "slug": "early-harvest-olive-oil",
+      "price_amount": 28,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Early Harvest Koroneiki Olive Oil",
+        "licence": "generated",
+        "credit": "TERROIR template fixture"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "pantry"
+        },
+        {
+          "taxonomy_uid": "occasions",
+          "term_uid": "everyday"
+        }
+      ],
+      "brand_attributes": {
+        "origin": "Messinia, Greece",
+        "net_weight_g": 500,
+        "allergens": [
+          "None"
+        ],
+        "dietary": [
+          "Vegan",
+          "Gluten-free"
+        ],
+        "storage": "Cool, dark cupboard",
+        "serving_suggestion": "Finish grilled vegetables, sourdough, or ripe tomatoes.",
+        "producer": "Kalamos Family Grove"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Huile d'olive Koroneiki récolte précoce",
+        "image": {
+          "alt": "Huile d'olive Koroneiki récolte précoce"
+        },
+        "brand_attributes": {
+          "origin": "Messénie, Grèce",
+          "allergens": [
+            "Aucun"
+          ],
+          "dietary": [
+            "Végan",
+            "Sans gluten"
+          ],
+          "storage": "Endroit frais et à l'abri de la lumière",
+          "serving_suggestion": "En filet sur légumes grillés, pain au levain ou tomates mûres.",
+          "producer": "Domaine familial Kalamos"
+        }
+      },
+      "de-de": {
+        "title": "Frühernte Koroneiki-Olivenöl",
+        "image": {
+          "alt": "Frühernte Koroneiki-Olivenöl"
+        },
+        "brand_attributes": {
+          "origin": "Messenien, Griechenland",
+          "allergens": [
+            "Keine"
+          ],
+          "dietary": [
+            "Vegan",
+            "Glutenfrei"
+          ],
+          "storage": "Kühl und dunkel lagern",
+          "serving_suggestion": "Über gegrilltes Gemüse, Sauerteigbrot oder reife Tomaten träufeln.",
+          "producer": "Familienhain Kalamos"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "piedmont-hazelnut-praline",
+    "fields": {
+      "title": "Roasted Piedmont Hazelnut Spread",
+      "slug": "piedmont-hazelnut-praline",
+      "price_amount": 19,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Roasted Piedmont Hazelnut Spread",
+        "licence": "generated",
+        "credit": "TERROIR template fixture"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "sweets"
+        },
+        {
+          "taxonomy_uid": "occasions",
+          "term_uid": "gifting"
+        }
+      ],
+      "brand_attributes": {
+        "origin": "Alba, Italy",
+        "net_weight_g": 240,
+        "allergens": [
+          "Tree nuts (hazelnuts)",
+          "Milk"
+        ],
+        "dietary": [
+          "Vegetarian",
+          "Palm-oil free"
+        ],
+        "storage": "Room temperature; stir before use",
+        "serving_suggestion": "Spread on warm brioche or spoon over espresso gelato.",
+        "producer": "Pasticceria Valbona"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Pâte à tartiner aux noisettes du Piémont",
+        "image": {
+          "alt": "Pâte à tartiner aux noisettes du Piémont"
+        },
+        "brand_attributes": {
+          "origin": "Alba, Italie",
+          "allergens": [
+            "Fruits à coque (noisettes)",
+            "Lait"
+          ],
+          "dietary": [
+            "Végétarien",
+            "Sans huile de palme"
+          ],
+          "storage": "Température ambiante ; mélanger avant usage",
+          "serving_suggestion": "Sur brioche tiède ou une glace espresso.",
+          "producer": "Pasticceria Valbona"
+        }
+      },
+      "de-de": {
+        "title": "Geröstete Piemont-Haselnusscreme",
+        "image": {
+          "alt": "Geröstete Piemont-Haselnusscreme"
+        },
+        "brand_attributes": {
+          "origin": "Alba, Italien",
+          "allergens": [
+            "Schalenfrüchte (Haselnüsse)",
+            "Milch"
+          ],
+          "dietary": [
+            "Vegetarisch",
+            "Palmölfrei"
+          ],
+          "storage": "Bei Zimmertemperatur lagern; vor Gebrauch umrühren",
+          "serving_suggestion": "Auf warmem Brioche oder über Espresso-Gelato genießen.",
+          "producer": "Pasticceria Valbona"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "bergamot-sparkling-tea",
+    "fields": {
+      "title": "Cold-Brewed Bergamot Sparkling Tea",
+      "slug": "bergamot-sparkling-tea",
+      "price_amount": 24,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Cold-Brewed Bergamot Sparkling Tea",
+        "licence": "generated",
+        "credit": "TERROIR template fixture"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "drinks"
+        },
+        {
+          "taxonomy_uid": "occasions",
+          "term_uid": "celebration"
+        }
+      ],
+      "brand_attributes": {
+        "origin": "Calabria & Copenhagen",
+        "net_weight_g": 750,
+        "allergens": [
+          "None"
+        ],
+        "dietary": [
+          "Alcohol-free",
+          "Organic"
+        ],
+        "storage": "Serve chilled at 6–8°C",
+        "serving_suggestion": "Pour into a flute as an alcohol-free aperitif.",
+        "producer": "Nordic Tea Cellar"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Thé pétillant infusé à froid à la bergamote",
+        "image": {
+          "alt": "Thé pétillant infusé à froid à la bergamote"
+        },
+        "brand_attributes": {
+          "origin": "Calabre & Copenhague",
+          "allergens": [
+            "Aucun"
+          ],
+          "dietary": [
+            "Sans alcool",
+            "Bio"
+          ],
+          "storage": "Servir frais à 6–8 °C",
+          "serving_suggestion": "Servir en flûte comme apéritif sans alcool.",
+          "producer": "Nordic Tea Cellar"
+        }
+      },
+      "de-de": {
+        "title": "Kaltgebrauter Bergamotte-Sparkling-Tea",
+        "image": {
+          "alt": "Kaltgebrauter Bergamotte-Sparkling-Tea"
+        },
+        "brand_attributes": {
+          "origin": "Kalabrien & Kopenhagen",
+          "allergens": [
+            "Keine"
+          ],
+          "dietary": [
+            "Alkoholfrei",
+            "Bio"
+          ],
+          "storage": "Gekühlt bei 6–8 °C servieren",
+          "serving_suggestion": "Als alkoholfreien Aperitif im Champagnerglas servieren.",
+          "producer": "Nordic Tea Cellar"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "harvest-tasting-box",
+    "fields": {
+      "title": "European Harvest Tasting Box",
+      "slug": "harvest-tasting-box",
+      "price_amount": 79,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "European Harvest Tasting Box",
+        "licence": "generated",
+        "credit": "TERROIR template fixture"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "gifts"
+        },
+        {
+          "taxonomy_uid": "occasions",
+          "term_uid": "gifting"
+        }
+      ],
+      "brand_attributes": {
+        "origin": "Greece, Italy & France",
+        "net_weight_g": 1250,
+        "allergens": [
+          "Tree nuts (hazelnuts)",
+          "Milk"
+        ],
+        "dietary": [
+          "Vegetarian"
+        ],
+        "storage": "Keep cool and dry",
+        "serving_suggestion": "Ready-to-gift tasting assortment with producer notes.",
+        "producer": "TERROIR Collective"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Coffret dégustation récolte d'Europe",
+        "image": {
+          "alt": "Coffret dégustation récolte d'Europe"
+        },
+        "brand_attributes": {
+          "origin": "Grèce, Italie & France",
+          "allergens": [
+            "Fruits à coque (noisettes)",
+            "Lait"
+          ],
+          "dietary": [
+            "Végétarien"
+          ],
+          "storage": "Conserver au frais et au sec",
+          "serving_suggestion": "Assortiment prêt à offrir accompagné des fiches producteurs.",
+          "producer": "Collectif TERROIR"
+        }
+      },
+      "de-de": {
+        "title": "Europäische Ernte-Genussbox",
+        "image": {
+          "alt": "Europäische Ernte-Genussbox"
+        },
+        "brand_attributes": {
+          "origin": "Griechenland, Italien & Frankreich",
+          "allergens": [
+            "Schalenfrüchte (Haselnüsse)",
+            "Milch"
+          ],
+          "dietary": [
+            "Vegetarisch"
+          ],
+          "storage": "Kühl und trocken lagern",
+          "serving_suggestion": "Geschenkfertige Auswahl mit Erzeugerporträts.",
+          "producer": "TERROIR Kollektiv"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

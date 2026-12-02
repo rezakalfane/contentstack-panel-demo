@@ -1,0 +1,345 @@
+[
+  {
+    "key": "home",
+    "fields": {
+      "title": "Home",
+      "slug": "home",
+      "url": "/",
+      "seo": {
+        "meta_title": "SUMMIT — Experience Showcase",
+        "meta_description": "Summit — independent Contentstack concept homepage"
+      },
+      "components": [
+        {
+          "hero": {
+            "eyebrow": "OUTDOOR GEAR & EXPERIENCES",
+            "headline": "Gear for\nEvery Adventure",
+            "subtitle": "Technical equipment, durable apparel and expert guidance for hiking, camping and beyond.",
+            "image": {
+              "alt": "Hiker in orange jacket amid snowy alpine peaks",
+              "licence": "generated",
+              "credit": "AI-generated mockup image (see asset manifest)"
+            },
+            "cta_primary": {
+              "label": "Shop the Collection",
+              "href": "#products",
+              "style": "primary"
+            },
+            "cta_secondary": {
+              "label": "Explore Activities",
+              "href": "#collections",
+              "style": "secondary"
+            }
+          }
+        },
+        {
+          "affinity_banner": {
+            "title": "Your outdoor experience, personalized",
+            "subtitle": "Explore gear and stories selected for your interests",
+            "interests": [
+              "Hiking · Mountains · France",
+              "Camping · Weekend Adventures",
+              "Trail Running · Performance"
+            ],
+            "cta_label": "Update my interests"
+          }
+        },
+        {
+          "collection_tiles": {
+            "kicker": "FIND YOUR NEXT EXPERIENCE",
+            "title": "Explore by Activity",
+            "collections": [
+              {
+                "$ref": "collection:hiking"
+              },
+              {
+                "$ref": "collection:camping"
+              },
+              {
+                "$ref": "collection:ski-snow"
+              },
+              {
+                "$ref": "collection:biking"
+              }
+            ]
+          }
+        },
+        {
+          "product_grid": {
+            "kicker": "BUILT FOR THE ELEMENTS",
+            "title": "Featured Gear",
+            "filters": [
+              {
+                "label": "All Gear",
+                "value": "all",
+                "match_terms": []
+              },
+              {
+                "label": "Equipment",
+                "value": "equipment",
+                "match_terms": [
+                  "equipment"
+                ]
+              },
+              {
+                "label": "Apparel",
+                "value": "apparel",
+                "match_terms": [
+                  "apparel"
+                ]
+              },
+              {
+                "label": "Accessories",
+                "value": "accessories",
+                "match_terms": [
+                  "accessories"
+                ]
+              }
+            ],
+            "products": [
+              {
+                "$ref": "product:summit-trail-35l-backpack"
+              },
+              {
+                "$ref": "product:alpine-pro-shell-jacket"
+              },
+              {
+                "$ref": "product:summit-hike-pro-boots"
+              },
+              {
+                "$ref": "product:basecamp-3-tent"
+              },
+              {
+                "$ref": "product:summit-trail-gps-watch"
+              }
+            ]
+          }
+        },
+        {
+          "story_feature": {
+            "story": {
+              "$ref": "story:the-mont-blanc-trek"
+            }
+          }
+        },
+        {
+          "platform_showcase": {
+            "eyebrow": "POWERED BY CONTENTSTACK",
+            "title": "Every Adventure, Personalized",
+            "copy": "Visitor signals can drive audience experiences, content variants, and measurement across regions.",
+            "cta": {
+              "label": "Explore the Experience",
+              "href": "#newsletter",
+              "style": "primary"
+            },
+            "features": [
+              {
+                "icon": "lytics",
+                "glyph": "♧",
+                "title": "Lytics CDP",
+                "copy": "Behavioral events and visitor audiences."
+              },
+              {
+                "icon": "personalize",
+                "glyph": "✦",
+                "title": "Personalize",
+                "copy": "Targeted messages and content experiences."
+              },
+              {
+                "icon": "localization",
+                "glyph": "◎",
+                "title": "Localization",
+                "copy": "Multi-market storytelling in every region."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Accueil",
+        "url": "/",
+        "seo": {
+          "meta_title": "SUMMIT — Vitrine d’expérience",
+          "meta_description": "Summit — page d’accueil conceptuelle Contentstack indépendante"
+        },
+        "components": [
+          {
+            "hero": {
+              "eyebrow": "ÉQUIPEMENT OUTDOOR & EXPÉRIENCES",
+              "headline": "Équipez-vous\npour chaque aventure",
+              "subtitle": "Équipement technique, vêtements durables et conseils d’experts pour la randonnée, le camping et au-delà.",
+              "image": {
+                "alt": "Randonneur en veste orange au milieu des sommets enneigés"
+              },
+              "cta_primary": {
+                "label": "Découvrir la collection"
+              },
+              "cta_secondary": {
+                "label": "Explorer les activités"
+              }
+            }
+          },
+          {
+            "affinity_banner": {
+              "title": "Votre expérience outdoor, personnalisée",
+              "subtitle": "Équipement et récits sélectionnés selon vos centres d’intérêt",
+              "interests": [
+                "Randonnée · Montagnes · France",
+                "Camping · Aventures du week-end",
+                "Trail running · Performance"
+              ],
+              "cta_label": "Modifier mes centres d’intérêt"
+            }
+          },
+          {
+            "collection_tiles": {
+              "kicker": "TROUVEZ VOTRE PROCHAINE EXPÉRIENCE",
+              "title": "Explorer par activité"
+            }
+          },
+          {
+            "product_grid": {
+              "kicker": "CONÇU POUR LES ÉLÉMENTS",
+              "title": "Équipement phare",
+              "filters": [
+                {
+                  "label": "Tout l’équipement"
+                },
+                {
+                  "label": "Équipement"
+                },
+                {
+                  "label": "Vêtements"
+                },
+                {
+                  "label": "Accessoires"
+                }
+              ]
+            }
+          },
+          {
+            "story_feature": {}
+          },
+          {
+            "platform_showcase": {
+              "eyebrow": "PROPULSÉ PAR CONTENTSTACK",
+              "title": "Chaque aventure, personnalisée",
+              "copy": "Les signaux des visiteurs peuvent piloter les expériences d’audience, les variantes de contenu et la mesure dans toutes les régions.",
+              "cta": {
+                "label": "Découvrir l’expérience"
+              },
+              "features": [
+                {
+                  "title": "Lytics CDP",
+                  "copy": "Événements comportementaux et audiences de visiteurs."
+                },
+                {
+                  "title": "Personalize",
+                  "copy": "Messages ciblés et expériences de contenu."
+                },
+                {
+                  "title": "Localisation",
+                  "copy": "Storytelling multimarché dans chaque région."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "de-de": {
+        "title": "Startseite",
+        "url": "/",
+        "seo": {
+          "meta_title": "SUMMIT — Erlebnis-Showcase",
+          "meta_description": "Summit — eigenständige Contentstack-Konzept-Startseite"
+        },
+        "components": [
+          {
+            "hero": {
+              "eyebrow": "OUTDOOR-AUSRÜSTUNG & ERLEBNISSE",
+              "headline": "Ausrüstung für\njedes Abenteuer",
+              "subtitle": "Technische Ausrüstung, langlebige Bekleidung und Expertenrat für Wandern, Camping und mehr.",
+              "image": {
+                "alt": "Wanderer in oranger Jacke vor verschneiten Alpengipfeln"
+              },
+              "cta_primary": {
+                "label": "Zur Kollektion"
+              },
+              "cta_secondary": {
+                "label": "Aktivitäten entdecken"
+              }
+            }
+          },
+          {
+            "affinity_banner": {
+              "title": "Ihr Outdoor-Erlebnis, persönlich",
+              "subtitle": "Ausrüstung und Geschichten, ausgewählt für Ihre Interessen",
+              "interests": [
+                "Wandern · Berge · Frankreich",
+                "Camping · Wochenend-Abenteuer",
+                "Trailrunning · Performance"
+              ],
+              "cta_label": "Interessen aktualisieren"
+            }
+          },
+          {
+            "collection_tiles": {
+              "kicker": "FINDEN SIE IHR NÄCHSTES ERLEBNIS",
+              "title": "Nach Aktivität entdecken"
+            }
+          },
+          {
+            "product_grid": {
+              "kicker": "FÜR JEDES WETTER GEMACHT",
+              "title": "Empfohlene Ausrüstung",
+              "filters": [
+                {
+                  "label": "Alle Ausrüstung"
+                },
+                {
+                  "label": "Ausrüstung"
+                },
+                {
+                  "label": "Bekleidung"
+                },
+                {
+                  "label": "Accessoires"
+                }
+              ]
+            }
+          },
+          {
+            "story_feature": {}
+          },
+          {
+            "platform_showcase": {
+              "eyebrow": "MIT CONTENTSTACK",
+              "title": "Jedes Abenteuer, persönlich",
+              "copy": "Besuchersignale können Zielgruppenerlebnisse, Inhaltsvarianten und Messungen in allen Regionen steuern.",
+              "cta": {
+                "label": "Entdecken Sie das Erlebnis"
+              },
+              "features": [
+                {
+                  "title": "Lytics CDP",
+                  "copy": "Verhaltensereignisse und Besucher-Zielgruppen."
+                },
+                {
+                  "title": "Personalize",
+                  "copy": "Gezielte Botschaften und Inhaltserlebnisse."
+                },
+                {
+                  "title": "Lokalisierung",
+                  "copy": "Storytelling für mehrere Märkte in jeder Region."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "publish": "preview"
+  }
+]

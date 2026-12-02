@@ -1,0 +1,24 @@
+{
+  "taxonomy": {
+    "uid": "product_categories",
+    "name": "Product categories",
+    "description": "SUMMIT (MB-1A.2)"
+  },
+  "terms": [
+    {
+      "uid": "equipment",
+      "name": "Equipment",
+      "order": 1
+    },
+    {
+      "uid": "apparel",
+      "name": "Apparel",
+      "order": 2
+    },
+    {
+      "uid": "accessories",
+      "name": "Accessories",
+      "order": 3
+    }
+  ]
+}

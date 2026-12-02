@@ -1,0 +1,39 @@
+{
+  "taxonomy": {
+    "uid": "product_categories",
+    "name": "Product categories",
+    "description": "VOLT (MB-1A.2)"
+  },
+  "terms": [
+    {
+      "uid": "cpus",
+      "name": "CPUs",
+      "order": 1
+    },
+    {
+      "uid": "gpus",
+      "name": "Graphics cards",
+      "order": 2
+    },
+    {
+      "uid": "motherboards",
+      "name": "Motherboards",
+      "order": 3
+    },
+    {
+      "uid": "storage",
+      "name": "Storage",
+      "order": 4
+    },
+    {
+      "uid": "peripherals",
+      "name": "Peripherals",
+      "order": 5
+    },
+    {
+      "uid": "memory",
+      "name": "Memory",
+      "order": 6
+    }
+  ]
+}

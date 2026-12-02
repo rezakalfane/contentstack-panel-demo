@@ -1,0 +1,19 @@
+{
+  "taxonomy": {
+    "uid": "product_categories",
+    "name": "Product categories",
+    "description": "MAISON (MB-1A.2)"
+  },
+  "terms": [
+    {
+      "uid": "clothing",
+      "name": "Clothing",
+      "order": 1
+    },
+    {
+      "uid": "accessories",
+      "name": "Accessories",
+      "order": 2
+    }
+  ]
+}

@@ -1,0 +1,1753 @@
+{
+ "generatedFrom": "contentstack/brands/*/model, contentstack/shared/global_fields, contentstack/model/global_fields (seo, cta)",
+ "contentTypes": [
+  {
+   "uid": "campaign",
+   "name": "Campaign",
+   "singleton": false,
+   "fields": [
+    {
+     "uid": "title",
+     "name": "Title",
+     "type": "text",
+     "mandatory": true
+    },
+    {
+     "uid": "slug",
+     "name": "Slug",
+     "type": "text",
+     "mandatory": true,
+     "nonLocalizable": true
+    },
+    {
+     "uid": "url",
+     "name": "URL (localized path)",
+     "type": "text"
+    },
+    {
+     "uid": "kicker",
+     "name": "Kicker",
+     "type": "text"
+    },
+    {
+     "uid": "summary",
+     "name": "Summary",
+     "type": "text"
+    },
+    {
+     "uid": "starts_at",
+     "name": "Starts at",
+     "type": "isodate",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "ends_at",
+     "name": "Ends at",
+     "type": "isodate",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "banner",
+     "name": "Banner",
+     "type": "global_field",
+     "ref": "media"
+    },
+    {
+     "uid": "cta",
+     "name": "CTA",
+     "type": "global_field",
+     "ref": "cta"
+    },
+    {
+     "uid": "collections",
+     "name": "Collections",
+     "type": "reference",
+     "nonLocalizable": true,
+     "ref": [
+      "collection"
+     ]
+    },
+    {
+     "uid": "products",
+     "name": "Products",
+     "type": "reference",
+     "nonLocalizable": true,
+     "ref": [
+      "product"
+     ]
+    },
+    {
+     "uid": "stories",
+     "name": "Stories",
+     "type": "reference",
+     "nonLocalizable": true,
+     "ref": [
+      "story"
+     ]
+    },
+    {
+     "uid": "taxonomies",
+     "name": "Taxonomy",
+     "type": "taxonomy",
+     "multiple": true,
+     "ref": [
+      "activities"
+     ]
+    },
+    {
+     "uid": "seo",
+     "name": "SEO",
+     "type": "global_field",
+     "ref": "seo"
+    },
+    {
+     "uid": "editorial_metadata",
+     "name": "Editorial metadata",
+     "type": "global_field",
+     "ref": "editorial_metadata"
+    }
+   ]
+  },
+  {
+   "uid": "collection",
+   "name": "Collection",
+   "singleton": false,
+   "fields": [
+    {
+     "uid": "title",
+     "name": "Title",
+     "type": "text",
+     "mandatory": true
+    },
+    {
+     "uid": "slug",
+     "name": "Slug",
+     "type": "text",
+     "mandatory": true,
+     "nonLocalizable": true
+    },
+    {
+     "uid": "url",
+     "name": "URL (localized path)",
+     "type": "text"
+    },
+    {
+     "uid": "kind",
+     "name": "Kind",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "season",
+     "name": "Season",
+     "type": "text"
+    },
+    {
+     "uid": "summary",
+     "name": "Summary",
+     "type": "text"
+    },
+    {
+     "uid": "image",
+     "name": "Image",
+     "type": "global_field",
+     "ref": "media"
+    },
+    {
+     "uid": "products",
+     "name": "Products",
+     "type": "reference",
+     "nonLocalizable": true,
+     "ref": [
+      "product"
+     ]
+    },
+    {
+     "uid": "taxonomies",
+     "name": "Taxonomy",
+     "type": "taxonomy",
+     "multiple": true,
+     "ref": [
+      "product_categories",
+      "activities"
+     ]
+    },
+    {
+     "uid": "seo",
+     "name": "SEO",
+     "type": "global_field",
+     "ref": "seo"
+    }
+   ]
+  },
+  {
+   "uid": "page",
+   "name": "Page",
+   "singleton": false,
+   "fields": [
+    {
+     "uid": "title",
+     "name": "Title",
+     "type": "text",
+     "mandatory": true
+    },
+    {
+     "uid": "slug",
+     "name": "Slug",
+     "type": "text",
+     "mandatory": true,
+     "nonLocalizable": true
+    },
+    {
+     "uid": "url",
+     "name": "URL (localized path)",
+     "type": "text",
+     "mandatory": true
+    },
+    {
+     "uid": "seo",
+     "name": "SEO",
+     "type": "global_field",
+     "ref": "seo"
+    },
+    {
+     "uid": "components",
+     "name": "Components",
+     "type": "blocks",
+     "multiple": true,
+     "blocks": [
+      {
+       "uid": "hero",
+       "name": "Hero",
+       "fields": [
+        {
+         "uid": "eyebrow",
+         "name": "Eyebrow",
+         "type": "text"
+        },
+        {
+         "uid": "headline",
+         "name": "Headline (lines separated by a line break)",
+         "type": "text"
+        },
+        {
+         "uid": "headline_accent",
+         "name": "Headline accent line",
+         "type": "text"
+        },
+        {
+         "uid": "subtitle",
+         "name": "Subtitle",
+         "type": "text"
+        },
+        {
+         "uid": "image",
+         "name": "Image",
+         "type": "global_field",
+         "ref": "media"
+        },
+        {
+         "uid": "cta_primary",
+         "name": "Primary CTA",
+         "type": "global_field",
+         "ref": "cta"
+        },
+        {
+         "uid": "cta_secondary",
+         "name": "Secondary CTA",
+         "type": "global_field",
+         "ref": "cta"
+        }
+       ]
+      },
+      {
+       "uid": "affinity_banner",
+       "name": "Affinity banner (SUMMIT)",
+       "fields": [
+        {
+         "uid": "title",
+         "name": "Title",
+         "type": "text"
+        },
+        {
+         "uid": "subtitle",
+         "name": "Subtitle",
+         "type": "text"
+        },
+        {
+         "uid": "interests",
+         "name": "Interest examples",
+         "type": "text",
+         "multiple": true
+        },
+        {
+         "uid": "cta_label",
+         "name": "CTA label",
+         "type": "text"
+        }
+       ]
+      },
+      {
+       "uid": "collection_tiles",
+       "name": "Collection tiles",
+       "fields": [
+        {
+         "uid": "kicker",
+         "name": "Kicker",
+         "type": "text"
+        },
+        {
+         "uid": "title",
+         "name": "Title",
+         "type": "text"
+        },
+        {
+         "uid": "collections",
+         "name": "Collections",
+         "type": "reference",
+         "nonLocalizable": true,
+         "ref": [
+          "collection"
+         ]
+        }
+       ]
+      },
+      {
+       "uid": "product_grid",
+       "name": "Product grid",
+       "fields": [
+        {
+         "uid": "kicker",
+         "name": "Kicker",
+         "type": "text"
+        },
+        {
+         "uid": "title",
+         "name": "Title",
+         "type": "text"
+        },
+        {
+         "uid": "filters",
+         "name": "Filters",
+         "type": "group",
+         "multiple": true,
+         "fields": [
+          {
+           "uid": "label",
+           "name": "Label",
+           "type": "text"
+          },
+          {
+           "uid": "value",
+           "name": "Value",
+           "type": "text",
+           "nonLocalizable": true
+          },
+          {
+           "uid": "match_terms",
+           "name": "Matching product_categories terms",
+           "type": "text",
+           "multiple": true,
+           "nonLocalizable": true
+          }
+         ]
+        },
+        {
+         "uid": "products",
+         "name": "Products",
+         "type": "reference",
+         "nonLocalizable": true,
+         "ref": [
+          "product"
+         ]
+        }
+       ]
+      },
+      {
+       "uid": "story_feature",
+       "name": "Story feature",
+       "fields": [
+        {
+         "uid": "story",
+         "name": "Story",
+         "type": "reference",
+         "nonLocalizable": true,
+         "ref": [
+          "story"
+         ]
+        }
+       ]
+      },
+      {
+       "uid": "platform_showcase",
+       "name": "Platform showcase",
+       "fields": [
+        {
+         "uid": "eyebrow",
+         "name": "Eyebrow",
+         "type": "text"
+        },
+        {
+         "uid": "title",
+         "name": "Title",
+         "type": "text"
+        },
+        {
+         "uid": "copy",
+         "name": "Copy",
+         "type": "text"
+        },
+        {
+         "uid": "cta",
+         "name": "CTA",
+         "type": "global_field",
+         "ref": "cta"
+        },
+        {
+         "uid": "features",
+         "name": "Features",
+         "type": "group",
+         "multiple": true,
+         "fields": [
+          {
+           "uid": "icon",
+           "name": "Icon",
+           "type": "text",
+           "nonLocalizable": true
+          },
+          {
+           "uid": "glyph",
+           "name": "Mockup glyph",
+           "type": "text",
+           "nonLocalizable": true
+          },
+          {
+           "uid": "title",
+           "name": "Title",
+           "type": "text"
+          },
+          {
+           "uid": "copy",
+           "name": "Copy",
+           "type": "text"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "uid": "editorial_metadata",
+     "name": "Editorial metadata",
+     "type": "global_field",
+     "ref": "editorial_metadata"
+    }
+   ]
+  },
+  {
+   "uid": "product",
+   "name": "Product",
+   "singleton": false,
+   "fields": [
+    {
+     "uid": "title",
+     "name": "Title",
+     "type": "text",
+     "mandatory": true
+    },
+    {
+     "uid": "slug",
+     "name": "Slug",
+     "type": "text",
+     "mandatory": true,
+     "nonLocalizable": true
+    },
+    {
+     "uid": "url",
+     "name": "URL (localized path)",
+     "type": "text"
+    },
+    {
+     "uid": "summary",
+     "name": "Summary",
+     "type": "text"
+    },
+    {
+     "uid": "price_amount",
+     "name": "Price",
+     "type": "number",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "price_currency",
+     "name": "Currency",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "sku",
+     "name": "SKU",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "image",
+     "name": "Image",
+     "type": "global_field",
+     "ref": "media"
+    },
+    {
+     "uid": "gallery",
+     "name": "Gallery",
+     "type": "global_field",
+     "multiple": true,
+     "ref": "media"
+    },
+    {
+     "uid": "rating_value",
+     "name": "Rating",
+     "type": "number",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "review_count",
+     "name": "Review count",
+     "type": "number",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "variants",
+     "name": "Variants (sizes, colors)",
+     "type": "group",
+     "multiple": true,
+     "fields": [
+      {
+       "uid": "label",
+       "name": "Label",
+       "type": "text"
+      },
+      {
+       "uid": "sku",
+       "name": "SKU",
+       "type": "text",
+       "nonLocalizable": true
+      },
+      {
+       "uid": "size",
+       "name": "Size",
+       "type": "text",
+       "nonLocalizable": true
+      },
+      {
+       "uid": "color",
+       "name": "Color",
+       "type": "text"
+      }
+     ]
+    },
+    {
+     "uid": "taxonomies",
+     "name": "Taxonomy",
+     "type": "taxonomy",
+     "multiple": true,
+     "ref": [
+      "product_categories",
+      "activities"
+     ]
+    },
+    {
+     "uid": "brand_attributes",
+     "name": "Brand attributes",
+     "type": "global_field",
+     "ref": "brand_attributes"
+    },
+    {
+     "uid": "search_keywords",
+     "name": "Search keywords",
+     "type": "text",
+     "multiple": true
+    },
+    {
+     "uid": "seo",
+     "name": "SEO",
+     "type": "global_field",
+     "ref": "seo"
+    }
+   ]
+  },
+  {
+   "uid": "site_settings",
+   "name": "Site settings",
+   "singleton": true,
+   "fields": [
+    {
+     "uid": "title",
+     "name": "Title",
+     "type": "text",
+     "mandatory": true
+    },
+    {
+     "uid": "slug",
+     "name": "Slug",
+     "type": "text",
+     "mandatory": true,
+     "nonLocalizable": true
+    },
+    {
+     "uid": "brand_name",
+     "name": "Brand name",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "tagline",
+     "name": "Tagline",
+     "type": "text"
+    },
+    {
+     "uid": "announcement",
+     "name": "Announcement bar",
+     "type": "text"
+    },
+    {
+     "uid": "navigation",
+     "name": "Navigation",
+     "type": "group",
+     "multiple": true,
+     "fields": [
+      {
+       "uid": "label",
+       "name": "Label",
+       "type": "text"
+      },
+      {
+       "uid": "href",
+       "name": "Link",
+       "type": "text",
+       "nonLocalizable": true
+      }
+     ]
+    },
+    {
+     "uid": "usps",
+     "name": "Benefits strip",
+     "type": "group",
+     "multiple": true,
+     "fields": [
+      {
+       "uid": "icon",
+       "name": "Icon",
+       "type": "text",
+       "nonLocalizable": true
+      },
+      {
+       "uid": "glyph",
+       "name": "Mockup glyph",
+       "type": "text",
+       "nonLocalizable": true
+      },
+      {
+       "uid": "title",
+       "name": "Title",
+       "type": "text"
+      },
+      {
+       "uid": "detail",
+       "name": "Detail",
+       "type": "text"
+      }
+     ]
+    },
+    {
+     "uid": "newsletter",
+     "name": "Newsletter",
+     "type": "group",
+     "fields": [
+      {
+       "uid": "title",
+       "name": "Title",
+       "type": "text"
+      },
+      {
+       "uid": "copy",
+       "name": "Copy",
+       "type": "text"
+      }
+     ]
+    },
+    {
+     "uid": "footer_copy",
+     "name": "Footer copy",
+     "type": "text"
+    },
+    {
+     "uid": "footer_columns",
+     "name": "Footer columns",
+     "type": "group",
+     "multiple": true,
+     "fields": [
+      {
+       "uid": "title",
+       "name": "Title",
+       "type": "text"
+      },
+      {
+       "uid": "links",
+       "name": "Links",
+       "type": "group",
+       "multiple": true,
+       "fields": [
+        {
+         "uid": "label",
+         "name": "Label",
+         "type": "text"
+        },
+        {
+         "uid": "href",
+         "name": "Link",
+         "type": "text",
+         "nonLocalizable": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "uid": "footer_legal",
+     "name": "Footer legal line",
+     "type": "text"
+    },
+    {
+     "uid": "default_currency",
+     "name": "Default currency",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "ui_strings",
+     "name": "UI strings",
+     "type": "group",
+     "fields": [
+      {
+       "uid": "menu_label",
+       "name": "Menu label",
+       "type": "text"
+      },
+      {
+       "uid": "search_label",
+       "name": "Search label",
+       "type": "text"
+      },
+      {
+       "uid": "search_placeholder",
+       "name": "Search placeholder",
+       "type": "text"
+      },
+      {
+       "uid": "search_close",
+       "name": "Search close",
+       "type": "text"
+      },
+      {
+       "uid": "search_no_results",
+       "name": "Search no results",
+       "type": "text"
+      },
+      {
+       "uid": "account_label",
+       "name": "Account label",
+       "type": "text"
+      },
+      {
+       "uid": "account_toast",
+       "name": "Account toast",
+       "type": "text"
+      },
+      {
+       "uid": "cart_label",
+       "name": "Cart label",
+       "type": "text"
+      },
+      {
+       "uid": "cart_title",
+       "name": "Cart title",
+       "type": "text"
+      },
+      {
+       "uid": "cart_empty",
+       "name": "Cart empty",
+       "type": "text"
+      },
+      {
+       "uid": "cart_total",
+       "name": "Cart total",
+       "type": "text"
+      },
+      {
+       "uid": "cart_checkout",
+       "name": "Cart checkout",
+       "type": "text"
+      },
+      {
+       "uid": "checkout_toast",
+       "name": "Checkout toast",
+       "type": "text"
+      },
+      {
+       "uid": "add_label",
+       "name": "Add label",
+       "type": "text"
+      },
+      {
+       "uid": "remove_label",
+       "name": "Remove label",
+       "type": "text"
+      },
+      {
+       "uid": "added_toast",
+       "name": "Added toast",
+       "type": "text"
+      },
+      {
+       "uid": "view_all",
+       "name": "View all",
+       "type": "text"
+      },
+      {
+       "uid": "product_caption",
+       "name": "Product caption",
+       "type": "text"
+      },
+      {
+       "uid": "collection_toast",
+       "name": "Collection toast",
+       "type": "text"
+      },
+      {
+       "uid": "newsletter_placeholder",
+       "name": "Newsletter placeholder",
+       "type": "text"
+      },
+      {
+       "uid": "newsletter_button",
+       "name": "Newsletter button",
+       "type": "text"
+      },
+      {
+       "uid": "newsletter_toast",
+       "name": "Newsletter toast",
+       "type": "text"
+      },
+      {
+       "uid": "locale_label",
+       "name": "Locale label",
+       "type": "text"
+      },
+      {
+       "uid": "affinity_toast",
+       "name": "Affinity toast",
+       "type": "text"
+      },
+      {
+       "uid": "question_required",
+       "name": "Question required",
+       "type": "text"
+      },
+      {
+       "uid": "demo_suggestion_prefix",
+       "name": "Demo suggestion prefix",
+       "type": "text"
+      }
+     ]
+    },
+    {
+     "uid": "seo",
+     "name": "SEO",
+     "type": "global_field",
+     "ref": "seo"
+    }
+   ]
+  },
+  {
+   "uid": "story",
+   "name": "Story",
+   "singleton": false,
+   "fields": [
+    {
+     "uid": "title",
+     "name": "Title",
+     "type": "text",
+     "mandatory": true
+    },
+    {
+     "uid": "slug",
+     "name": "Slug",
+     "type": "text",
+     "mandatory": true,
+     "nonLocalizable": true
+    },
+    {
+     "uid": "url",
+     "name": "URL (localized path)",
+     "type": "text"
+    },
+    {
+     "uid": "kicker",
+     "name": "Kicker",
+     "type": "text"
+    },
+    {
+     "uid": "summary",
+     "name": "Summary",
+     "type": "text"
+    },
+    {
+     "uid": "body",
+     "name": "Body (markdown)",
+     "type": "text"
+    },
+    {
+     "uid": "cover",
+     "name": "Cover",
+     "type": "global_field",
+     "ref": "media"
+    },
+    {
+     "uid": "cta",
+     "name": "CTA",
+     "type": "global_field",
+     "ref": "cta"
+    },
+    {
+     "uid": "related_products",
+     "name": "Related products",
+     "type": "reference",
+     "nonLocalizable": true,
+     "ref": [
+      "product"
+     ]
+    },
+    {
+     "uid": "related_collections",
+     "name": "Related collections",
+     "type": "reference",
+     "nonLocalizable": true,
+     "ref": [
+      "collection"
+     ]
+    },
+    {
+     "uid": "reading_minutes",
+     "name": "Reading minutes",
+     "type": "number",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "taxonomies",
+     "name": "Taxonomy",
+     "type": "taxonomy",
+     "multiple": true,
+     "ref": [
+      "destinations",
+      "travel_interests",
+      "activities"
+     ]
+    },
+    {
+     "uid": "search_keywords",
+     "name": "Search keywords",
+     "type": "text",
+     "multiple": true
+    },
+    {
+     "uid": "seo",
+     "name": "SEO",
+     "type": "global_field",
+     "ref": "seo"
+    },
+    {
+     "uid": "editorial_metadata",
+     "name": "Editorial metadata",
+     "type": "global_field",
+     "ref": "editorial_metadata"
+    }
+   ]
+  }
+ ],
+ "createOrder": [
+  "product",
+  "collection",
+  "story",
+  "campaign",
+  "site_settings",
+  "page"
+ ],
+ "globalFields": [
+  {
+   "uid": "editorial_metadata",
+   "name": "Editorial metadata",
+   "fields": [
+    {
+     "uid": "origin",
+     "name": "Origin",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "brief_ref",
+     "name": "Brief reference (entry UID or URL)",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "reviewed_by",
+     "name": "Reviewed by",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "review_date",
+     "name": "Review date",
+     "type": "isodate",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "brand_check",
+     "name": "Brand check",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "brand_check_notes",
+     "name": "Brand check notes",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "uid": "media",
+   "name": "Media",
+   "fields": [
+    {
+     "uid": "image",
+     "name": "Image",
+     "type": "file",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "alt",
+     "name": "Alt text",
+     "type": "text"
+    },
+    {
+     "uid": "caption",
+     "name": "Caption",
+     "type": "text"
+    },
+    {
+     "uid": "credit",
+     "name": "Credit / attribution",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "licence",
+     "name": "Licence",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "source_url",
+     "name": "Source URL",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "focal_point",
+     "name": "Focal point (x,y as 0-1)",
+     "type": "text",
+     "nonLocalizable": true
+    }
+   ]
+  },
+  {
+   "uid": "seo",
+   "name": "SEO",
+   "fields": [
+    {
+     "uid": "meta_title",
+     "name": "Meta title",
+     "type": "text"
+    },
+    {
+     "uid": "meta_description",
+     "name": "Meta description",
+     "type": "text"
+    },
+    {
+     "uid": "ai_summary",
+     "name": "AI summary (used in llms.txt)",
+     "type": "text"
+    },
+    {
+     "uid": "og_image",
+     "name": "Social image",
+     "type": "file"
+    }
+   ]
+  },
+  {
+   "uid": "cta",
+   "name": "Call to action",
+   "fields": [
+    {
+     "uid": "label",
+     "name": "Label",
+     "type": "text"
+    },
+    {
+     "uid": "href",
+     "name": "Link (path or URL)",
+     "type": "text",
+     "nonLocalizable": true
+    },
+    {
+     "uid": "style",
+     "name": "Style",
+     "type": "text",
+     "nonLocalizable": true
+    }
+   ]
+  }
+ ],
+ "brands": {
+  "summit": {
+   "brandAttributes": {
+    "uid": "brand_attributes",
+    "name": "Brand attributes",
+    "fields": [
+     {
+      "uid": "activities",
+      "name": "Activities",
+      "type": "text",
+      "multiple": true,
+      "nonLocalizable": true
+     },
+     {
+      "uid": "gear_type",
+      "name": "Gear type",
+      "type": "text",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "conditions",
+      "name": "Outdoor conditions",
+      "type": "text",
+      "multiple": true,
+      "nonLocalizable": true
+     },
+     {
+      "uid": "season_rating",
+      "name": "Season rating",
+      "type": "text",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "weight_grams",
+      "name": "Weight (g)",
+      "type": "number",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "capacity_liters",
+      "name": "Capacity (L)",
+      "type": "number",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "sleeps",
+      "name": "Sleeps (persons)",
+      "type": "number",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "waterproof_rating_mm",
+      "name": "Waterproof rating (mm)",
+      "type": "number",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "temperature_rating_c",
+      "name": "Temperature rating (°C)",
+      "type": "number",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "materials",
+      "name": "Materials",
+      "type": "text",
+      "multiple": true
+     },
+     {
+      "uid": "fit_notes",
+      "name": "Fit notes",
+      "type": "text"
+     },
+     {
+      "uid": "care",
+      "name": "Care",
+      "type": "text"
+     },
+     {
+      "uid": "gear_checklist",
+      "name": "Gear checklist",
+      "type": "text",
+      "multiple": true
+     }
+    ]
+   },
+   "taxonomies": [
+    {
+     "uid": "product_categories",
+     "name": "Product categories",
+     "terms": [
+      {
+       "uid": "equipment",
+       "name": "Equipment",
+       "parent": null
+      },
+      {
+       "uid": "apparel",
+       "name": "Apparel",
+       "parent": null
+      },
+      {
+       "uid": "accessories",
+       "name": "Accessories",
+       "parent": null
+      }
+     ]
+    },
+    {
+     "uid": "activities",
+     "name": "Activities",
+     "terms": [
+      {
+       "uid": "hiking",
+       "name": "Hiking",
+       "parent": null
+      },
+      {
+       "uid": "camping",
+       "name": "Camping",
+       "parent": null
+      },
+      {
+       "uid": "ski_snow",
+       "name": "Ski & Snow",
+       "parent": null
+      },
+      {
+       "uid": "biking",
+       "name": "Biking",
+       "parent": null
+      }
+     ]
+    },
+    {
+     "uid": "destinations",
+     "name": "Destinations",
+     "terms": [
+      {
+       "uid": "alps",
+       "name": "Alps",
+       "parent": null
+      },
+      {
+       "uid": "dolomites",
+       "name": "Dolomites",
+       "parent": null
+      },
+      {
+       "uid": "norway",
+       "name": "Norway",
+       "parent": null
+      },
+      {
+       "uid": "iceland",
+       "name": "Iceland",
+       "parent": null
+      },
+      {
+       "uid": "patagonia",
+       "name": "Patagonia",
+       "parent": null
+      }
+     ]
+    },
+    {
+     "uid": "travel_interests",
+     "name": "Travel interests",
+     "terms": [
+      {
+       "uid": "hiking",
+       "name": "Hiking",
+       "parent": null
+      },
+      {
+       "uid": "climbing",
+       "name": "Climbing",
+       "parent": null
+      },
+      {
+       "uid": "skiing",
+       "name": "Skiing",
+       "parent": null
+      },
+      {
+       "uid": "wellness",
+       "name": "Wellness",
+       "parent": null
+      },
+      {
+       "uid": "family",
+       "name": "Family",
+       "parent": null
+      }
+     ]
+    }
+   ],
+   "taxonomyUids": [
+    "product_categories",
+    "activities",
+    "destinations",
+    "travel_interests"
+   ]
+  },
+  "maison": {
+   "brandAttributes": {
+    "uid": "brand_attributes",
+    "name": "Brand attributes",
+    "fields": [
+     {
+      "uid": "garment_type",
+      "name": "Garment type",
+      "type": "text",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "materials",
+      "name": "Materials",
+      "type": "text",
+      "multiple": true
+     },
+     {
+      "uid": "composition",
+      "name": "Composition",
+      "type": "text"
+     },
+     {
+      "uid": "fit",
+      "name": "Fit",
+      "type": "text"
+     },
+     {
+      "uid": "care",
+      "name": "Care",
+      "type": "text"
+     },
+     {
+      "uid": "made_in",
+      "name": "Made in",
+      "type": "text",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "season",
+      "name": "Season",
+      "type": "text"
+     },
+     {
+      "uid": "colorways",
+      "name": "Colorways",
+      "type": "text",
+      "multiple": true
+     },
+     {
+      "uid": "style_tags",
+      "name": "Style tags",
+      "type": "text",
+      "multiple": true
+     }
+    ]
+   },
+   "taxonomies": [
+    {
+     "uid": "product_categories",
+     "name": "Product categories",
+     "terms": [
+      {
+       "uid": "clothing",
+       "name": "Clothing",
+       "parent": null
+      },
+      {
+       "uid": "accessories",
+       "name": "Accessories",
+       "parent": null
+      }
+     ]
+    },
+    {
+     "uid": "audience",
+     "name": "Audience",
+     "terms": [
+      {
+       "uid": "women",
+       "name": "Women",
+       "parent": null
+      },
+      {
+       "uid": "men",
+       "name": "Men",
+       "parent": null
+      }
+     ]
+    }
+   ],
+   "taxonomyUids": [
+    "product_categories",
+    "audience"
+   ]
+  },
+  "volt": {
+   "brandAttributes": {
+    "uid": "brand_attributes",
+    "name": "Brand attributes",
+    "fields": [
+     {
+      "uid": "component_category",
+      "name": "Component category",
+      "type": "text",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "manufacturer",
+      "name": "Manufacturer",
+      "type": "text",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "cpu_socket",
+      "name": "CPU socket",
+      "type": "text",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "chipset",
+      "name": "Chipset",
+      "type": "text",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "memory_type",
+      "name": "Memory type",
+      "type": "text",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "memory_capacity_gb",
+      "name": "Memory capacity (GB)",
+      "type": "number",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "memory_speed_mts",
+      "name": "Memory speed (MT/s)",
+      "type": "number",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "form_factor",
+      "name": "Form factor",
+      "type": "text",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "gpu_length_mm",
+      "name": "GPU length (mm)",
+      "type": "number",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "gpu_memory_gb",
+      "name": "GPU memory (GB)",
+      "type": "number",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "storage_interface",
+      "name": "Storage interface",
+      "type": "text",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "storage_capacity_gb",
+      "name": "Storage capacity (GB)",
+      "type": "number",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "tdp_w",
+      "name": "TDP (W)",
+      "type": "number",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "power_connectors",
+      "name": "Power connectors",
+      "type": "text",
+      "nonLocalizable": true
+     },
+     {
+      "uid": "spec_groups",
+      "name": "Specification groups",
+      "type": "group",
+      "multiple": true,
+      "fields": [
+       {
+        "uid": "label",
+        "name": "Group label",
+        "type": "text"
+       },
+       {
+        "uid": "rows",
+        "name": "Rows",
+        "type": "group",
+        "multiple": true,
+        "fields": [
+         {
+          "uid": "key",
+          "name": "Key",
+          "type": "text",
+          "nonLocalizable": true
+         },
+         {
+          "uid": "label",
+          "name": "Label",
+          "type": "text"
+         },
+         {
+          "uid": "value_text",
+          "name": "Value (text)",
+          "type": "text"
+         },
+         {
+          "uid": "value_number",
+          "name": "Value (number)",
+          "type": "number",
+          "nonLocalizable": true
+         },
+         {
+          "uid": "unit",
+          "name": "Unit",
+          "type": "text",
+          "nonLocalizable": true
+         },
+         {
+          "uid": "comparable",
+          "name": "Comparable",
+          "type": "boolean",
+          "nonLocalizable": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "uid": "compatibility_notes",
+      "name": "Compatibility notes",
+      "type": "text"
+     }
+    ]
+   },
+   "taxonomies": [
+    {
+     "uid": "product_categories",
+     "name": "Product categories",
+     "terms": [
+      {
+       "uid": "cpus",
+       "name": "CPUs",
+       "parent": null
+      },
+      {
+       "uid": "gpus",
+       "name": "Graphics cards",
+       "parent": null
+      },
+      {
+       "uid": "motherboards",
+       "name": "Motherboards",
+       "parent": null
+      },
+      {
+       "uid": "storage",
+       "name": "Storage",
+       "parent": null
+      },
+      {
+       "uid": "peripherals",
+       "name": "Peripherals",
+       "parent": null
+      },
+      {
+       "uid": "memory",
+       "name": "Memory",
+       "parent": null
+      }
+     ]
+    }
+   ],
+   "taxonomyUids": [
+    "product_categories"
+   ]
+  }
+ },
+ "featureContentTypes": {
+  "home_personalization": {
+   "uid": "home_personalization",
+   "name": "Home personalization",
+   "singleton": true,
+   "feature": "personalize",
+   "source": "contentstack/personalize/brands.py (step_model)",
+   "fields": [
+    {
+     "uid": "title",
+     "name": "title",
+     "type": "text"
+    },
+    {
+     "uid": "audience",
+     "name": "audience",
+     "type": "text"
+    },
+    {
+     "uid": "hero_image",
+     "name": "hero_image",
+     "type": "file"
+    },
+    {
+     "uid": "alt",
+     "name": "alt",
+     "type": "text"
+    },
+    {
+     "uid": "eyebrow",
+     "name": "eyebrow",
+     "type": "text"
+    },
+    {
+     "uid": "headline",
+     "name": "headline",
+     "type": "text"
+    },
+    {
+     "uid": "description",
+     "name": "description",
+     "type": "text"
+    },
+    {
+     "uid": "cta_label",
+     "name": "cta_label",
+     "type": "text"
+    },
+    {
+     "uid": "cta_url",
+     "name": "cta_url",
+     "type": "text"
+    },
+    {
+     "uid": "featured_products",
+     "name": "featured_products",
+     "type": "reference"
+    }
+   ]
+  },
+  "editorial_brief": {
+   "uid": "editorial_brief",
+   "name": "Editorial brief",
+   "singleton": false,
+   "feature": "agents",
+   "source": "contentstack/studio/provision_studio.py (SCHEMA)",
+   "fields": [
+    {
+     "uid": "title",
+     "name": "title",
+     "type": "text"
+    },
+    {
+     "uid": "slug",
+     "name": "slug",
+     "type": "text"
+    },
+    {
+     "uid": "region",
+     "name": "region",
+     "type": "text"
+    },
+    {
+     "uid": "season",
+     "name": "season",
+     "type": "select"
+    },
+    {
+     "uid": "audience",
+     "name": "audience",
+     "type": "text"
+    },
+    {
+     "uid": "theme",
+     "name": "theme",
+     "type": "text"
+    },
+    {
+     "uid": "editorial_instructions",
+     "name": "editorial_instructions",
+     "type": "text"
+    },
+    {
+     "uid": "requested_locales",
+     "name": "requested_locales",
+     "type": "select"
+    },
+    {
+     "uid": "status",
+     "name": "status",
+     "type": "select"
+    },
+    {
+     "uid": "agent_run",
+     "name": "agent_run",
+     "type": "text"
+    },
+    {
+     "uid": "research_notes",
+     "name": "research_notes",
+     "type": "text"
+    },
+    {
+     "uid": "conservation_review",
+     "name": "conservation_review",
+     "type": "text"
+    },
+    {
+     "uid": "generated_story",
+     "name": "generated_story",
+     "type": "reference"
+    }
+   ]
+  }
+ }
+}

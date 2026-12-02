@@ -1,0 +1,34 @@
+{
+  "taxonomy": {
+    "uid": "destinations",
+    "name": "Destinations",
+    "description": "Preliminary"
+  },
+  "terms": [
+    {
+      "uid": "alps",
+      "name": "Alps",
+      "order": 1
+    },
+    {
+      "uid": "dolomites",
+      "name": "Dolomites",
+      "order": 2
+    },
+    {
+      "uid": "norway",
+      "name": "Norway",
+      "order": 3
+    },
+    {
+      "uid": "iceland",
+      "name": "Iceland",
+      "order": 4
+    },
+    {
+      "uid": "patagonia",
+      "name": "Patagonia",
+      "order": 5
+    }
+  ]
+}

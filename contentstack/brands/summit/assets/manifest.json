@@ -1,0 +1,197 @@
+{
+  "brand": "summit",
+  "upload_status": "READY (HD template assets in assets/images/)",
+  "entries": [
+    {
+      "brand": "summit",
+      "local_file": "contentstack/brands/summit/assets/images/backpack.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 603484,
+      "sha256": "b3a21af1df1d9193eb535ad2f642f7f08f38e2a029b37991b3758446c18af60a",
+      "content_type": "product",
+      "entry": "summit-trail-35l-backpack",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "summit",
+      "local_file": "contentstack/brands/summit/assets/images/jacket.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 759666,
+      "sha256": "899ee539967edc275fca57540d8e787b24255c1ca4da5b5fe8c36593ae4c00c8",
+      "content_type": "product",
+      "entry": "alpine-pro-shell-jacket",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "summit",
+      "local_file": "contentstack/brands/summit/assets/images/hiking.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2560,
+      "bytes": 3731645,
+      "sha256": "4cb7b92312f73c7ec0e408da52a02b41a678ce152f972a79f9c5a9e4ada1290a",
+      "content_type": "product",
+      "entry": "summit-hike-pro-boots",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "summit",
+      "local_file": "contentstack/brands/summit/assets/images/camping.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2560,
+      "bytes": 3596348,
+      "sha256": "9c54c61abd39d2468e53574b713ee7b19883c15830e45e089e9bf6863e093576",
+      "content_type": "product",
+      "entry": "basecamp-3-tent",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "summit",
+      "local_file": "contentstack/brands/summit/assets/images/backpack.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 603484,
+      "sha256": "b3a21af1df1d9193eb535ad2f642f7f08f38e2a029b37991b3758446c18af60a",
+      "content_type": "product",
+      "entry": "summit-trail-gps-watch",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "summit",
+      "local_file": "contentstack/brands/summit/assets/images/hiking.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2560,
+      "bytes": 3731645,
+      "sha256": "4cb7b92312f73c7ec0e408da52a02b41a678ce152f972a79f9c5a9e4ada1290a",
+      "content_type": "collection",
+      "entry": "hiking",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        312,
+        300
+      ]
+    },
+    {
+      "brand": "summit",
+      "local_file": "contentstack/brands/summit/assets/images/camping.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2560,
+      "bytes": 3596348,
+      "sha256": "9c54c61abd39d2468e53574b713ee7b19883c15830e45e089e9bf6863e093576",
+      "content_type": "collection",
+      "entry": "camping",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        312,
+        300
+      ]
+    },
+    {
+      "brand": "summit",
+      "local_file": "contentstack/brands/summit/assets/images/ski.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2877,
+      "bytes": 1976186,
+      "sha256": "6703b418a0f73ec5cd435bf934b14ad3ec185efc36e9a698488fc533078219d8",
+      "content_type": "collection",
+      "entry": "ski-snow",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        312,
+        300
+      ]
+    },
+    {
+      "brand": "summit",
+      "local_file": "contentstack/brands/summit/assets/images/biking.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2880,
+      "bytes": 3149641,
+      "sha256": "e958daf8dab06ee5bbdb0f0a2c829265b179749e58652678fc11336cc40aa008",
+      "content_type": "collection",
+      "entry": "biking",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        312,
+        300
+      ]
+    },
+    {
+      "brand": "summit",
+      "local_file": "contentstack/brands/summit/assets/images/guide.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2880,
+      "bytes": 433560,
+      "sha256": "9e201d7d61efbda96f1f12e549922e06c89f1570ad39731971758724650b8643",
+      "content_type": "story",
+      "entry": "the-mont-blanc-trek",
+      "field": "cover.image",
+      "displayed_px_at_1440": [
+        623,
+        400
+      ]
+    },
+    {
+      "brand": "summit",
+      "local_file": "contentstack/brands/summit/assets/images/hero.jpg",
+      "format": "jpeg",
+      "width": 1376,
+      "height": 768,
+      "bytes": 1085126,
+      "sha256": "5127f5ee2d41c6e203627ef39c2d305b120faa51e6755f16c027f7e529d91e68",
+      "content_type": "page",
+      "entry": "home",
+      "field": "components.hero.image.image",
+      "displayed_px_at_1440": [
+        1440,
+        677
+      ]
+    }
+  ],
+  "unmapped": [
+    {
+      "local_file": "contentstack-homepages/summit/assets/community.webp",
+      "width": 730,
+      "height": 132,
+      "reason": "present in the folder but not used by config.js; belongs to a reference-only section (see doc 19)"
+    },
+    {
+      "local_file": "contentstack-homepages/summit/assets/reference.webp",
+      "width": 1024,
+      "height": 1536,
+      "reason": "design reference (full-page mockup), not content: never upload as an asset"
+    }
+  ],
+  "shared_files": {}
+}

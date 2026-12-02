@@ -1,0 +1,24 @@
+{
+  "taxonomy": {
+    "uid": "collections",
+    "name": "Collections",
+    "description": "Preliminary"
+  },
+  "terms": [
+    {
+      "uid": "atelier",
+      "name": "Atelier",
+      "order": 1
+    },
+    {
+      "uid": "riviera",
+      "name": "Riviera",
+      "order": 2
+    },
+    {
+      "uid": "nocturne",
+      "name": "Nocturne",
+      "order": 3
+    }
+  ]
+}

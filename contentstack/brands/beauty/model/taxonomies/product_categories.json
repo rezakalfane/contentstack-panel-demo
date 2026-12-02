@@ -1,0 +1,29 @@
+{
+  "taxonomy": {
+    "uid": "product_categories",
+    "name": "Product categories",
+    "description": "LUMIÈRE (beauty template)"
+  },
+  "terms": [
+    {
+      "uid": "skincare",
+      "name": "Skincare",
+      "order": 1
+    },
+    {
+      "uid": "makeup",
+      "name": "Makeup",
+      "order": 2
+    },
+    {
+      "uid": "hair",
+      "name": "Hair",
+      "order": 3
+    },
+    {
+      "uid": "fragrance",
+      "name": "Fragrance",
+      "order": 4
+    }
+  ]
+}

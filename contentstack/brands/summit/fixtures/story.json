@@ -1,0 +1,56 @@
+[
+  {
+    "key": "the-mont-blanc-trek",
+    "fields": {
+      "title": "The Mont Blanc Trek",
+      "slug": "the-mont-blanc-trek",
+      "kicker": "INSPIRATION · GUIDES",
+      "summary": "A multi-day adventure through iconic landscapes, with expert tips, gear checklist and route insights.",
+      "cover": {
+        "alt": "Hikers looking out across alpine mountain ranges",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "cta": {
+        "label": "Read the Guide",
+        "href": "#newsletter",
+        "style": "primary"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "destinations",
+          "term_uid": "alps"
+        },
+        {
+          "taxonomy_uid": "activities",
+          "term_uid": "hiking"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "La traversée du Mont-Blanc",
+        "kicker": "INSPIRATION · GUIDES",
+        "summary": "Une aventure de plusieurs jours à travers des paysages emblématiques, avec les conseils d’experts, la liste de matériel et les repères d’itinéraire.",
+        "cover": {
+          "alt": "Randonneurs contemplant les massifs alpins"
+        },
+        "cta": {
+          "label": "Lire le guide"
+        }
+      },
+      "de-de": {
+        "title": "Die Mont-Blanc-Trekkingtour",
+        "kicker": "INSPIRATION · RATGEBER",
+        "summary": "Ein mehrtägiges Abenteuer durch atemberaubende Landschaften, mit Expertentipps, Packliste und Routeninfos.",
+        "cover": {
+          "alt": "Wanderer blicken über die Alpenkette"
+        },
+        "cta": {
+          "label": "Ratgeber lesen"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

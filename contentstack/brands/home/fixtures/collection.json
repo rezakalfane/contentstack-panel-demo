@@ -1,0 +1,86 @@
+[
+  {
+    "key": "warm-living",
+    "fields": {
+      "title": "Warm Living",
+      "slug": "warm-living",
+      "kind": "category",
+      "image": {
+        "alt": "Warm Living",
+        "licence": "generated",
+        "credit": "NORDHAUS template fixture"
+      },
+      "products": [
+        {
+          "$ref": "product:atelier-linen-sofa"
+        },
+        {
+          "$ref": "product:sola-bedside-lamp"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "living"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Salon chaleureux",
+        "image": {
+          "alt": "Salon chaleureux"
+        }
+      },
+      "de-de": {
+        "title": "Warmes Wohnen",
+        "image": {
+          "alt": "Warmes Wohnen"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "gather-and-dine",
+    "fields": {
+      "title": "Gather & Dine",
+      "slug": "gather-and-dine",
+      "kind": "category",
+      "image": {
+        "alt": "Gather & Dine",
+        "licence": "generated",
+        "credit": "NORDHAUS template fixture"
+      },
+      "products": [
+        {
+          "$ref": "product:fjord-oak-dining-table"
+        },
+        {
+          "$ref": "product:veranda-teak-chair"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "dining"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Autour de la table",
+        "image": {
+          "alt": "Autour de la table"
+        }
+      },
+      "de-de": {
+        "title": "Gemeinsam am Tisch",
+        "image": {
+          "alt": "Gemeinsam am Tisch"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

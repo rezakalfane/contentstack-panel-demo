@@ -1,0 +1,45 @@
+{
+  "organization_uid": "",
+  "region": "eu",
+  "master_locale": "en-us",
+  "locale_names": { "fr-fr": "French - France", "de-de": "German - Germany" },
+  "stacks": [
+    {
+      "name": "partner-experience-lab",
+      "description": "Launchpad EMEA: partner enablement hub (demo)",
+      "locales": ["fr-fr", "de-de"],
+      "environments": {
+        "preview": { "base_url": "http://localhost:3000", "paths": { "en-us": "/en", "fr-fr": "/fr", "de-de": "/de" } },
+        "production": { "base_url": "http://localhost:3000", "paths": { "en-us": "/en", "fr-fr": "/fr", "de-de": "/de" } }
+      },
+      "frontend_env": "site/.env.local"
+    },
+    {
+      "name": "maison-experience",
+      "description": "MAISON: luxury and lifestyle editorial commerce (demo)",
+      "locales": ["fr-fr"],
+      "environments": {
+        "preview": { "base_url": "http://localhost:3001", "paths": { "en-us": "/en", "fr-fr": "/fr" } },
+        "production": { "base_url": "http://localhost:3001", "paths": { "en-us": "/en", "fr-fr": "/fr" } }
+      }
+    },
+    {
+      "name": "summit-experience",
+      "description": "SUMMIT: travel and experiences (demo)",
+      "locales": ["fr-fr", "de-de"],
+      "environments": {
+        "preview": { "base_url": "http://localhost:3002", "paths": { "en-us": "/en", "fr-fr": "/fr", "de-de": "/de" } },
+        "production": { "base_url": "http://localhost:3002", "paths": { "en-us": "/en", "fr-fr": "/fr", "de-de": "/de" } }
+      }
+    },
+    {
+      "name": "volt-experience",
+      "description": "VOLT: technology and product commerce (demo)",
+      "locales": ["fr-fr", "de-de"],
+      "environments": {
+        "preview": { "base_url": "http://localhost:3003", "paths": { "en-us": "/en", "fr-fr": "/fr", "de-de": "/de" } },
+        "production": { "base_url": "http://localhost:3003", "paths": { "en-us": "/en", "fr-fr": "/fr", "de-de": "/de" } }
+      }
+    }
+  ]
+}

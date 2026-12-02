@@ -1,0 +1,71 @@
+[
+  {
+    "key": "autumn-collection-2026",
+    "fields": {
+      "title": "Autumn Collection",
+      "slug": "autumn-collection-2026",
+      "kicker": "AUTUMN COLLECTION / 2026",
+      "summary": "New Autumn Collection — Now Available",
+      "cta": {
+        "label": "Shop the Collection",
+        "href": "#collections",
+        "style": "primary"
+      },
+      "collections": [
+        {
+          "$ref": "collection:knitwear"
+        },
+        {
+          "$ref": "collection:accessories"
+        },
+        {
+          "$ref": "collection:outerwear"
+        },
+        {
+          "$ref": "collection:signature-pieces"
+        }
+      ],
+      "products": [
+        {
+          "$ref": "product:cashmere-ribbed-knit"
+        },
+        {
+          "$ref": "product:atelier-leather-bag"
+        },
+        {
+          "$ref": "product:tailored-wool-coat"
+        },
+        {
+          "$ref": "product:silk-signature-scarf"
+        },
+        {
+          "$ref": "product:signature-knitwear"
+        }
+      ],
+      "stories": [
+        {
+          "$ref": "story:style-culture-and-craft"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Collection automne",
+        "kicker": "COLLECTION AUTOMNE / 2026",
+        "summary": "Nouvelle collection automne — désormais disponible",
+        "cta": {
+          "label": "Découvrir la collection"
+        }
+      },
+      "de-de": {
+        "title": "Herbstkollektion",
+        "kicker": "HERBSTKOLLEKTION / 2026",
+        "summary": "Neue Herbstkollektion — jetzt erhältlich",
+        "cta": {
+          "label": "Zur Kollektion"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "taxonomy": {
+    "uid": "interest_profiles",
+    "name": "Interest profiles",
+    "description": ""
+  },
+  "terms": [
+    {
+      "uid": "technical",
+      "name": "Technical",
+      "order": 1
+    },
+    {
+      "uid": "lifestyle",
+      "name": "Lifestyle",
+      "order": 2
+    },
+    {
+      "uid": "gaming",
+      "name": "Gaming",
+      "order": 3
+    },
+    {
+      "uid": "creator",
+      "name": "Creator",
+      "order": 4
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+[
+  {
+    "key": "site-settings",
+    "fields": {
+      "title": "TERROIR Settings",
+      "slug": "site-settings",
+      "brand_name": "TERROIR",
+      "tagline": "Single-origin pantry staples from independent European producers.",
+      "announcement": "Fresh harvest olive oil now shipping across Europe",
+      "navigation": [
+        {
+          "label": "Women",
+          "href": "#collections"
+        },
+        {
+          "label": "Men",
+          "href": "#collections"
+        },
+        {
+          "label": "Collections",
+          "href": "#collections"
+        },
+        {
+          "label": "Editorial",
+          "href": "#journal"
+        },
+        {
+          "label": "The Maison",
+          "href": "#technology"
+        }
+      ],
+      "usps": [
+        {
+          "icon": "shipping",
+          "glyph": "♧",
+          "title": "Complimentary Shipping",
+          "detail": "On orders over €150"
+        },
+        {
+          "icon": "returns",
+          "glyph": "⬡",
+          "title": "Easy Returns",
+          "detail": "Within 30 days"
+        },
+        {
+          "icon": "sustainability",
+          "glyph": "♧",
+          "title": "Considered Choices",
+          "detail": "Thoughtful materials"
+        },
+        {
+          "icon": "quality",
+          "glyph": "◇",
+          "title": "The Maison Promise",
+          "detail": "Quality and lasting style"
+        }
+      ],
+      "newsletter": {
+        "title": "Stay in Touch",
+        "copy": "Get editorial stories, exclusive collections and early access to the new season."
+      },
+      "footer_copy": "Single-origin pantry staples from independent European producers.",
+      "footer_columns": [
+        {
+          "title": "Shop",
+          "links": [
+            {
+              "label": "All Products",
+              "href": "#collections"
+            },
+            {
+              "label": "New Arrivals",
+              "href": "#collections"
+            },
+            {
+              "label": "Featured",
+              "href": "#collections"
+            },
+            {
+              "label": "Gift Cards",
+              "href": "#collections"
+            }
+          ]
+        },
+        {
+          "title": "Discover",
+          "links": [
+            {
+              "label": "Stories",
+              "href": "#collections"
+            },
+            {
+              "label": "Guides",
+              "href": "#collections"
+            },
+            {
+              "label": "Our Story",
+              "href": "#collections"
+            },
+            {
+              "label": "Sustainability",
+              "href": "#collections"
+            }
+          ]
+        },
+        {
+          "title": "Support",
+          "links": [
+            {
+              "label": "Contact Us",
+              "href": "#collections"
+            },
+            {
+              "label": "Shipping & Returns",
+              "href": "#collections"
+            },
+            {
+              "label": "FAQs",
+              "href": "#collections"
+            },
+            {
+              "label": "Warranty",
+              "href": "#collections"
+            }
+          ]
+        },
+        {
+          "title": "Company",
+          "links": [
+            {
+              "label": "About",
+              "href": "#collections"
+            },
+            {
+              "label": "Partners",
+              "href": "#collections"
+            },
+            {
+              "label": "Careers",
+              "href": "#collections"
+            },
+            {
+              "label": "Press",
+              "href": "#collections"
+            }
+          ]
+        }
+      ],
+      "footer_legal": "© 2026 TERROIR.",
+      "default_currency": "EUR",
+      "ui_strings": {
+        "menu_label": "Open menu",
+        "search_label": "Search",
+        "search_placeholder": "Search products, guides and collections…",
+        "search_close": "Close",
+        "search_no_results": "No results",
+        "account_label": "Account",
+        "account_toast": "Account sign-in is a demo placeholder",
+        "cart_label": "Cart",
+        "cart_title": "Your Cart",
+        "cart_empty": "Your cart is empty.",
+        "cart_total": "Total",
+        "cart_checkout": "Checkout",
+        "checkout_toast": "Checkout is intentionally disabled in this demo",
+        "add_label": "Add",
+        "remove_label": "Remove",
+        "added_toast": "Added to cart",
+        "view_all": "View All",
+        "product_caption": "Curated for you",
+        "collection_toast": "{name}: curated collection preview",
+        "newsletter_placeholder": "Your email address",
+        "newsletter_button": "Subscribe",
+        "newsletter_toast": "Thanks! Your subscription has been recorded for this demo.",
+        "locale_label": "English (EN) · Europe (EUR)",
+        "affinity_toast": "Audience preview: {value}",
+        "question_required": "Enter a question first.",
+        "demo_suggestion_prefix": "Demo suggestion:"
+      },
+      "seo": {
+        "meta_title": "MAISON — Experience Showcase",
+        "meta_description": "Maison — independent Contentstack concept homepage"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "MAISON",
+        "tagline": "Épicerie d'origine unique issue de producteurs européens indépendants.",
+        "announcement": "Huile d'olive nouvelle récolte expédiée dans toute l'Europe",
+        "navigation": [
+          {
+            "label": "Femme"
+          },
+          {
+            "label": "Homme"
+          },
+          {
+            "label": "Collections"
+          },
+          {
+            "label": "Éditorial"
+          },
+          {
+            "label": "La Maison"
+          }
+        ],
+        "usps": [
+          {
+            "title": "Livraison offerte",
+            "detail": "Dès 150 € d’achat"
+          },
+          {
+            "title": "Retours simplifiés",
+            "detail": "Sous 30 jours"
+          },
+          {
+            "title": "Choix réfléchis",
+            "detail": "Matières soigneusement choisies"
+          },
+          {
+            "title": "La promesse de la Maison",
+            "detail": "Qualité et style durable"
+          }
+        ],
+        "newsletter": {
+          "title": "Restez informé",
+          "copy": "Recevez nos récits éditoriaux, des collections exclusives et un accès anticipé à la nouvelle saison."
+        },
+        "footer_copy": "Épicerie d'origine unique issue de producteurs européens indépendants.",
+        "footer_columns": [
+          {
+            "title": "Boutique",
+            "links": [
+              {
+                "label": "Tous les produits"
+              },
+              {
+                "label": "Nouveautés"
+              },
+              {
+                "label": "En vedette"
+              },
+              {
+                "label": "Cartes cadeaux"
+              }
+            ]
+          },
+          {
+            "title": "Découvrir",
+            "links": [
+              {
+                "label": "Histoires"
+              },
+              {
+                "label": "Guides"
+              },
+              {
+                "label": "Notre histoire"
+              },
+              {
+                "label": "Durabilité"
+              }
+            ]
+          },
+          {
+            "title": "Assistance",
+            "links": [
+              {
+                "label": "Nous contacter"
+              },
+              {
+                "label": "Livraison et retours"
+              },
+              {
+                "label": "FAQ"
+              },
+              {
+                "label": "Garantie"
+              }
+            ]
+          },
+          {
+            "title": "Entreprise",
+            "links": [
+              {
+                "label": "À propos"
+              },
+              {
+                "label": "Partenaires"
+              },
+              {
+                "label": "Carrières"
+              },
+              {
+                "label": "Presse"
+              }
+            ]
+          }
+        ],
+        "footer_legal": "Confidentialité · Conditions · Cookies · Accessibilité · © 2026 MAISON — Concept de démonstration",
+        "ui_strings": {
+          "menu_label": "Ouvrir le menu",
+          "search_label": "Rechercher",
+          "search_placeholder": "Rechercher produits, guides et collections…",
+          "search_close": "Fermer",
+          "search_no_results": "Aucun résultat",
+          "account_label": "Compte",
+          "account_toast": "La connexion au compte n’est qu’un espace de démonstration",
+          "cart_label": "Panier",
+          "cart_title": "Votre panier",
+          "cart_empty": "Votre panier est vide.",
+          "cart_total": "Total",
+          "cart_checkout": "Commander",
+          "checkout_toast": "Le paiement est volontairement désactivé dans cette démo",
+          "add_label": "Ajouter",
+          "remove_label": "Retirer",
+          "added_toast": "Ajouté au panier",
+          "view_all": "Tout voir",
+          "product_caption": "Sélectionné pour vous",
+          "collection_toast": "{name} : aperçu de la collection sélectionnée",
+          "newsletter_placeholder": "Votre adresse e-mail",
+          "newsletter_button": "S’inscrire",
+          "newsletter_toast": "Merci ! Votre inscription a bien été enregistrée pour cette démo.",
+          "locale_label": "Français (FR) · Europe (EUR)",
+          "affinity_toast": "Aperçu de l’audience : {value}",
+          "question_required": "Saisissez d’abord une question.",
+          "demo_suggestion_prefix": "Suggestion de démo :"
+        },
+        "seo": {
+          "meta_title": "MAISON — Vitrine d’expérience",
+          "meta_description": "Maison — page d’accueil conceptuelle Contentstack indépendante"
+        }
+      },
+      "de-de": {
+        "title": "MAISON",
+        "tagline": "Sortenreine Vorratsküche von unabhängigen europäischen Erzeugern.",
+        "announcement": "Frische Ernte Olivenöl ab sofort europaweit lieferbar",
+        "navigation": [
+          {
+            "label": "Damen"
+          },
+          {
+            "label": "Herren"
+          },
+          {
+            "label": "Kollektionen"
+          },
+          {
+            "label": "Editorial"
+          },
+          {
+            "label": "Die Maison"
+          }
+        ],
+        "usps": [
+          {
+            "title": "Versand kostenfrei",
+            "detail": "Ab 150 € Bestellwert"
+          },
+          {
+            "title": "Einfache Rücksendung",
+            "detail": "Innerhalb von 30 Tagen"
+          },
+          {
+            "title": "Durchdachte Auswahl",
+            "detail": "Sorgfältig gewählte Materialien"
+          },
+          {
+            "title": "Das Maison-Versprechen",
+            "detail": "Qualität und zeitloser Stil"
+          }
+        ],
+        "newsletter": {
+          "title": "Bleiben Sie in Kontakt",
+          "copy": "Erhalten Sie redaktionelle Geschichten, exklusive Kollektionen und frühen Zugang zur neuen Saison."
+        },
+        "footer_copy": "Sortenreine Vorratsküche von unabhängigen europäischen Erzeugern.",
+        "footer_columns": [
+          {
+            "title": "Shop",
+            "links": [
+              {
+                "label": "Alle Produkte"
+              },
+              {
+                "label": "Neuheiten"
+              },
+              {
+                "label": "Empfohlen"
+              },
+              {
+                "label": "Geschenkkarten"
+              }
+            ]
+          },
+          {
+            "title": "Entdecken",
+            "links": [
+              {
+                "label": "Geschichten"
+              },
+              {
+                "label": "Ratgeber"
+              },
+              {
+                "label": "Unsere Geschichte"
+              },
+              {
+                "label": "Nachhaltigkeit"
+              }
+            ]
+          },
+          {
+            "title": "Support",
+            "links": [
+              {
+                "label": "Kontakt"
+              },
+              {
+                "label": "Versand & Rückgabe"
+              },
+              {
+                "label": "FAQ"
+              },
+              {
+                "label": "Garantie"
+              }
+            ]
+          },
+          {
+            "title": "Unternehmen",
+            "links": [
+              {
+                "label": "Über uns"
+              },
+              {
+                "label": "Partner"
+              },
+              {
+                "label": "Karriere"
+              },
+              {
+                "label": "Presse"
+              }
+            ]
+          }
+        ],
+        "footer_legal": "Datenschutz · AGB · Cookies · Barrierefreiheit · © 2026 MAISON — Demo-Konzept",
+        "ui_strings": {
+          "menu_label": "Menü öffnen",
+          "search_label": "Suche",
+          "search_placeholder": "Produkte, Ratgeber und Kollektionen suchen…",
+          "search_close": "Schließen",
+          "search_no_results": "Keine Ergebnisse",
+          "account_label": "Konto",
+          "account_toast": "Die Kontoanmeldung ist in dieser Demo nur ein Platzhalter",
+          "cart_label": "Warenkorb",
+          "cart_title": "Ihr Warenkorb",
+          "cart_empty": "Ihr Warenkorb ist leer.",
+          "cart_total": "Gesamt",
+          "cart_checkout": "Zur Kasse",
+          "checkout_toast": "Der Bezahlvorgang ist in dieser Demo bewusst deaktiviert",
+          "add_label": "Hinzufügen",
+          "remove_label": "Entfernen",
+          "added_toast": "Zum Warenkorb hinzugefügt",
+          "view_all": "Alle anzeigen",
+          "product_caption": "Für Sie ausgewählt",
+          "collection_toast": "{name}: Vorschau der ausgewählten Kollektion",
+          "newsletter_placeholder": "Ihre E-Mail-Adresse",
+          "newsletter_button": "Abonnieren",
+          "newsletter_toast": "Danke! Ihre Anmeldung wurde für diese Demo gespeichert.",
+          "locale_label": "Deutsch (DE) · Europa (EUR)",
+          "affinity_toast": "Zielgruppenvorschau: {value}",
+          "question_required": "Bitte geben Sie zuerst eine Frage ein.",
+          "demo_suggestion_prefix": "Demo-Vorschlag:"
+        },
+        "seo": {
+          "meta_title": "MAISON — Erlebnis-Showcase",
+          "meta_description": "Maison — eigenständige Contentstack-Konzept-Startseite"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

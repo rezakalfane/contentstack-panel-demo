@@ -1,0 +1,39 @@
+{
+  "name": "launchpad-emea-site",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "sync-fixtures": "node scripts/sync-fixtures.mjs",
+    "predev": "npm run sync-fixtures",
+    "dev": "next dev",
+    "prebuild": "npm run sync-fixtures",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test:provision": "python3 -m unittest discover -s ../contentstack/assistant",
+    "test": "node --test --experimental-test-isolation=none \"tests/assistant/*.test.ts\""
+  },
+  "dependencies": {
+    "@contentstack/delivery-sdk": "^5.6.2",
+    "@contentstack/live-preview-utils": "^4.6.1",
+    "@contentstack/personalize-edge-sdk": "^1.0.28",
+    "@contentstack/utils": "^1.9.1",
+    "@sparticuz/chromium": "^153.0.0",
+    "next": "16.4.6",
+    "playwright-core": "^1.65.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}

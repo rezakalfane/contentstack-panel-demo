@@ -1,0 +1,28 @@
+{
+  "create_order": [
+    "product",
+    "collection",
+    "story",
+    "campaign",
+    "site_settings",
+    "page"
+  ],
+  "global_fields": [
+    "seo",
+    "cta",
+    "media",
+    "editorial_metadata",
+    "brand_attributes"
+  ],
+  "taxonomies": [
+    "product_categories",
+    "styles"
+  ],
+  "locales": {
+    "master": "en-us",
+    "others": [
+      "de-de",
+      "fr-fr"
+    ]
+  }
+}

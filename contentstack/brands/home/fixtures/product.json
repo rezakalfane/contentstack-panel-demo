@@ -1,0 +1,351 @@
+[
+  {
+    "key": "fjord-oak-dining-table",
+    "fields": {
+      "title": "Fjord Solid Oak Dining Table",
+      "slug": "fjord-oak-dining-table",
+      "price_amount": 1490,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Fjord Solid Oak Dining Table",
+        "licence": "generated",
+        "credit": "NORDHAUS template fixture"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "dining"
+        },
+        {
+          "taxonomy_uid": "styles",
+          "term_uid": "scandinavian"
+        }
+      ],
+      "brand_attributes": {
+        "room": [
+          "Dining"
+        ],
+        "materials": [
+          "FSC solid oak",
+          "Natural oil"
+        ],
+        "width_cm": 220,
+        "depth_cm": 95,
+        "height_cm": 75,
+        "weight_kg": 64,
+        "assembly": "Legs attach in 15 min",
+        "colorways": [
+          "Natural Oak",
+          "Smoked Oak"
+        ],
+        "care": "Wipe with a damp cloth; re-oil annually."
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Table de salle à manger Fjord en chêne massif",
+        "image": {
+          "alt": "Table de salle à manger Fjord en chêne massif"
+        },
+        "brand_attributes": {
+          "room": [
+            "Salle à manger"
+          ],
+          "materials": [
+            "Chêne massif FSC",
+            "Huile naturelle"
+          ],
+          "assembly": "Pieds montés en 15 min",
+          "colorways": [
+            "Chêne naturel",
+            "Chêne fumé"
+          ],
+          "care": "Nettoyer avec un chiffon humide ; huiler une fois par an."
+        }
+      },
+      "de-de": {
+        "title": "Esstisch Fjord aus massiver Eiche",
+        "image": {
+          "alt": "Esstisch Fjord aus massiver Eiche"
+        },
+        "brand_attributes": {
+          "room": [
+            "Esszimmer"
+          ],
+          "materials": [
+            "FSC-Massiveiche",
+            "Naturöl"
+          ],
+          "assembly": "Beine in 15 Min. montiert",
+          "colorways": [
+            "Eiche Natur",
+            "Räuchereiche"
+          ],
+          "care": "Feucht abwischen; einmal jährlich nachölen."
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "atelier-linen-sofa",
+    "fields": {
+      "title": "Atelier 3-Seater Linen Sofa",
+      "slug": "atelier-linen-sofa",
+      "price_amount": 2190,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Atelier 3-Seater Linen Sofa",
+        "licence": "generated",
+        "credit": "NORDHAUS template fixture"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "living"
+        },
+        {
+          "taxonomy_uid": "styles",
+          "term_uid": "classic"
+        }
+      ],
+      "brand_attributes": {
+        "room": [
+          "Living"
+        ],
+        "materials": [
+          "Belgian linen",
+          "Kiln-dried beech frame"
+        ],
+        "width_cm": 228,
+        "depth_cm": 96,
+        "height_cm": 78,
+        "weight_kg": 72,
+        "assembly": "Arrives assembled",
+        "colorways": [
+          "Oat",
+          "Warm Slate"
+        ],
+        "care": "Removable slipcovers washable at 30°C."
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Canapé 3 places Atelier en lin",
+        "image": {
+          "alt": "Canapé 3 places Atelier en lin"
+        },
+        "brand_attributes": {
+          "room": [
+            "Salon"
+          ],
+          "materials": [
+            "Lin belge",
+            "Structure en hêtre séché"
+          ],
+          "assembly": "Livré monté",
+          "colorways": [
+            "Avoine",
+            "Ardoise chaude"
+          ],
+          "care": "Housses amovibles lavables à 30 °C."
+        }
+      },
+      "de-de": {
+        "title": "3-Sitzer-Leinensofa Atelier",
+        "image": {
+          "alt": "3-Sitzer-Leinensofa Atelier"
+        },
+        "brand_attributes": {
+          "room": [
+            "Wohnzimmer"
+          ],
+          "materials": [
+            "Belgisches Leinen",
+            "Buchenholzrahmen"
+          ],
+          "assembly": "Fertig montiert geliefert",
+          "colorways": [
+            "Hafer",
+            "Warmes Schiefer"
+          ],
+          "care": "Abziehbare Bezüge bei 30 °C waschbar."
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "sola-bedside-lamp",
+    "fields": {
+      "title": "Sola Opal Glass Table Lamp",
+      "slug": "sola-bedside-lamp",
+      "price_amount": 240,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Sola Opal Glass Table Lamp",
+        "licence": "generated",
+        "credit": "NORDHAUS template fixture"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "bedroom"
+        },
+        {
+          "taxonomy_uid": "styles",
+          "term_uid": "scandinavian"
+        }
+      ],
+      "brand_attributes": {
+        "room": [
+          "Bedroom",
+          "Living"
+        ],
+        "materials": [
+          "Mouth-blown opal glass",
+          "Brushed brass"
+        ],
+        "width_cm": 24,
+        "depth_cm": 24,
+        "height_cm": 34,
+        "weight_kg": 2.4,
+        "assembly": "No assembly required",
+        "colorways": [
+          "Warm White"
+        ],
+        "care": "Dust gently with a dry microfiber cloth."
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Lampe de table Sola en verre opale",
+        "image": {
+          "alt": "Lampe de table Sola en verre opale"
+        },
+        "brand_attributes": {
+          "room": [
+            "Chambre",
+            "Salon"
+          ],
+          "materials": [
+            "Verre opale soufflé bouche",
+            "Laiton brossé"
+          ],
+          "assembly": "Aucun montage requis",
+          "colorways": [
+            "Blanc chaud"
+          ],
+          "care": "Dépoussiérer avec un chiffon microfibre sec."
+        }
+      },
+      "de-de": {
+        "title": "Tischleuchte Sola aus Opalglas",
+        "image": {
+          "alt": "Tischleuchte Sola aus Opalglas"
+        },
+        "brand_attributes": {
+          "room": [
+            "Schlafzimmer",
+            "Wohnzimmer"
+          ],
+          "materials": [
+            "Mundgeblasenes Opalglas",
+            "Gebürstetes Messing"
+          ],
+          "assembly": "Keine Montage nötig",
+          "colorways": [
+            "Warmweiß"
+          ],
+          "care": "Mit trockenem Mikrofasertuch abstauben."
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "veranda-teak-chair",
+    "fields": {
+      "title": "Veranda Slatted Teak Lounge Chair",
+      "slug": "veranda-teak-chair",
+      "price_amount": 620,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Veranda Slatted Teak Lounge Chair",
+        "licence": "generated",
+        "credit": "NORDHAUS template fixture"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "outdoor"
+        },
+        {
+          "taxonomy_uid": "styles",
+          "term_uid": "classic"
+        }
+      ],
+      "brand_attributes": {
+        "room": [
+          "Outdoor"
+        ],
+        "materials": [
+          "Grade-A teak",
+          "Weatherproof canvas"
+        ],
+        "width_cm": 72,
+        "depth_cm": 78,
+        "height_cm": 74,
+        "weight_kg": 14,
+        "assembly": "Ready out of the box",
+        "colorways": [
+          "Natural Teak"
+        ],
+        "care": "Weathers to silver patina outdoors; store cushions dry."
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Fauteuil de jardin Veranda en teck",
+        "image": {
+          "alt": "Fauteuil de jardin Veranda en teck"
+        },
+        "brand_attributes": {
+          "room": [
+            "Extérieur"
+          ],
+          "materials": [
+            "Teck grade A",
+            "Toile déperlante"
+          ],
+          "assembly": "Prêt à l'emploi",
+          "colorways": [
+            "Teck naturel"
+          ],
+          "care": "Prend une patine argentée en extérieur ; rentrer les coussins au sec."
+        }
+      },
+      "de-de": {
+        "title": "Veranda Loungesessel aus Teakholz",
+        "image": {
+          "alt": "Veranda Loungesessel aus Teakholz"
+        },
+        "brand_attributes": {
+          "room": [
+            "Outdoor"
+          ],
+          "materials": [
+            "Teakholz Güteklasse A",
+            "Wetterfestes Segeltuch"
+          ],
+          "assembly": "Sofort einsatzbereit",
+          "colorways": [
+            "Teak Natur"
+          ],
+          "care": "Entwickelt im Freien eine silberne Patina; Kissen trocken lagern."
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

@@ -1,0 +1,368 @@
+[
+  {
+    "key": "home",
+    "fields": {
+      "title": "Home",
+      "slug": "home",
+      "url": "/",
+      "seo": {
+        "meta_title": "VOLT — Experience Showcase",
+        "meta_description": "Volt — independent Contentstack concept homepage"
+      },
+      "components": [
+        {
+          "hero": {
+            "eyebrow": "PC COMPONENTS & BUILDS",
+            "headline": "BUILD HIGHER",
+            "headline_accent": "PERFORMANCE",
+            "subtitle": "Next-generation components, expert guidance and AI-powered recommendations.",
+            "image": {
+              "alt": "Premium RGB gaming PC build with neon blue and lime lighting",
+              "licence": "generated",
+              "credit": "AI-generated mockup image (see asset manifest)"
+            },
+            "cta_primary": {
+              "label": "Build Your PC",
+              "href": "#smarttools",
+              "style": "primary"
+            },
+            "cta_secondary": {
+              "label": "Explore Components",
+              "href": "#products",
+              "style": "secondary"
+            }
+          }
+        },
+        {
+          "collection_tiles": {
+            "kicker": "DISCOVER HARDWARE",
+            "title": "Shop by Component",
+            "collections": [
+              {
+                "$ref": "collection:processors"
+              },
+              {
+                "$ref": "collection:graphics-cards"
+              },
+              {
+                "$ref": "collection:motherboards"
+              },
+              {
+                "$ref": "collection:memory-storage"
+              }
+            ]
+          }
+        },
+        {
+          "product_grid": {
+            "kicker": "PUSH THE LIMITS",
+            "title": "Featured Components",
+            "filters": [
+              {
+                "label": "All",
+                "value": "all",
+                "match_terms": []
+              },
+              {
+                "label": "CPU / GPU",
+                "value": "compute",
+                "match_terms": [
+                  "cpus",
+                  "gpus",
+                  "motherboards"
+                ]
+              },
+              {
+                "label": "Memory",
+                "value": "memory",
+                "match_terms": [
+                  "memory"
+                ]
+              },
+              {
+                "label": "Storage",
+                "value": "storage",
+                "match_terms": [
+                  "storage"
+                ]
+              }
+            ],
+            "products": [
+              {
+                "$ref": "product:amd-ryzen-9-9950x"
+              },
+              {
+                "$ref": "product:nvidia-geforce-rtx-5080"
+              },
+              {
+                "$ref": "product:asus-rog-strix-x870e-e"
+              },
+              {
+                "$ref": "product:corsair-dominator-ddr5-64gb"
+              },
+              {
+                "$ref": "product:samsung-990-pro-2-tb"
+              }
+            ]
+          }
+        },
+        {
+          "assistant_panel": {
+            "eyebrow": "HYBRID DISCOVERY · CONCEPT",
+            "title": "Search & Build Smarter",
+            "copy": "Use product specifications, compatibility data and expert knowledge to refine your next build.",
+            "placeholder": "Ask about GPU, CPU or compatibility…",
+            "button": "Explore Recommendation",
+            "demo_response": "Start with your primary workload, budget, platform socket and GPU clearance; verify compatibility against structured specifications before purchase.",
+            "secondary_eyebrow": "EXPERIENCE CAPABILITIES",
+            "secondary_title": "VOLT Assistant",
+            "points": [
+              "Hybrid keyword and semantic search",
+              "Knowledge-grounded technical advice",
+              "Deterministic compatibility checks",
+              "Side-by-side product comparison"
+            ]
+          }
+        },
+        {
+          "story_feature": {
+            "story": {
+              "$ref": "story:build-for-what-you-do"
+            }
+          }
+        },
+        {
+          "platform_showcase": {
+            "eyebrow": "POWERED BY CONTENTSTACK",
+            "title": "Composable Product Discovery",
+            "copy": "A modular showcase of search, agentic knowledge, product content, and external orchestration services.",
+            "cta": {
+              "label": "Explore the Experience",
+              "href": "#newsletter",
+              "style": "primary"
+            },
+            "features": [
+              {
+                "icon": "search",
+                "glyph": "⌕",
+                "title": "Search Engine",
+                "copy": "Hybrid keyword and semantic discovery."
+              },
+              {
+                "icon": "agentic_rag",
+                "glyph": "✦",
+                "title": "Agentic RAG",
+                "copy": "Technical answers grounded in source material."
+              },
+              {
+                "icon": "orchestration",
+                "glyph": "⇄",
+                "title": "Orchestration",
+                "copy": "Connect specialized tools through explicit interfaces."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Accueil",
+        "url": "/",
+        "seo": {
+          "meta_title": "VOLT — Vitrine d’expérience",
+          "meta_description": "Volt — page d’accueil conceptuelle Contentstack indépendante"
+        },
+        "components": [
+          {
+            "hero": {
+              "eyebrow": "COMPOSANTS ET CONFIGURATIONS PC",
+              "headline": "ATTEIGNEZ",
+              "headline_accent": "PERFORMANCE",
+              "subtitle": "Composants de nouvelle génération, conseils d’experts et recommandations propulsées par l’IA.",
+              "image": {
+                "alt": "Configuration PC gaming RGB haut de gamme, éclairage bleu néon et vert citron"
+              },
+              "cta_primary": {
+                "label": "Configurez votre PC"
+              },
+              "cta_secondary": {
+                "label": "Explorer les composants"
+              }
+            }
+          },
+          {
+            "collection_tiles": {
+              "kicker": "DÉCOUVREZ LE MATÉRIEL",
+              "title": "Acheter par composant"
+            }
+          },
+          {
+            "product_grid": {
+              "kicker": "REPOUSSEZ LES LIMITES",
+              "title": "Composants phares",
+              "filters": [
+                {
+                  "label": "Tout"
+                },
+                {
+                  "label": "CPU / GPU"
+                },
+                {
+                  "label": "Mémoire"
+                },
+                {
+                  "label": "Stockage"
+                }
+              ]
+            }
+          },
+          {
+            "assistant_panel": {
+              "eyebrow": "DÉCOUVERTE HYBRIDE · CONCEPT",
+              "title": "Rechercher et configurer plus intelligemment",
+              "copy": "Utilisez les caractéristiques produits, les données de compatibilité et l’expertise pour affiner votre prochaine configuration.",
+              "placeholder": "Posez une question sur le GPU, le CPU ou la compatibilité…",
+              "button": "Voir la recommandation",
+              "demo_response": "Commencez par votre usage principal, votre budget, le socket de votre plateforme et l’espace disponible pour le GPU ; vérifiez la compatibilité à partir des caractéristiques structurées avant l’achat.",
+              "secondary_eyebrow": "FONCTIONNALITÉS DE L’EXPÉRIENCE",
+              "secondary_title": "Assistant VOLT",
+              "points": [
+                "Recherche hybride par mots-clés et sémantique",
+                "Conseils techniques fondés sur la documentation",
+                "Contrôles de compatibilité déterministes",
+                "Comparaison de produits côte à côte"
+              ]
+            }
+          },
+          {
+            "story_feature": {}
+          },
+          {
+            "platform_showcase": {
+              "eyebrow": "PROPULSÉ PAR CONTENTSTACK",
+              "title": "Découverte produit composable",
+              "copy": "Une vitrine modulaire de la recherche, des connaissances agentiques, du contenu produit et des services d’orchestration externes.",
+              "cta": {
+                "label": "Découvrir l’expérience"
+              },
+              "features": [
+                {
+                  "title": "Moteur de recherche",
+                  "copy": "Découverte hybride par mots-clés et sémantique."
+                },
+                {
+                  "title": "Agentic RAG",
+                  "copy": "Réponses techniques fondées sur les sources."
+                },
+                {
+                  "title": "Orchestration",
+                  "copy": "Connectez des outils spécialisés via des interfaces explicites."
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "de-de": {
+        "title": "Startseite",
+        "url": "/",
+        "seo": {
+          "meta_title": "VOLT — Erlebnis-Showcase",
+          "meta_description": "Volt — eigenständige Contentstack-Konzept-Startseite"
+        },
+        "components": [
+          {
+            "hero": {
+              "eyebrow": "PC-KOMPONENTEN & KONFIGURATIONEN",
+              "headline": "STEIGERN SIE",
+              "headline_accent": "LEISTUNG",
+              "subtitle": "Komponenten der nächsten Generation, Expertenberatung und KI-gestützte Empfehlungen.",
+              "image": {
+                "alt": "Premium-RGB-Gaming-PC mit neonblauer und limettengrüner Beleuchtung"
+              },
+              "cta_primary": {
+                "label": "Ihren PC konfigurieren"
+              },
+              "cta_secondary": {
+                "label": "Komponenten entdecken"
+              }
+            }
+          },
+          {
+            "collection_tiles": {
+              "kicker": "HARDWARE ENTDECKEN",
+              "title": "Nach Komponente einkaufen"
+            }
+          },
+          {
+            "product_grid": {
+              "kicker": "GRENZEN ÜBERWINDEN",
+              "title": "Empfohlene Komponenten",
+              "filters": [
+                {
+                  "label": "Alle"
+                },
+                {
+                  "label": "CPU / GPU"
+                },
+                {
+                  "label": "Speicher"
+                },
+                {
+                  "label": "Massenspeicher"
+                }
+              ]
+            }
+          },
+          {
+            "assistant_panel": {
+              "eyebrow": "HYBRIDE SUCHE · KONZEPT",
+              "title": "Intelligenter suchen und konfigurieren",
+              "copy": "Nutzen Sie Produktspezifikationen, Kompatibilitätsdaten und Expertenwissen, um Ihre nächste Konfiguration zu verfeinern.",
+              "placeholder": "Fragen Sie nach GPU, CPU oder Kompatibilität…",
+              "button": "Empfehlung ansehen",
+              "demo_response": "Beginnen Sie mit Ihrem Hauptanwendungsfall, Budget, dem Sockel Ihrer Plattform und dem verfügbaren Platz für die GPU; prüfen Sie die Kompatibilität anhand strukturierter Spezifikationen, bevor Sie kaufen.",
+              "secondary_eyebrow": "FUNKTIONEN DES ERLEBNISSES",
+              "secondary_title": "VOLT-Assistent",
+              "points": [
+                "Hybride Stichwort- und semantische Suche",
+                "Technische Beratung auf Basis von Quellenwissen",
+                "Deterministische Kompatibilitätsprüfungen",
+                "Produktvergleich nebeneinander"
+              ]
+            }
+          },
+          {
+            "story_feature": {}
+          },
+          {
+            "platform_showcase": {
+              "eyebrow": "MIT CONTENTSTACK",
+              "title": "Modulare Produktentdeckung",
+              "copy": "Eine modulare Präsentation von Suche, agentischem Wissen, Produktinhalten und externen Orchestrierungsdiensten.",
+              "cta": {
+                "label": "Entdecken Sie das Erlebnis"
+              },
+              "features": [
+                {
+                  "title": "Suchmaschine",
+                  "copy": "Hybride Stichwort- und semantische Suche."
+                },
+                {
+                  "title": "Agentic RAG",
+                  "copy": "Technische Antworten auf Basis der Quellen."
+                },
+                {
+                  "title": "Orchestrierung",
+                  "copy": "Spezialisierte Werkzeuge über klar definierte Schnittstellen verbinden."
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "publish": "preview"
+  }
+]

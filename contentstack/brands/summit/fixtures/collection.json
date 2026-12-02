@@ -1,0 +1,153 @@
+[
+  {
+    "key": "hiking",
+    "fields": {
+      "title": "Hiking",
+      "slug": "hiking",
+      "kind": "activity",
+      "image": {
+        "alt": "Hiking",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "products": [
+        {
+          "$ref": "product:summit-trail-35l-backpack"
+        },
+        {
+          "$ref": "product:summit-hike-pro-boots"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "activities",
+          "term_uid": "hiking"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Randonnée",
+        "image": {
+          "alt": "Randonnée"
+        }
+      },
+      "de-de": {
+        "title": "Wandern",
+        "image": {
+          "alt": "Wandern"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "camping",
+    "fields": {
+      "title": "Camping",
+      "slug": "camping",
+      "kind": "activity",
+      "image": {
+        "alt": "Camping",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "products": [
+        {
+          "$ref": "product:basecamp-3-tent"
+        }
+      ],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "activities",
+          "term_uid": "camping"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Camping",
+        "image": {
+          "alt": "Camping"
+        }
+      },
+      "de-de": {
+        "title": "Camping",
+        "image": {
+          "alt": "Camping"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "ski-snow",
+    "fields": {
+      "title": "Ski & Snow",
+      "slug": "ski-snow",
+      "kind": "activity",
+      "image": {
+        "alt": "Ski & Snow",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "products": [],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "activities",
+          "term_uid": "ski_snow"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Ski & neige",
+        "image": {
+          "alt": "Ski & neige"
+        }
+      },
+      "de-de": {
+        "title": "Ski & Schnee",
+        "image": {
+          "alt": "Ski & Schnee"
+        }
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "biking",
+    "fields": {
+      "title": "Biking",
+      "slug": "biking",
+      "kind": "activity",
+      "image": {
+        "alt": "Biking",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "products": [],
+      "taxonomies": [
+        {
+          "taxonomy_uid": "activities",
+          "term_uid": "biking"
+        }
+      ]
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Vélo",
+        "image": {
+          "alt": "Vélo"
+        }
+      },
+      "de-de": {
+        "title": "Radfahren",
+        "image": {
+          "alt": "Radfahren"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

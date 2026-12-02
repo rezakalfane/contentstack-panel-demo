@@ -1,0 +1,11 @@
+{
+  "client": "Aurelle Fashion Group",
+  "brands": [{ "name": "Aurelle", "archetype": "fashion" }],
+  "masterLocale": "en-us",
+  "locales": ["fr-fr", "it-it"],
+  "features": { "personalize": false, "lytics": false, "agents": false, "brandKit": false, "dam": true, "governance": true },
+  "hosting": "vercel",
+  "content": { "products": 5, "collections": 4, "stories": 1 },
+  "generation": { "model": "gpt-6-luna", "effort": "low" },
+  "estimate": "demo"
+}

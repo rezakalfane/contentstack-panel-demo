@@ -1,0 +1,103 @@
+{
+  "global_field": {
+    "title": "Brand attributes",
+    "uid": "brand_attributes",
+    "description": "Food & beverage attributes (origin, net weight, allergens, dietary, producer)",
+    "schema": [
+      {
+        "data_type": "text",
+        "display_name": "Origin",
+        "uid": "origin",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "number",
+        "display_name": "Net weight (g)",
+        "uid": "net_weight_g",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Allergens",
+        "uid": "allergens",
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "instruction": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Dietary",
+        "uid": "dietary",
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "instruction": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Storage",
+        "uid": "storage",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Serving suggestion",
+        "uid": "serving_suggestion",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Producer",
+        "uid": "producer",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      }
+    ]
+  }
+}

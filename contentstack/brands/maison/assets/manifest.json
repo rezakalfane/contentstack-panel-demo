@@ -1,0 +1,215 @@
+{
+  "brand": "maison",
+  "upload_status": "READY (HD template assets in assets/images/)",
+  "entries": [
+    {
+      "brand": "maison",
+      "local_file": "contentstack/brands/maison/assets/images/knitwear.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 729299,
+      "sha256": "bf0f487b016b5b685eba56e5a2924fe72fc65676444f77de537e032c06bccf7d",
+      "content_type": "product",
+      "entry": "cashmere-ribbed-knit",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "maison",
+      "local_file": "contentstack/brands/maison/assets/images/leather.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2118,
+      "bytes": 662029,
+      "sha256": "442ab47fb1feea09cd4df9a943c3ccaab7604a8dd86f8f525cf36f5c452bbb30",
+      "content_type": "product",
+      "entry": "atelier-leather-bag",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "maison",
+      "local_file": "contentstack/brands/maison/assets/images/outerwear.jpg",
+      "format": "jpeg",
+      "width": 1920,
+      "height": 2560,
+      "bytes": 770147,
+      "sha256": "e3f7879eea50a2717f9a0b845e5c0670063418105bb4ebd8a2d39203898a5300",
+      "content_type": "product",
+      "entry": "tailored-wool-coat",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "maison",
+      "local_file": "contentstack/brands/maison/assets/images/silk.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 5453,
+      "bytes": 2217509,
+      "sha256": "8936da9fce1156c4cff4e2c8bf272452d9e47cfba0df6e51a639d38e549ea58c",
+      "content_type": "product",
+      "entry": "silk-signature-scarf",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "maison",
+      "local_file": "contentstack/brands/maison/assets/images/knitwear.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 729299,
+      "sha256": "bf0f487b016b5b685eba56e5a2924fe72fc65676444f77de537e032c06bccf7d",
+      "content_type": "product",
+      "entry": "signature-knitwear",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        228,
+        185
+      ]
+    },
+    {
+      "brand": "maison",
+      "local_file": "contentstack/brands/maison/assets/images/knitwear.jpg",
+      "format": "jpeg",
+      "width": 1200,
+      "height": 896,
+      "bytes": 729299,
+      "sha256": "bf0f487b016b5b685eba56e5a2924fe72fc65676444f77de537e032c06bccf7d",
+      "content_type": "collection",
+      "entry": "knitwear",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        312,
+        300
+      ]
+    },
+    {
+      "brand": "maison",
+      "local_file": "contentstack/brands/maison/assets/images/leather.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 2118,
+      "bytes": 662029,
+      "sha256": "442ab47fb1feea09cd4df9a943c3ccaab7604a8dd86f8f525cf36f5c452bbb30",
+      "content_type": "collection",
+      "entry": "accessories",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        312,
+        300
+      ]
+    },
+    {
+      "brand": "maison",
+      "local_file": "contentstack/brands/maison/assets/images/outerwear.jpg",
+      "format": "jpeg",
+      "width": 1920,
+      "height": 2560,
+      "bytes": 770147,
+      "sha256": "e3f7879eea50a2717f9a0b845e5c0670063418105bb4ebd8a2d39203898a5300",
+      "content_type": "collection",
+      "entry": "outerwear",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        312,
+        300
+      ]
+    },
+    {
+      "brand": "maison",
+      "local_file": "contentstack/brands/maison/assets/images/silk.jpg",
+      "format": "jpeg",
+      "width": 3840,
+      "height": 5453,
+      "bytes": 2217509,
+      "sha256": "8936da9fce1156c4cff4e2c8bf272452d9e47cfba0df6e51a639d38e549ea58c",
+      "content_type": "collection",
+      "entry": "signature-pieces",
+      "field": "image.image",
+      "displayed_px_at_1440": [
+        312,
+        300
+      ]
+    },
+    {
+      "brand": "maison",
+      "local_file": "contentstack/brands/maison/assets/images/hero.jpg",
+      "format": "jpeg",
+      "width": 1376,
+      "height": 768,
+      "bytes": 804991,
+      "sha256": "856918a6e2b85c0193eccb97e54403b677665f3f7033942fa6c0c093033a0202",
+      "content_type": "story",
+      "entry": "style-culture-and-craft",
+      "field": "cover.image",
+      "displayed_px_at_1440": [
+        623,
+        400
+      ]
+    },
+    {
+      "brand": "maison",
+      "local_file": "contentstack/brands/maison/assets/images/hero.jpg",
+      "format": "jpeg",
+      "width": 1376,
+      "height": 768,
+      "bytes": 804991,
+      "sha256": "856918a6e2b85c0193eccb97e54403b677665f3f7033942fa6c0c093033a0202",
+      "content_type": "page",
+      "entry": "home",
+      "field": "components.hero.image.image",
+      "displayed_px_at_1440": [
+        1440,
+        677
+      ]
+    }
+  ],
+  "unmapped": [
+    {
+      "local_file": "contentstack-homepages/maison/assets/journal.webp",
+      "width": 1024,
+      "height": 151,
+      "reason": "present in the folder but not used by config.js; belongs to a reference-only section (see doc 19)"
+    },
+    {
+      "local_file": "contentstack-homepages/maison/assets/reference.webp",
+      "width": 1024,
+      "height": 1536,
+      "reason": "design reference (full-page mockup), not content: never upload as an asset"
+    }
+  ],
+  "shared_files": {
+    "6931891c6393": [
+      "product:cashmere-ribbed-knit",
+      "product:signature-knitwear",
+      "collection:knitwear"
+    ],
+    "1e8c38cb2d01": [
+      "product:atelier-leather-bag",
+      "collection:accessories"
+    ],
+    "b0a2b0d09fea": [
+      "product:tailored-wool-coat",
+      "collection:outerwear"
+    ],
+    "07cc5b3a7841": [
+      "product:silk-signature-scarf",
+      "collection:signature-pieces"
+    ]
+  }
+}

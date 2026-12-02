@@ -1,0 +1,2222 @@
+{
+ "brand": "summit",
+ "stack": "summit-experience",
+ "region": "eu",
+ "source": "cma-readonly-export",
+ "note": "TEMPORARY source: Content Management API, read-only. Delivery API tokens do not exist yet for this stack.",
+ "exported_at": "2026-11-19T22:45:46Z",
+ "locales": {
+  "en-us": {
+   "product": [
+    {
+     "title": "Summit Trail GPS Watch",
+     "slug": "summit-trail-gps-watch",
+     "price_amount": 349,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "Summit Trail GPS Watch",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/summit-watch.webp",
+       "filename": "summit-watch.webp",
+       "content_type": "image/webp",
+       "title": "summit-watch",
+       "description": "Summit Trail GPS Watch",
+       "dimensions": null,
+       "file_size": "3026"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "accessories"
+      }
+     ],
+     "brand_attributes": {
+      "gear_type": "wearable"
+     },
+     "uid": "sample_uid_002",
+     "tags": []
+    },
+    {
+     "title": "Summit Trail 35L Backpack",
+     "slug": "summit-trail-35l-backpack",
+     "price_amount": 159,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "Summit Trail 35L Backpack",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/summit-backpack.webp",
+       "filename": "summit-backpack.webp",
+       "content_type": "image/webp",
+       "title": "summit-backpack",
+       "description": "Summit Trail 35L Backpack",
+       "dimensions": null,
+       "file_size": "3934"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "equipment"
+      },
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "hiking"
+      }
+     ],
+     "brand_attributes": {
+      "activities": [
+       "hiking"
+      ],
+      "gear_type": "backpack",
+      "capacity_liters": 35
+     },
+     "uid": "sample_uid_004",
+     "tags": []
+    },
+    {
+     "title": "BaseCamp 3 Tent",
+     "slug": "basecamp-3-tent",
+     "price_amount": 349,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "BaseCamp 3 Tent",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/summit-tent.webp",
+       "filename": "summit-tent.webp",
+       "content_type": "image/webp",
+       "title": "summit-tent",
+       "description": "BaseCamp 3 Tent",
+       "dimensions": null,
+       "file_size": "3172"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "equipment"
+      },
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "camping"
+      }
+     ],
+     "brand_attributes": {
+      "activities": [
+       "camping"
+      ],
+      "gear_type": "shelter",
+      "sleeps": 3
+     },
+     "uid": "sample_uid_006",
+     "tags": []
+    },
+    {
+     "title": "Alpine Pro Shell Jacket",
+     "slug": "alpine-pro-shell-jacket",
+     "price_amount": 279,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "Alpine Pro Shell Jacket",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_007",
+       "url": "/presentation/summit-jacket.webp",
+       "filename": "summit-jacket.webp",
+       "content_type": "image/webp",
+       "title": "summit-jacket",
+       "description": "Alpine Pro Shell Jacket",
+       "dimensions": null,
+       "file_size": "3860"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "apparel"
+      }
+     ],
+     "brand_attributes": {
+      "gear_type": "jacket"
+     },
+     "uid": "sample_uid_008",
+     "tags": []
+    },
+    {
+     "title": "Summit Hike Pro Boots",
+     "slug": "summit-hike-pro-boots",
+     "price_amount": 189,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "Summit Hike Pro Boots",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "caption": "",
+      "focal_point": "",
+      "image": {
+       "uid": "sample_asset_009",
+       "url": "/presentation/summit-boots.webp",
+       "filename": "summit-boots.webp",
+       "content_type": "image/webp",
+       "title": "summit-boots",
+       "description": "Summit Hike Pro Boots",
+       "dimensions": null,
+       "file_size": "3362"
+      },
+      "source_url": ""
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "apparel"
+      },
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "hiking"
+      }
+     ],
+     "brand_attributes": {
+      "activities": [
+       "hiking"
+      ],
+      "gear_type": "footwear",
+      "capacity_liters": null,
+      "care": "",
+      "conditions": [],
+      "fit_notes": "",
+      "gear_checklist": [],
+      "materials": [],
+      "season_rating": null,
+      "sleeps": null,
+      "temperature_rating_c": null,
+      "waterproof_rating_mm": null,
+      "weight_grams": null
+     },
+     "uid": "sample_uid_010",
+     "tags": [],
+     "gallery": [],
+     "rating_value": null,
+     "review_count": null,
+     "search_keywords": [],
+     "seo": {
+      "ai_summary": "",
+      "meta_description": "",
+      "meta_title": "",
+      "og_image": null
+     },
+     "sku": "",
+     "summary": "",
+     "url": "",
+     "variants": []
+    }
+   ],
+   "collection": [
+    {
+     "title": "Ski & Snow",
+     "slug": "ski-snow",
+     "kind": "activity",
+     "image": {
+      "alt": "Ski & Snow",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_011",
+       "url": "/presentation/summit-snow.webp",
+       "filename": "summit-snow.webp",
+       "content_type": "image/webp",
+       "title": "summit-snow",
+       "description": "Ski & Snow",
+       "dimensions": null,
+       "file_size": "8974"
+      }
+     },
+     "products": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "ski_snow"
+      }
+     ],
+     "uid": "sample_uid_012",
+     "tags": []
+    },
+    {
+     "title": "Hiking",
+     "slug": "hiking",
+     "kind": "activity",
+     "image": {
+      "alt": "Hiking",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_013",
+       "url": "/presentation/summit-hiking.webp",
+       "filename": "summit-hiking.webp",
+       "content_type": "image/webp",
+       "title": "summit-hiking",
+       "description": "Hiking",
+       "dimensions": null,
+       "file_size": "8078"
+      }
+     },
+     "products": [
+      {
+       "slug": "summit-trail-35l-backpack"
+      },
+      {
+       "slug": "summit-hike-pro-boots"
+      }
+     ],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "hiking"
+      }
+     ],
+     "uid": "sample_uid_014",
+     "tags": []
+    },
+    {
+     "title": "Camping",
+     "slug": "camping",
+     "kind": "activity",
+     "image": {
+      "alt": "Camping",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_015",
+       "url": "/presentation/summit-camping.webp",
+       "filename": "summit-camping.webp",
+       "content_type": "image/webp",
+       "title": "summit-camping",
+       "description": "Camping",
+       "dimensions": null,
+       "file_size": "6758"
+      }
+     },
+     "products": [
+      {
+       "slug": "basecamp-3-tent"
+      }
+     ],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "camping"
+      }
+     ],
+     "uid": "sample_uid_016",
+     "tags": []
+    },
+    {
+     "title": "Biking",
+     "slug": "biking",
+     "kind": "activity",
+     "image": {
+      "alt": "Biking",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_017",
+       "url": "/presentation/summit-biking.webp",
+       "filename": "summit-biking.webp",
+       "content_type": "image/webp",
+       "title": "summit-biking",
+       "description": "Biking",
+       "dimensions": null,
+       "file_size": "7440"
+      }
+     },
+     "products": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "biking"
+      }
+     ],
+     "uid": "sample_uid_018",
+     "tags": []
+    }
+   ],
+   "story": [
+    {
+     "title": "The Mont Blanc Trek",
+     "slug": "the-mont-blanc-trek",
+     "kicker": "INSPIRATION · GUIDES",
+     "summary": "A multi-day adventure through iconic landscapes, with expert tips, gear checklist and route insights.",
+     "cover": {
+      "alt": "Hikers looking out across alpine mountain ranges",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_019",
+       "url": "/presentation/summit-guide.webp",
+       "filename": "summit-guide.webp",
+       "content_type": "image/webp",
+       "title": "summit-guide",
+       "description": "Hikers looking out across alpine mountain ranges",
+       "dimensions": null,
+       "file_size": "19972"
+      }
+     },
+     "cta": {
+      "label": "Read the Guide",
+      "href": "#newsletter",
+      "style": "primary"
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "destinations",
+       "term_uid": "alps"
+      },
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "hiking"
+      }
+     ],
+     "uid": "sample_uid_020",
+     "tags": []
+    }
+   ],
+   "page": [
+    {
+     "title": "Home",
+     "slug": "home",
+     "url": "/",
+     "seo": {
+      "meta_title": "SUMMIT — Experience Showcase",
+      "meta_description": "Summit — independent Contentstack concept homepage"
+     },
+     "components": [
+      {
+       "hero": {
+        "eyebrow": "OUTDOOR GEAR & EXPERIENCES",
+        "headline": "Gear for\nEvery Adventure",
+        "subtitle": "Technical equipment, durable apparel and expert guidance for hiking, camping and beyond.",
+        "image": {
+         "alt": "Hiker in orange jacket amid snowy alpine peaks",
+         "licence": "generated",
+         "credit": "AI-generated mockup image (see asset manifest)",
+         "image": {
+          "uid": "sample_asset_021",
+          "url": "/presentation/summit-hero.webp",
+          "filename": "summit-hero.webp",
+          "content_type": "image/webp",
+          "title": "summit-hero",
+          "description": "Hiker in orange jacket amid snowy alpine peaks",
+          "dimensions": null,
+          "file_size": "52800"
+         }
+        },
+        "cta_primary": {
+         "label": "Shop the Collection",
+         "href": "#products",
+         "style": "primary"
+        },
+        "cta_secondary": {
+         "label": "Explore Activities",
+         "href": "#collections",
+         "style": "secondary"
+        }
+       }
+      },
+      {
+       "affinity_banner": {
+        "title": "Your outdoor experience, personalized",
+        "subtitle": "Explore gear and stories selected for your interests",
+        "interests": [
+         "Hiking · Mountains · France",
+         "Camping · Weekend Adventures",
+         "Trail Running · Performance"
+        ],
+        "cta_label": "Update my interests"
+       }
+      },
+      {
+       "collection_tiles": {
+        "kicker": "FIND YOUR NEXT EXPERIENCE",
+        "title": "Explore by Activity",
+        "collections": [
+         {
+          "uid": "sample_uid_014",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_016",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_012",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_018",
+          "_content_type_uid": "collection"
+         }
+        ]
+       }
+      },
+      {
+       "product_grid": {
+        "kicker": "BUILT FOR THE ELEMENTS",
+        "title": "Featured Gear",
+        "filters": [
+         {
+          "label": "All Gear",
+          "value": "all",
+          "match_terms": []
+         },
+         {
+          "label": "Equipment",
+          "value": "equipment",
+          "match_terms": [
+           "equipment"
+          ]
+         },
+         {
+          "label": "Apparel",
+          "value": "apparel",
+          "match_terms": [
+           "apparel"
+          ]
+         },
+         {
+          "label": "Accessories",
+          "value": "accessories",
+          "match_terms": [
+           "accessories"
+          ]
+         }
+        ],
+        "products": [
+         {
+          "uid": "sample_uid_004",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_008",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_010",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_006",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_002",
+          "_content_type_uid": "product"
+         }
+        ]
+       }
+      },
+      {
+       "story_feature": {
+        "story": [
+         {
+          "uid": "sample_uid_020",
+          "_content_type_uid": "story"
+         }
+        ]
+       }
+      },
+      {
+       "platform_showcase": {
+        "eyebrow": "POWERED BY CONTENTSTACK",
+        "title": "Every Adventure, Personalized",
+        "copy": "Visitor signals can drive audience experiences, content variants, and measurement across regions.",
+        "cta": {
+         "label": "Explore the Experience",
+         "href": "#newsletter",
+         "style": "primary"
+        },
+        "features": [
+         {
+          "icon": "lytics",
+          "glyph": "♧",
+          "title": "Lytics CDP",
+          "copy": "Behavioral events and visitor audiences."
+         },
+         {
+          "icon": "personalize",
+          "glyph": "✦",
+          "title": "Personalize",
+          "copy": "Targeted messages and content experiences."
+         },
+         {
+          "icon": "localization",
+          "glyph": "◎",
+          "title": "Localization",
+          "copy": "Multi-market storytelling in every region."
+         }
+        ]
+       }
+      }
+     ],
+     "uid": "sample_uid_022",
+     "tags": []
+    }
+   ],
+   "site_settings": [
+    {
+     "title": "SUMMIT",
+     "slug": "site-settings",
+     "brand_name": "△ SUMMIT",
+     "tagline": "Outdoor Essentials",
+     "navigation": [
+      {
+       "label": "Gear",
+       "href": "#products"
+      },
+      {
+       "label": "Apparel",
+       "href": "#products"
+      },
+      {
+       "label": "Activities",
+       "href": "#collections"
+      },
+      {
+       "label": "Inspiration",
+       "href": "#journal"
+      },
+      {
+       "label": "Sustainability",
+       "href": "#technology"
+      }
+     ],
+     "usps": [
+      {
+       "icon": "performance",
+       "glyph": "△",
+       "title": "Performance Gear",
+       "detail": "Made for the outdoors"
+      },
+      {
+       "icon": "sustainability",
+       "glyph": "♧",
+       "title": "Sustainable Choices",
+       "detail": "Better for the planet"
+      },
+      {
+       "icon": "delivery",
+       "glyph": "▱",
+       "title": "Fast & Reliable Delivery",
+       "detail": "Wherever adventure calls"
+      },
+      {
+       "icon": "personalization",
+       "glyph": "✦",
+       "title": "Personalized Discovery",
+       "detail": "Tailored to your interests"
+      }
+     ],
+     "newsletter": {
+      "title": "Join the Summit Community",
+      "copy": "Get outdoor inspiration, gear updates and exclusive stories tailored to your activities."
+     },
+     "footer_copy": "Gear, knowledge and inspiration for a more outdoor life.",
+     "footer_columns": [
+      {
+       "title": "Shop",
+       "links": [
+        {
+         "label": "All Products",
+         "href": "#collections"
+        },
+        {
+         "label": "New Arrivals",
+         "href": "#collections"
+        },
+        {
+         "label": "Featured",
+         "href": "#collections"
+        },
+        {
+         "label": "Gift Cards",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Discover",
+       "links": [
+        {
+         "label": "Stories",
+         "href": "#collections"
+        },
+        {
+         "label": "Guides",
+         "href": "#collections"
+        },
+        {
+         "label": "Our Story",
+         "href": "#collections"
+        },
+        {
+         "label": "Sustainability",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Support",
+       "links": [
+        {
+         "label": "Contact Us",
+         "href": "#collections"
+        },
+        {
+         "label": "Shipping & Returns",
+         "href": "#collections"
+        },
+        {
+         "label": "FAQs",
+         "href": "#collections"
+        },
+        {
+         "label": "Warranty",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Company",
+       "links": [
+        {
+         "label": "About",
+         "href": "#collections"
+        },
+        {
+         "label": "Partners",
+         "href": "#collections"
+        },
+        {
+         "label": "Careers",
+         "href": "#collections"
+        },
+        {
+         "label": "Press",
+         "href": "#collections"
+        }
+       ]
+      }
+     ],
+     "footer_legal": "Privacy · Terms · Cookies · Accessibility · © 2026 △ SUMMIT — Demo Concept",
+     "default_currency": "EUR",
+     "ui_strings": {
+      "menu_label": "Open menu",
+      "search_label": "Search",
+      "search_placeholder": "Search products, guides and collections…",
+      "search_close": "Close",
+      "search_no_results": "No results",
+      "account_label": "Account",
+      "account_toast": "Account sign-in is a demo placeholder",
+      "cart_label": "Cart",
+      "cart_title": "Your Cart",
+      "cart_empty": "Your cart is empty.",
+      "cart_total": "Total",
+      "cart_checkout": "Checkout",
+      "checkout_toast": "Checkout is intentionally disabled in this demo",
+      "add_label": "Add",
+      "remove_label": "Remove",
+      "added_toast": "Added to cart",
+      "view_all": "View All",
+      "product_caption": "Curated for you",
+      "collection_toast": "{name}: curated collection preview",
+      "newsletter_placeholder": "Your email address",
+      "newsletter_button": "Subscribe",
+      "newsletter_toast": "Thanks! Your subscription has been recorded for this demo.",
+      "locale_label": "English (EN) · Europe (EUR)",
+      "affinity_toast": "Audience preview: {value}",
+      "question_required": "Enter a question first.",
+      "demo_suggestion_prefix": "Demo suggestion:"
+     },
+     "seo": {
+      "meta_title": "SUMMIT — Experience Showcase",
+      "meta_description": "Summit — independent Contentstack concept homepage"
+     },
+     "uid": "sample_uid_023",
+     "tags": []
+    }
+   ]
+  },
+  "fr-fr": {
+   "product": [
+    {
+     "uid": "sample_uid_002",
+     "brand_attributes": {
+      "gear_type": "wearable"
+     },
+     "image": {
+      "alt": "Montre GPS Summit Trail",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/summit-watch.webp",
+       "filename": "summit-watch.webp",
+       "content_type": "image/webp",
+       "title": "summit-watch",
+       "description": "Summit Trail GPS Watch",
+       "dimensions": null,
+       "file_size": "3026"
+      }
+     },
+     "price_amount": 349,
+     "price_currency": "EUR",
+     "slug": "summit-trail-gps-watch",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "accessories"
+      }
+     ],
+     "title": "Montre GPS Summit Trail"
+    },
+    {
+     "uid": "sample_uid_006",
+     "brand_attributes": {
+      "activities": [
+       "camping"
+      ],
+      "gear_type": "shelter",
+      "sleeps": 3
+     },
+     "image": {
+      "alt": "Tente BaseCamp 3",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/summit-tent.webp",
+       "filename": "summit-tent.webp",
+       "content_type": "image/webp",
+       "title": "summit-tent",
+       "description": "BaseCamp 3 Tent",
+       "dimensions": null,
+       "file_size": "3172"
+      }
+     },
+     "price_amount": 349,
+     "price_currency": "EUR",
+     "slug": "basecamp-3-tent",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "equipment"
+      },
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "camping"
+      }
+     ],
+     "title": "Tente BaseCamp 3"
+    },
+    {
+     "uid": "sample_uid_010",
+     "brand_attributes": {
+      "activities": [
+       "hiking"
+      ],
+      "gear_type": "footwear",
+      "capacity_liters": null,
+      "conditions": [],
+      "season_rating": null,
+      "sleeps": null,
+      "temperature_rating_c": null,
+      "waterproof_rating_mm": null,
+      "weight_grams": null
+     },
+     "image": {
+      "alt": "Chaussures de randonnée Summit Hike Pro",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "focal_point": "",
+      "image": {
+       "uid": "sample_asset_009",
+       "url": "/presentation/summit-boots.webp",
+       "filename": "summit-boots.webp",
+       "content_type": "image/webp",
+       "title": "summit-boots",
+       "description": "Summit Hike Pro Boots",
+       "dimensions": null,
+       "file_size": "3362"
+      },
+      "source_url": ""
+     },
+     "price_amount": 189,
+     "price_currency": "EUR",
+     "slug": "summit-hike-pro-boots",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "apparel"
+      },
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "hiking"
+      }
+     ],
+     "title": "Chaussures de randonnée Summit Hike Pro",
+     "rating_value": null,
+     "review_count": null,
+     "sku": ""
+    },
+    {
+     "uid": "sample_uid_008",
+     "brand_attributes": {
+      "gear_type": "jacket"
+     },
+     "image": {
+      "alt": "Veste coquille Alpine Pro",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_007",
+       "url": "/presentation/summit-jacket.webp",
+       "filename": "summit-jacket.webp",
+       "content_type": "image/webp",
+       "title": "summit-jacket",
+       "description": "Alpine Pro Shell Jacket",
+       "dimensions": null,
+       "file_size": "3860"
+      }
+     },
+     "price_amount": 279,
+     "price_currency": "EUR",
+     "slug": "alpine-pro-shell-jacket",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "apparel"
+      }
+     ],
+     "title": "Veste coquille Alpine Pro"
+    },
+    {
+     "uid": "sample_uid_004",
+     "brand_attributes": {
+      "activities": [
+       "hiking"
+      ],
+      "gear_type": "backpack",
+      "capacity_liters": 35
+     },
+     "image": {
+      "alt": "Sac à dos Summit Trail 35 L",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/summit-backpack.webp",
+       "filename": "summit-backpack.webp",
+       "content_type": "image/webp",
+       "title": "summit-backpack",
+       "description": "Summit Trail 35L Backpack",
+       "dimensions": null,
+       "file_size": "3934"
+      }
+     },
+     "price_amount": 159,
+     "price_currency": "EUR",
+     "slug": "summit-trail-35l-backpack",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "equipment"
+      },
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "hiking"
+      }
+     ],
+     "title": "Sac à dos Summit Trail 35 L"
+    }
+   ],
+   "collection": [
+    {
+     "uid": "sample_uid_018",
+     "image": {
+      "alt": "Vélo",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_017",
+       "url": "/presentation/summit-biking.webp",
+       "filename": "summit-biking.webp",
+       "content_type": "image/webp",
+       "title": "summit-biking",
+       "description": "Biking",
+       "dimensions": null,
+       "file_size": "7440"
+      }
+     },
+     "kind": "activity",
+     "products": [],
+     "slug": "biking",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "biking"
+      }
+     ],
+     "title": "Vélo"
+    },
+    {
+     "uid": "sample_uid_012",
+     "image": {
+      "alt": "Ski & neige",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_011",
+       "url": "/presentation/summit-snow.webp",
+       "filename": "summit-snow.webp",
+       "content_type": "image/webp",
+       "title": "summit-snow",
+       "description": "Ski & Snow",
+       "dimensions": null,
+       "file_size": "8974"
+      }
+     },
+     "kind": "activity",
+     "products": [],
+     "slug": "ski-snow",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "ski_snow"
+      }
+     ],
+     "title": "Ski & neige"
+    },
+    {
+     "uid": "sample_uid_016",
+     "image": {
+      "alt": "Camping",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_015",
+       "url": "/presentation/summit-camping.webp",
+       "filename": "summit-camping.webp",
+       "content_type": "image/webp",
+       "title": "summit-camping",
+       "description": "Camping",
+       "dimensions": null,
+       "file_size": "6758"
+      }
+     },
+     "kind": "activity",
+     "products": [
+      {
+       "slug": "basecamp-3-tent"
+      }
+     ],
+     "slug": "camping",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "camping"
+      }
+     ],
+     "title": "Camping"
+    },
+    {
+     "uid": "sample_uid_014",
+     "image": {
+      "alt": "Randonnée",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_013",
+       "url": "/presentation/summit-hiking.webp",
+       "filename": "summit-hiking.webp",
+       "content_type": "image/webp",
+       "title": "summit-hiking",
+       "description": "Hiking",
+       "dimensions": null,
+       "file_size": "8078"
+      }
+     },
+     "kind": "activity",
+     "products": [
+      {
+       "slug": "summit-trail-35l-backpack"
+      },
+      {
+       "slug": "summit-hike-pro-boots"
+      }
+     ],
+     "slug": "hiking",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "hiking"
+      }
+     ],
+     "title": "Randonnée"
+    }
+   ],
+   "story": [
+    {
+     "uid": "sample_uid_020",
+     "cover": {
+      "alt": "Randonneurs contemplant les massifs alpins",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_019",
+       "url": "/presentation/summit-guide.webp",
+       "filename": "summit-guide.webp",
+       "content_type": "image/webp",
+       "title": "summit-guide",
+       "description": "Hikers looking out across alpine mountain ranges",
+       "dimensions": null,
+       "file_size": "19972"
+      }
+     },
+     "cta": {
+      "label": "Lire le guide",
+      "href": "#newsletter",
+      "style": "primary"
+     },
+     "kicker": "INSPIRATION · GUIDES",
+     "slug": "the-mont-blanc-trek",
+     "summary": "Une aventure de plusieurs jours à travers des paysages emblématiques, avec les conseils d’experts, la liste de matériel et les repères d’itinéraire.",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "destinations",
+       "term_uid": "alps"
+      },
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "hiking"
+      }
+     ],
+     "title": "La traversée du Mont-Blanc"
+    }
+   ],
+   "page": [
+    {
+     "uid": "sample_uid_022",
+     "components": [
+      {
+       "hero": {
+        "eyebrow": "ÉQUIPEMENT OUTDOOR & EXPÉRIENCES",
+        "headline": "Équipez-vous\npour chaque aventure",
+        "subtitle": "Équipement technique, vêtements durables et conseils d’experts pour la randonnée, le camping et au-delà.",
+        "image": {
+         "alt": "Randonneur en veste orange au milieu des sommets enneigés",
+         "licence": "generated",
+         "credit": "AI-generated mockup image (see asset manifest)",
+         "image": {
+          "uid": "sample_asset_021",
+          "url": "/presentation/summit-hero.webp",
+          "filename": "summit-hero.webp",
+          "content_type": "image/webp",
+          "title": "summit-hero",
+          "description": "Hiker in orange jacket amid snowy alpine peaks",
+          "dimensions": null,
+          "file_size": "52800"
+         }
+        },
+        "cta_primary": {
+         "label": "Découvrir la collection",
+         "href": "#products",
+         "style": "primary"
+        },
+        "cta_secondary": {
+         "label": "Explorer les activités",
+         "href": "#collections",
+         "style": "secondary"
+        }
+       }
+      },
+      {
+       "affinity_banner": {
+        "title": "Votre expérience outdoor, personnalisée",
+        "subtitle": "Équipement et récits sélectionnés selon vos centres d’intérêt",
+        "interests": [
+         "Randonnée · Montagnes · France",
+         "Camping · Aventures du week-end",
+         "Trail running · Performance"
+        ],
+        "cta_label": "Modifier mes centres d’intérêt"
+       }
+      },
+      {
+       "collection_tiles": {
+        "kicker": "TROUVEZ VOTRE PROCHAINE EXPÉRIENCE",
+        "title": "Explorer par activité",
+        "collections": [
+         {
+          "uid": "sample_uid_014",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_016",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_012",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_018",
+          "_content_type_uid": "collection"
+         }
+        ]
+       }
+      },
+      {
+       "product_grid": {
+        "kicker": "CONÇU POUR LES ÉLÉMENTS",
+        "title": "Équipement phare",
+        "filters": [
+         {
+          "label": "Tout l’équipement",
+          "value": "all",
+          "match_terms": []
+         },
+         {
+          "label": "Équipement",
+          "value": "equipment",
+          "match_terms": [
+           "equipment"
+          ]
+         },
+         {
+          "label": "Vêtements",
+          "value": "apparel",
+          "match_terms": [
+           "apparel"
+          ]
+         },
+         {
+          "label": "Accessoires",
+          "value": "accessories",
+          "match_terms": [
+           "accessories"
+          ]
+         }
+        ],
+        "products": [
+         {
+          "uid": "sample_uid_004",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_008",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_010",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_006",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_002",
+          "_content_type_uid": "product"
+         }
+        ]
+       }
+      },
+      {
+       "story_feature": {
+        "story": [
+         {
+          "uid": "sample_uid_020",
+          "_content_type_uid": "story"
+         }
+        ]
+       }
+      },
+      {
+       "platform_showcase": {
+        "eyebrow": "PROPULSÉ PAR CONTENTSTACK",
+        "title": "Chaque aventure, personnalisée",
+        "copy": "Les signaux des visiteurs peuvent piloter les expériences d’audience, les variantes de contenu et la mesure dans toutes les régions.",
+        "cta": {
+         "label": "Découvrir l’expérience",
+         "href": "#newsletter",
+         "style": "primary"
+        },
+        "features": [
+         {
+          "icon": "lytics",
+          "glyph": "♧",
+          "title": "Lytics CDP",
+          "copy": "Événements comportementaux et audiences de visiteurs."
+         },
+         {
+          "icon": "personalize",
+          "glyph": "✦",
+          "title": "Personalize",
+          "copy": "Messages ciblés et expériences de contenu."
+         },
+         {
+          "icon": "localization",
+          "glyph": "◎",
+          "title": "Localisation",
+          "copy": "Storytelling multimarché dans chaque région."
+         }
+        ]
+       }
+      }
+     ],
+     "seo": {
+      "meta_title": "SUMMIT — Vitrine d’expérience",
+      "meta_description": "Summit — page d’accueil conceptuelle Contentstack indépendante"
+     },
+     "slug": "home",
+     "tags": [],
+     "title": "Accueil",
+     "url": "/"
+    }
+   ],
+   "site_settings": [
+    {
+     "uid": "sample_uid_023",
+     "brand_name": "△ SUMMIT",
+     "default_currency": "EUR",
+     "footer_columns": [
+      {
+       "title": "Boutique",
+       "links": [
+        {
+         "label": "Tous les produits",
+         "href": "#collections"
+        },
+        {
+         "label": "Nouveautés",
+         "href": "#collections"
+        },
+        {
+         "label": "En vedette",
+         "href": "#collections"
+        },
+        {
+         "label": "Cartes cadeaux",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Découvrir",
+       "links": [
+        {
+         "label": "Histoires",
+         "href": "#collections"
+        },
+        {
+         "label": "Guides",
+         "href": "#collections"
+        },
+        {
+         "label": "Notre histoire",
+         "href": "#collections"
+        },
+        {
+         "label": "Durabilité",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Assistance",
+       "links": [
+        {
+         "label": "Nous contacter",
+         "href": "#collections"
+        },
+        {
+         "label": "Livraison et retours",
+         "href": "#collections"
+        },
+        {
+         "label": "FAQ",
+         "href": "#collections"
+        },
+        {
+         "label": "Garantie",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Entreprise",
+       "links": [
+        {
+         "label": "À propos",
+         "href": "#collections"
+        },
+        {
+         "label": "Partenaires",
+         "href": "#collections"
+        },
+        {
+         "label": "Carrières",
+         "href": "#collections"
+        },
+        {
+         "label": "Presse",
+         "href": "#collections"
+        }
+       ]
+      }
+     ],
+     "footer_copy": "Équipement, savoir-faire et inspiration pour une vie plus outdoor.",
+     "footer_legal": "Confidentialité · Conditions · Cookies · Accessibilité · © 2026 △ SUMMIT — Concept de démonstration",
+     "navigation": [
+      {
+       "label": "Équipement",
+       "href": "#products"
+      },
+      {
+       "label": "Vêtements",
+       "href": "#products"
+      },
+      {
+       "label": "Activités",
+       "href": "#collections"
+      },
+      {
+       "label": "Inspiration",
+       "href": "#journal"
+      },
+      {
+       "label": "Durabilité",
+       "href": "#technology"
+      }
+     ],
+     "newsletter": {
+      "title": "Rejoignez la communauté Summit",
+      "copy": "Recevez l’inspiration outdoor, les nouveautés et des récits exclusifs adaptés à vos activités."
+     },
+     "seo": {
+      "meta_title": "SUMMIT — Vitrine d’expérience",
+      "meta_description": "Summit — page d’accueil conceptuelle Contentstack indépendante"
+     },
+     "slug": "site-settings",
+     "tagline": "L’essentiel outdoor",
+     "tags": [],
+     "title": "SUMMIT",
+     "ui_strings": {
+      "menu_label": "Ouvrir le menu",
+      "search_label": "Rechercher",
+      "search_placeholder": "Rechercher produits, guides et collections…",
+      "search_close": "Fermer",
+      "search_no_results": "Aucun résultat",
+      "account_label": "Compte",
+      "account_toast": "La connexion au compte n’est qu’un espace de démonstration",
+      "cart_label": "Panier",
+      "cart_title": "Votre panier",
+      "cart_empty": "Votre panier est vide.",
+      "cart_total": "Total",
+      "cart_checkout": "Commander",
+      "checkout_toast": "Le paiement est volontairement désactivé dans cette démo",
+      "add_label": "Ajouter",
+      "remove_label": "Retirer",
+      "added_toast": "Ajouté au panier",
+      "view_all": "Tout voir",
+      "product_caption": "Sélectionné pour vous",
+      "collection_toast": "{name} : aperçu de la collection sélectionnée",
+      "newsletter_placeholder": "Votre adresse e-mail",
+      "newsletter_button": "S’inscrire",
+      "newsletter_toast": "Merci ! Votre inscription a bien été enregistrée pour cette démo.",
+      "locale_label": "Français (FR) · Europe (EUR)",
+      "affinity_toast": "Aperçu de l’audience : {value}",
+      "question_required": "Saisissez d’abord une question.",
+      "demo_suggestion_prefix": "Suggestion de démo :"
+     },
+     "usps": [
+      {
+       "icon": "performance",
+       "glyph": "△",
+       "title": "Équipement haute performance",
+       "detail": "Conçu pour le plein air"
+      },
+      {
+       "icon": "sustainability",
+       "glyph": "♧",
+       "title": "Choix durables",
+       "detail": "Meilleur pour la planète"
+      },
+      {
+       "icon": "delivery",
+       "glyph": "▱",
+       "title": "Livraison rapide et fiable",
+       "detail": "Partout où l’aventure vous mène"
+      },
+      {
+       "icon": "personalization",
+       "glyph": "✦",
+       "title": "Découverte personnalisée",
+       "detail": "Adaptée à vos centres d’intérêt"
+      }
+     ]
+    }
+   ]
+  },
+  "de-de": {
+   "product": [
+    {
+     "uid": "sample_uid_002",
+     "brand_attributes": {
+      "gear_type": "wearable"
+     },
+     "image": {
+      "alt": "Summit Trail GPS-Uhr",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/summit-watch.webp",
+       "filename": "summit-watch.webp",
+       "content_type": "image/webp",
+       "title": "summit-watch",
+       "description": "Summit Trail GPS Watch",
+       "dimensions": null,
+       "file_size": "3026"
+      }
+     },
+     "price_amount": 349,
+     "price_currency": "EUR",
+     "slug": "summit-trail-gps-watch",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "accessories"
+      }
+     ],
+     "title": "Summit Trail GPS-Uhr"
+    },
+    {
+     "uid": "sample_uid_006",
+     "brand_attributes": {
+      "activities": [
+       "camping"
+      ],
+      "gear_type": "shelter",
+      "sleeps": 3
+     },
+     "image": {
+      "alt": "BaseCamp 3 Zelt",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/summit-tent.webp",
+       "filename": "summit-tent.webp",
+       "content_type": "image/webp",
+       "title": "summit-tent",
+       "description": "BaseCamp 3 Tent",
+       "dimensions": null,
+       "file_size": "3172"
+      }
+     },
+     "price_amount": 349,
+     "price_currency": "EUR",
+     "slug": "basecamp-3-tent",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "equipment"
+      },
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "camping"
+      }
+     ],
+     "title": "BaseCamp 3 Zelt"
+    },
+    {
+     "uid": "sample_uid_010",
+     "brand_attributes": {
+      "activities": [
+       "hiking"
+      ],
+      "gear_type": "footwear",
+      "capacity_liters": null,
+      "conditions": [],
+      "season_rating": null,
+      "sleeps": null,
+      "temperature_rating_c": null,
+      "waterproof_rating_mm": null,
+      "weight_grams": null
+     },
+     "image": {
+      "alt": "Summit Hike Pro Wanderstiefel",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "focal_point": "",
+      "image": {
+       "uid": "sample_asset_009",
+       "url": "/presentation/summit-boots.webp",
+       "filename": "summit-boots.webp",
+       "content_type": "image/webp",
+       "title": "summit-boots",
+       "description": "Summit Hike Pro Boots",
+       "dimensions": null,
+       "file_size": "3362"
+      },
+      "source_url": ""
+     },
+     "price_amount": 189,
+     "price_currency": "EUR",
+     "slug": "summit-hike-pro-boots",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "apparel"
+      },
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "hiking"
+      }
+     ],
+     "title": "Summit Hike Pro Wanderstiefel",
+     "rating_value": null,
+     "review_count": null,
+     "sku": ""
+    },
+    {
+     "uid": "sample_uid_008",
+     "brand_attributes": {
+      "gear_type": "jacket"
+     },
+     "image": {
+      "alt": "Alpine Pro Shell Jacke",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_007",
+       "url": "/presentation/summit-jacket.webp",
+       "filename": "summit-jacket.webp",
+       "content_type": "image/webp",
+       "title": "summit-jacket",
+       "description": "Alpine Pro Shell Jacket",
+       "dimensions": null,
+       "file_size": "3860"
+      }
+     },
+     "price_amount": 279,
+     "price_currency": "EUR",
+     "slug": "alpine-pro-shell-jacket",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "apparel"
+      }
+     ],
+     "title": "Alpine Pro Shell Jacke"
+    },
+    {
+     "uid": "sample_uid_004",
+     "brand_attributes": {
+      "activities": [
+       "hiking"
+      ],
+      "gear_type": "backpack",
+      "capacity_liters": 35
+     },
+     "image": {
+      "alt": "Summit Trail 35L Rucksack",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/summit-backpack.webp",
+       "filename": "summit-backpack.webp",
+       "content_type": "image/webp",
+       "title": "summit-backpack",
+       "description": "Summit Trail 35L Backpack",
+       "dimensions": null,
+       "file_size": "3934"
+      }
+     },
+     "price_amount": 159,
+     "price_currency": "EUR",
+     "slug": "summit-trail-35l-backpack",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "equipment"
+      },
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "hiking"
+      }
+     ],
+     "title": "Summit Trail 35L Rucksack"
+    }
+   ],
+   "collection": [
+    {
+     "uid": "sample_uid_018",
+     "image": {
+      "alt": "Radfahren",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_017",
+       "url": "/presentation/summit-biking.webp",
+       "filename": "summit-biking.webp",
+       "content_type": "image/webp",
+       "title": "summit-biking",
+       "description": "Biking",
+       "dimensions": null,
+       "file_size": "7440"
+      }
+     },
+     "kind": "activity",
+     "products": [],
+     "slug": "biking",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "biking"
+      }
+     ],
+     "title": "Radfahren"
+    },
+    {
+     "uid": "sample_uid_012",
+     "image": {
+      "alt": "Ski & Schnee",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_011",
+       "url": "/presentation/summit-snow.webp",
+       "filename": "summit-snow.webp",
+       "content_type": "image/webp",
+       "title": "summit-snow",
+       "description": "Ski & Snow",
+       "dimensions": null,
+       "file_size": "8974"
+      }
+     },
+     "kind": "activity",
+     "products": [],
+     "slug": "ski-snow",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "ski_snow"
+      }
+     ],
+     "title": "Ski & Schnee"
+    },
+    {
+     "uid": "sample_uid_016",
+     "image": {
+      "alt": "Camping",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_015",
+       "url": "/presentation/summit-camping.webp",
+       "filename": "summit-camping.webp",
+       "content_type": "image/webp",
+       "title": "summit-camping",
+       "description": "Camping",
+       "dimensions": null,
+       "file_size": "6758"
+      }
+     },
+     "kind": "activity",
+     "products": [
+      {
+       "slug": "basecamp-3-tent"
+      }
+     ],
+     "slug": "camping",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "camping"
+      }
+     ],
+     "title": "Camping"
+    },
+    {
+     "uid": "sample_uid_014",
+     "image": {
+      "alt": "Wandern",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_013",
+       "url": "/presentation/summit-hiking.webp",
+       "filename": "summit-hiking.webp",
+       "content_type": "image/webp",
+       "title": "summit-hiking",
+       "description": "Hiking",
+       "dimensions": null,
+       "file_size": "8078"
+      }
+     },
+     "kind": "activity",
+     "products": [
+      {
+       "slug": "summit-trail-35l-backpack"
+      },
+      {
+       "slug": "summit-hike-pro-boots"
+      }
+     ],
+     "slug": "hiking",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "hiking"
+      }
+     ],
+     "title": "Wandern"
+    }
+   ],
+   "story": [
+    {
+     "uid": "sample_uid_020",
+     "cover": {
+      "alt": "Wanderer blicken über die Alpenkette",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_019",
+       "url": "/presentation/summit-guide.webp",
+       "filename": "summit-guide.webp",
+       "content_type": "image/webp",
+       "title": "summit-guide",
+       "description": "Hikers looking out across alpine mountain ranges",
+       "dimensions": null,
+       "file_size": "19972"
+      }
+     },
+     "cta": {
+      "label": "Ratgeber lesen",
+      "href": "#newsletter",
+      "style": "primary"
+     },
+     "kicker": "INSPIRATION · RATGEBER",
+     "slug": "the-mont-blanc-trek",
+     "summary": "Ein mehrtägiges Abenteuer durch atemberaubende Landschaften, mit Expertentipps, Packliste und Routeninfos.",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "destinations",
+       "term_uid": "alps"
+      },
+      {
+       "taxonomy_uid": "activities",
+       "term_uid": "hiking"
+      }
+     ],
+     "title": "Die Mont-Blanc-Trekkingtour"
+    }
+   ],
+   "page": [
+    {
+     "uid": "sample_uid_022",
+     "components": [
+      {
+       "hero": {
+        "eyebrow": "OUTDOOR-AUSRÜSTUNG & ERLEBNISSE",
+        "headline": "Ausrüstung für\njedes Abenteuer",
+        "subtitle": "Technische Ausrüstung, langlebige Bekleidung und Expertenrat für Wandern, Camping und mehr.",
+        "image": {
+         "alt": "Wanderer in oranger Jacke vor verschneiten Alpengipfeln",
+         "licence": "generated",
+         "credit": "AI-generated mockup image (see asset manifest)",
+         "image": {
+          "uid": "sample_asset_021",
+          "url": "/presentation/summit-hero.webp",
+          "filename": "summit-hero.webp",
+          "content_type": "image/webp",
+          "title": "summit-hero",
+          "description": "Hiker in orange jacket amid snowy alpine peaks",
+          "dimensions": null,
+          "file_size": "52800"
+         }
+        },
+        "cta_primary": {
+         "label": "Zur Kollektion",
+         "href": "#products",
+         "style": "primary"
+        },
+        "cta_secondary": {
+         "label": "Aktivitäten entdecken",
+         "href": "#collections",
+         "style": "secondary"
+        }
+       }
+      },
+      {
+       "affinity_banner": {
+        "title": "Ihr Outdoor-Erlebnis, persönlich",
+        "subtitle": "Ausrüstung und Geschichten, ausgewählt für Ihre Interessen",
+        "interests": [
+         "Wandern · Berge · Frankreich",
+         "Camping · Wochenend-Abenteuer",
+         "Trailrunning · Performance"
+        ],
+        "cta_label": "Interessen aktualisieren"
+       }
+      },
+      {
+       "collection_tiles": {
+        "kicker": "FINDEN SIE IHR NÄCHSTES ERLEBNIS",
+        "title": "Nach Aktivität entdecken",
+        "collections": [
+         {
+          "uid": "sample_uid_014",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_016",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_012",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_018",
+          "_content_type_uid": "collection"
+         }
+        ]
+       }
+      },
+      {
+       "product_grid": {
+        "kicker": "FÜR JEDES WETTER GEMACHT",
+        "title": "Empfohlene Ausrüstung",
+        "filters": [
+         {
+          "label": "Alle Ausrüstung",
+          "value": "all",
+          "match_terms": []
+         },
+         {
+          "label": "Ausrüstung",
+          "value": "equipment",
+          "match_terms": [
+           "equipment"
+          ]
+         },
+         {
+          "label": "Bekleidung",
+          "value": "apparel",
+          "match_terms": [
+           "apparel"
+          ]
+         },
+         {
+          "label": "Accessoires",
+          "value": "accessories",
+          "match_terms": [
+           "accessories"
+          ]
+         }
+        ],
+        "products": [
+         {
+          "uid": "sample_uid_004",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_008",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_010",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_006",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_002",
+          "_content_type_uid": "product"
+         }
+        ]
+       }
+      },
+      {
+       "story_feature": {
+        "story": [
+         {
+          "uid": "sample_uid_020",
+          "_content_type_uid": "story"
+         }
+        ]
+       }
+      },
+      {
+       "platform_showcase": {
+        "eyebrow": "MIT CONTENTSTACK",
+        "title": "Jedes Abenteuer, persönlich",
+        "copy": "Besuchersignale können Zielgruppenerlebnisse, Inhaltsvarianten und Messungen in allen Regionen steuern.",
+        "cta": {
+         "label": "Entdecken Sie das Erlebnis",
+         "href": "#newsletter",
+         "style": "primary"
+        },
+        "features": [
+         {
+          "icon": "lytics",
+          "glyph": "♧",
+          "title": "Lytics CDP",
+          "copy": "Verhaltensereignisse und Besucher-Zielgruppen."
+         },
+         {
+          "icon": "personalize",
+          "glyph": "✦",
+          "title": "Personalize",
+          "copy": "Gezielte Botschaften und Inhaltserlebnisse."
+         },
+         {
+          "icon": "localization",
+          "glyph": "◎",
+          "title": "Lokalisierung",
+          "copy": "Storytelling für mehrere Märkte in jeder Region."
+         }
+        ]
+       }
+      }
+     ],
+     "seo": {
+      "meta_title": "SUMMIT — Erlebnis-Showcase",
+      "meta_description": "Summit — eigenständige Contentstack-Konzept-Startseite"
+     },
+     "slug": "home",
+     "tags": [],
+     "title": "Startseite",
+     "url": "/"
+    }
+   ],
+   "site_settings": [
+    {
+     "uid": "sample_uid_023",
+     "brand_name": "△ SUMMIT",
+     "default_currency": "EUR",
+     "footer_columns": [
+      {
+       "title": "Shop",
+       "links": [
+        {
+         "label": "Alle Produkte",
+         "href": "#collections"
+        },
+        {
+         "label": "Neuheiten",
+         "href": "#collections"
+        },
+        {
+         "label": "Empfohlen",
+         "href": "#collections"
+        },
+        {
+         "label": "Geschenkkarten",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Entdecken",
+       "links": [
+        {
+         "label": "Geschichten",
+         "href": "#collections"
+        },
+        {
+         "label": "Ratgeber",
+         "href": "#collections"
+        },
+        {
+         "label": "Unsere Geschichte",
+         "href": "#collections"
+        },
+        {
+         "label": "Nachhaltigkeit",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Support",
+       "links": [
+        {
+         "label": "Kontakt",
+         "href": "#collections"
+        },
+        {
+         "label": "Versand & Rückgabe",
+         "href": "#collections"
+        },
+        {
+         "label": "FAQ",
+         "href": "#collections"
+        },
+        {
+         "label": "Garantie",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Unternehmen",
+       "links": [
+        {
+         "label": "Über uns",
+         "href": "#collections"
+        },
+        {
+         "label": "Partner",
+         "href": "#collections"
+        },
+        {
+         "label": "Karriere",
+         "href": "#collections"
+        },
+        {
+         "label": "Presse",
+         "href": "#collections"
+        }
+       ]
+      }
+     ],
+     "footer_copy": "Ausrüstung, Wissen und Inspiration für ein noch aktiveres Leben im Freien.",
+     "footer_legal": "Datenschutz · AGB · Cookies · Barrierefreiheit · © 2026 △ SUMMIT — Demo-Konzept",
+     "navigation": [
+      {
+       "label": "Ausrüstung",
+       "href": "#products"
+      },
+      {
+       "label": "Bekleidung",
+       "href": "#products"
+      },
+      {
+       "label": "Aktivitäten",
+       "href": "#collections"
+      },
+      {
+       "label": "Inspiration",
+       "href": "#journal"
+      },
+      {
+       "label": "Nachhaltigkeit",
+       "href": "#technology"
+      }
+     ],
+     "newsletter": {
+      "title": "Werden Sie Teil der Summit-Community",
+      "copy": "Erhalten Sie Outdoor-Inspiration, Neuheiten zur Ausrüstung und exklusive Geschichten für Ihre Aktivitäten."
+     },
+     "seo": {
+      "meta_title": "SUMMIT — Erlebnis-Showcase",
+      "meta_description": "Summit — eigenständige Contentstack-Konzept-Startseite"
+     },
+     "slug": "site-settings",
+     "tagline": "Outdoor-Essentials",
+     "tags": [],
+     "title": "SUMMIT",
+     "ui_strings": {
+      "menu_label": "Menü öffnen",
+      "search_label": "Suche",
+      "search_placeholder": "Produkte, Ratgeber und Kollektionen suchen…",
+      "search_close": "Schließen",
+      "search_no_results": "Keine Ergebnisse",
+      "account_label": "Konto",
+      "account_toast": "Die Kontoanmeldung ist in dieser Demo nur ein Platzhalter",
+      "cart_label": "Warenkorb",
+      "cart_title": "Ihr Warenkorb",
+      "cart_empty": "Ihr Warenkorb ist leer.",
+      "cart_total": "Gesamt",
+      "cart_checkout": "Zur Kasse",
+      "checkout_toast": "Der Bezahlvorgang ist in dieser Demo bewusst deaktiviert",
+      "add_label": "Hinzufügen",
+      "remove_label": "Entfernen",
+      "added_toast": "Zum Warenkorb hinzugefügt",
+      "view_all": "Alle anzeigen",
+      "product_caption": "Für Sie ausgewählt",
+      "collection_toast": "{name}: Vorschau der ausgewählten Kollektion",
+      "newsletter_placeholder": "Ihre E-Mail-Adresse",
+      "newsletter_button": "Abonnieren",
+      "newsletter_toast": "Danke! Ihre Anmeldung wurde für diese Demo gespeichert.",
+      "locale_label": "Deutsch (DE) · Europa (EUR)",
+      "affinity_toast": "Zielgruppenvorschau: {value}",
+      "question_required": "Bitte geben Sie zuerst eine Frage ein.",
+      "demo_suggestion_prefix": "Demo-Vorschlag:"
+     },
+     "usps": [
+      {
+       "icon": "performance",
+       "glyph": "△",
+       "title": "Performance-Ausrüstung",
+       "detail": "Gemacht für draußen"
+      },
+      {
+       "icon": "sustainability",
+       "glyph": "♧",
+       "title": "Nachhaltige Auswahl",
+       "detail": "Besser für den Planeten"
+      },
+      {
+       "icon": "delivery",
+       "glyph": "▱",
+       "title": "Schnelle, zuverlässige Lieferung",
+       "detail": "Wohin das Abenteuer Sie auch ruft"
+      },
+      {
+       "icon": "personalization",
+       "glyph": "✦",
+       "title": "Persönliche Entdeckungen",
+       "detail": "Auf Ihre Interessen zugeschnitten"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

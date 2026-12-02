@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="Product photo pending">
+  <rect width="1200" height="1500" fill="#eee8de"/>
+  <rect x="60" y="60" width="1080" height="1380" fill="none" stroke="#756e69" stroke-width="3" stroke-dasharray="14 12"/>
+  <text x="600" y="700" text-anchor="middle" font-family="Georgia, serif" font-size="64" fill="#756e69">Product photo pending</text>
+  <text x="600" y="790" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#756e69">Placeholder, not a photograph of this product</text>
+</svg>

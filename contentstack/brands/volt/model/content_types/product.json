@@ -1,0 +1,307 @@
+{
+  "content_type": {
+    "title": "Product",
+    "uid": "product",
+    "description": "Catalog item: shared core plus brand_attributes",
+    "schema": [
+      {
+        "data_type": "text",
+        "display_name": "Title",
+        "uid": "title",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "_default": true
+        },
+        "mandatory": true,
+        "unique": true,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Slug",
+        "uid": "slug",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": true,
+        "unique": true,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "URL (localized path)",
+        "uid": "url",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "text",
+        "display_name": "Summary",
+        "uid": "summary",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      },
+      {
+        "data_type": "number",
+        "display_name": "Price",
+        "uid": "price_amount",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Currency",
+        "uid": "price_currency",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "EUR"
+            },
+            {
+              "value": "USD"
+            },
+            {
+              "value": "GBP"
+            },
+            {
+              "value": "CHF"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "SKU",
+        "uid": "sku",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "global_field",
+        "display_name": "Image",
+        "uid": "image",
+        "reference_to": "media",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "field_metadata": {
+          "description": ""
+        }
+      },
+      {
+        "data_type": "global_field",
+        "display_name": "Gallery",
+        "uid": "gallery",
+        "reference_to": "media",
+        "mandatory": false,
+        "unique": false,
+        "multiple": true,
+        "field_metadata": {
+          "description": ""
+        }
+      },
+      {
+        "data_type": "number",
+        "display_name": "Rating",
+        "uid": "rating_value",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "number",
+        "display_name": "Review count",
+        "uid": "review_count",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true,
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "group",
+        "display_name": "Variants (sizes, colors)",
+        "uid": "variants",
+        "schema": [
+          {
+            "data_type": "text",
+            "display_name": "Label",
+            "uid": "label",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          },
+          {
+            "data_type": "text",
+            "display_name": "SKU",
+            "uid": "sku",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false,
+            "non_localizable": true
+          },
+          {
+            "data_type": "text",
+            "display_name": "Size",
+            "uid": "size",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false,
+            "non_localizable": true
+          },
+          {
+            "data_type": "text",
+            "display_name": "Color",
+            "uid": "color",
+            "field_metadata": {
+              "description": "",
+              "default_value": "",
+              "version": 3
+            },
+            "mandatory": false,
+            "unique": false,
+            "multiple": false
+          }
+        ],
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "instruction": ""
+        }
+      },
+      {
+        "uid": "taxonomies",
+        "data_type": "taxonomy",
+        "display_name": "Taxonomy",
+        "multiple": true,
+        "non_localizable": false,
+        "mandatory": false,
+        "unique": false,
+        "taxonomies": [
+          {
+            "taxonomy_uid": "product_categories",
+            "max_terms": 10,
+            "mandatory": false,
+            "non_localizable": false
+          }
+        ],
+        "field_metadata": {
+          "description": "",
+          "default_value": ""
+        }
+      },
+      {
+        "data_type": "global_field",
+        "display_name": "Brand attributes",
+        "uid": "brand_attributes",
+        "reference_to": "brand_attributes",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "field_metadata": {
+          "description": ""
+        }
+      },
+      {
+        "data_type": "text",
+        "display_name": "Search keywords",
+        "uid": "search_keywords",
+        "multiple": true,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "instruction": ""
+        }
+      },
+      {
+        "data_type": "global_field",
+        "display_name": "SEO",
+        "uid": "seo",
+        "reference_to": "seo",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "field_metadata": {
+          "description": ""
+        }
+      }
+    ],
+    "options": {
+      "is_page": false,
+      "singleton": false,
+      "title": "title",
+      "sub_title": [],
+      "url_pattern": "",
+      "url_prefix": ""
+    }
+  }
+}

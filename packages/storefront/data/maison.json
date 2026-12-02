@@ -1,0 +1,2038 @@
+{
+ "brand": "maison",
+ "stack": "maison-experience",
+ "region": "eu",
+ "source": "cma-readonly-export",
+ "note": "TEMPORARY source: Content Management API, read-only. Delivery API tokens do not exist yet for this stack.",
+ "exported_at": "2026-11-19T22:45:57Z",
+ "locales": {
+  "en-us": {
+   "product": [
+    {
+     "title": "Tailored Wool Coat",
+     "slug": "tailored-wool-coat",
+     "price_amount": 450,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "Tailored Wool Coat",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/maison-outerwear.webp",
+       "filename": "maison-outerwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-outerwear",
+       "description": "Tailored Wool Coat",
+       "dimensions": null,
+       "file_size": "4042"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "clothing"
+      }
+     ],
+     "brand_attributes": {
+      "garment_type": "outerwear",
+      "materials": [
+       "Wool"
+      ],
+      "season": "Autumn"
+     },
+     "uid": "sample_uid_002",
+     "tags": []
+    },
+    {
+     "title": "Silk Signature Scarf",
+     "slug": "silk-signature-scarf",
+     "price_amount": 120,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "Silk Signature Scarf",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/maison-silk.webp",
+       "filename": "maison-silk.webp",
+       "content_type": "image/webp",
+       "title": "maison-silk",
+       "description": "Silk Signature Scarf",
+       "dimensions": null,
+       "file_size": "5506"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "accessories"
+      }
+     ],
+     "brand_attributes": {
+      "garment_type": "scarf",
+      "materials": [
+       "Silk"
+      ],
+      "season": "Autumn"
+     },
+     "uid": "sample_uid_004",
+     "tags": []
+    },
+    {
+     "title": "Signature Knitwear",
+     "slug": "signature-knitwear",
+     "price_amount": 245,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "Signature Knitwear",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/maison-knitwear.webp",
+       "filename": "maison-knitwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-knitwear",
+       "description": "Cashmere Ribbed Knit",
+       "dimensions": null,
+       "file_size": "5176"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "clothing"
+      }
+     ],
+     "brand_attributes": {
+      "garment_type": "knitwear",
+      "season": "Autumn"
+     },
+     "uid": "sample_uid_006",
+     "tags": []
+    },
+    {
+     "title": "Cashmere Ribbed Knit",
+     "slug": "cashmere-ribbed-knit",
+     "price_amount": 189,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "Cashmere Ribbed Knit",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/maison-knitwear.webp",
+       "filename": "maison-knitwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-knitwear",
+       "description": "Cashmere Ribbed Knit",
+       "dimensions": null,
+       "file_size": "5176"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "clothing"
+      }
+     ],
+     "brand_attributes": {
+      "garment_type": "knitwear",
+      "materials": [
+       "Cashmere"
+      ],
+      "season": "Autumn"
+     },
+     "uid": "sample_uid_007",
+     "tags": []
+    },
+    {
+     "title": "Atelier Leather Bag",
+     "slug": "atelier-leather-bag",
+     "price_amount": 320,
+     "price_currency": "EUR",
+     "image": {
+      "alt": "Atelier Leather Bag",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_008",
+       "url": "/presentation/maison-leather.webp",
+       "filename": "maison-leather.webp",
+       "content_type": "image/webp",
+       "title": "maison-leather",
+       "description": "Atelier Leather Bag",
+       "dimensions": null,
+       "file_size": "6096"
+      }
+     },
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "accessories"
+      }
+     ],
+     "brand_attributes": {
+      "garment_type": "bag",
+      "materials": [
+       "Leather"
+      ],
+      "season": "Autumn"
+     },
+     "uid": "sample_uid_009",
+     "tags": []
+    }
+   ],
+   "collection": [
+    {
+     "title": "Signature Pieces",
+     "slug": "signature-pieces",
+     "kind": "curated",
+     "image": {
+      "alt": "Signature Pieces",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/maison-silk.webp",
+       "filename": "maison-silk.webp",
+       "content_type": "image/webp",
+       "title": "maison-silk",
+       "description": "Silk Signature Scarf",
+       "dimensions": null,
+       "file_size": "5506"
+      }
+     },
+     "products": [
+      {
+       "slug": "silk-signature-scarf"
+      },
+      {
+       "slug": "signature-knitwear"
+      }
+     ],
+     "taxonomies": [],
+     "uid": "sample_uid_010",
+     "tags": []
+    },
+    {
+     "title": "Outerwear",
+     "slug": "outerwear",
+     "kind": "category",
+     "image": {
+      "alt": "Outerwear",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/maison-outerwear.webp",
+       "filename": "maison-outerwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-outerwear",
+       "description": "Tailored Wool Coat",
+       "dimensions": null,
+       "file_size": "4042"
+      }
+     },
+     "products": [
+      {
+       "slug": "tailored-wool-coat"
+      }
+     ],
+     "taxonomies": [],
+     "uid": "sample_uid_011",
+     "tags": []
+    },
+    {
+     "title": "Knitwear",
+     "slug": "knitwear",
+     "kind": "category",
+     "image": {
+      "alt": "Knitwear",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/maison-knitwear.webp",
+       "filename": "maison-knitwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-knitwear",
+       "description": "Cashmere Ribbed Knit",
+       "dimensions": null,
+       "file_size": "5176"
+      }
+     },
+     "products": [
+      {
+       "slug": "cashmere-ribbed-knit"
+      },
+      {
+       "slug": "signature-knitwear"
+      }
+     ],
+     "taxonomies": [],
+     "uid": "sample_uid_012",
+     "tags": []
+    },
+    {
+     "title": "Accessories",
+     "slug": "accessories",
+     "kind": "category",
+     "image": {
+      "alt": "Accessories",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_008",
+       "url": "/presentation/maison-leather.webp",
+       "filename": "maison-leather.webp",
+       "content_type": "image/webp",
+       "title": "maison-leather",
+       "description": "Atelier Leather Bag",
+       "dimensions": null,
+       "file_size": "6096"
+      }
+     },
+     "products": [
+      {
+       "slug": "atelier-leather-bag"
+      },
+      {
+       "slug": "silk-signature-scarf"
+      }
+     ],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "accessories"
+      }
+     ],
+     "uid": "sample_uid_013",
+     "tags": []
+    }
+   ],
+   "story": [
+    {
+     "title": "Style, Culture and Craft",
+     "slug": "style-culture-and-craft",
+     "kicker": "THE MAISON JOURNAL",
+     "summary": "A seasonal story around contrast, texture and movement. Discover the people and ideas behind the collection.",
+     "cover": {
+      "alt": "Fashion campaign imagery",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_014",
+       "url": "/presentation/maison-campaign.webp",
+       "filename": "maison-campaign.webp",
+       "content_type": "image/webp",
+       "title": "maison-campaign",
+       "description": "Fashion campaign imagery",
+       "dimensions": null,
+       "file_size": "16822"
+      }
+     },
+     "cta": {
+      "label": "Read the Journal",
+      "href": "#newsletter",
+      "style": "primary"
+     },
+     "taxonomies": [],
+     "uid": "sample_uid_015",
+     "tags": []
+    }
+   ],
+   "page": [
+    {
+     "title": "Home",
+     "slug": "home",
+     "url": "/",
+     "seo": {
+      "meta_title": "MAISON — Experience Showcase",
+      "meta_description": "Maison — independent Contentstack concept homepage"
+     },
+     "components": [
+      {
+       "hero": {
+        "eyebrow": "AUTUMN COLLECTION / 2026",
+        "headline": "Modern\nEssentials",
+        "subtitle": "Timeless pieces for a contemporary wardrobe.",
+        "image": {
+         "alt": "Elegant autumn fashion editorial, warm neutral colors",
+         "licence": "generated",
+         "credit": "AI-generated mockup image (see asset manifest)"
+        },
+        "cta_primary": {
+         "label": "Shop the Collection",
+         "href": "#collections",
+         "style": "primary"
+        },
+        "cta_secondary": {
+         "label": "Explore the Campaign",
+         "href": "#journal",
+         "style": "secondary"
+        }
+       }
+      },
+      {
+       "collection_tiles": {
+        "kicker": "CURATED FOR YOU",
+        "title": "Featured Collections",
+        "collections": [
+         {
+          "uid": "sample_uid_012",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_013",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_011",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_010",
+          "_content_type_uid": "collection"
+         }
+        ]
+       }
+      },
+      {
+       "product_grid": {
+        "kicker": "THE AUTUMN EDIT",
+        "title": "Selected for the Season",
+        "filters": [
+         {
+          "label": "All",
+          "value": "all",
+          "match_terms": []
+         },
+         {
+          "label": "Clothing",
+          "value": "clothing",
+          "match_terms": [
+           "clothing"
+          ]
+         },
+         {
+          "label": "Accessories",
+          "value": "accessories",
+          "match_terms": [
+           "accessories"
+          ]
+         }
+        ],
+        "products": [
+         {
+          "uid": "sample_uid_007",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_009",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_002",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_004",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_006",
+          "_content_type_uid": "product"
+         }
+        ]
+       }
+      },
+      {
+       "story_feature": {
+        "story": [
+         {
+          "uid": "sample_uid_015",
+          "_content_type_uid": "story"
+         }
+        ]
+       }
+      },
+      {
+       "platform_showcase": {
+        "eyebrow": "POWERED BY CONTENTSTACK",
+        "title": "A Composable Fashion Experience",
+        "copy": "Create, personalize and scale rich brand experiences across markets with structured content and visual editing.",
+        "cta": {
+         "label": "Explore the Experience",
+         "href": "#newsletter",
+         "style": "primary"
+        },
+        "features": [
+         {
+          "icon": "brand_kit",
+          "glyph": "▧",
+          "title": "Brand Kit",
+          "copy": "A consistent brand voice across every market."
+         },
+         {
+          "icon": "visual_editor",
+          "glyph": "▣",
+          "title": "Visual Editor",
+          "copy": "Edit content and experiences directly in context."
+         },
+         {
+          "icon": "localization",
+          "glyph": "◎",
+          "title": "Localization",
+          "copy": "Localized campaigns and regional content governance."
+         }
+        ]
+       }
+      }
+     ],
+     "uid": "sample_uid_016",
+     "tags": []
+    }
+   ],
+   "site_settings": [
+    {
+     "title": "MAISON",
+     "slug": "site-settings",
+     "brand_name": "MAISON",
+     "tagline": "Autumn Collection",
+     "announcement": "New Autumn Collection — Now Available",
+     "navigation": [
+      {
+       "label": "Women",
+       "href": "#collections"
+      },
+      {
+       "label": "Men",
+       "href": "#collections"
+      },
+      {
+       "label": "Collections",
+       "href": "#collections"
+      },
+      {
+       "label": "Editorial",
+       "href": "#journal"
+      },
+      {
+       "label": "The Maison",
+       "href": "#technology"
+      }
+     ],
+     "usps": [
+      {
+       "icon": "shipping",
+       "glyph": "♧",
+       "title": "Complimentary Shipping",
+       "detail": "On orders over €150"
+      },
+      {
+       "icon": "returns",
+       "glyph": "⬡",
+       "title": "Easy Returns",
+       "detail": "Within 30 days"
+      },
+      {
+       "icon": "sustainability",
+       "glyph": "♧",
+       "title": "Considered Choices",
+       "detail": "Thoughtful materials"
+      },
+      {
+       "icon": "quality",
+       "glyph": "◇",
+       "title": "The Maison Promise",
+       "detail": "Quality and lasting style"
+      }
+     ],
+     "newsletter": {
+      "title": "Stay in Touch",
+      "copy": "Get editorial stories, exclusive collections and early access to the new season."
+     },
+     "footer_copy": "Timeless style for a modern world.",
+     "footer_columns": [
+      {
+       "title": "Shop",
+       "links": [
+        {
+         "label": "All Products",
+         "href": "#collections"
+        },
+        {
+         "label": "New Arrivals",
+         "href": "#collections"
+        },
+        {
+         "label": "Featured",
+         "href": "#collections"
+        },
+        {
+         "label": "Gift Cards",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Discover",
+       "links": [
+        {
+         "label": "Stories",
+         "href": "#collections"
+        },
+        {
+         "label": "Guides",
+         "href": "#collections"
+        },
+        {
+         "label": "Our Story",
+         "href": "#collections"
+        },
+        {
+         "label": "Sustainability",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Support",
+       "links": [
+        {
+         "label": "Contact Us",
+         "href": "#collections"
+        },
+        {
+         "label": "Shipping & Returns",
+         "href": "#collections"
+        },
+        {
+         "label": "FAQs",
+         "href": "#collections"
+        },
+        {
+         "label": "Warranty",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Company",
+       "links": [
+        {
+         "label": "About",
+         "href": "#collections"
+        },
+        {
+         "label": "Partners",
+         "href": "#collections"
+        },
+        {
+         "label": "Careers",
+         "href": "#collections"
+        },
+        {
+         "label": "Press",
+         "href": "#collections"
+        }
+       ]
+      }
+     ],
+     "footer_legal": "Privacy · Terms · Cookies · Accessibility · © 2026 MAISON — Demo Concept",
+     "default_currency": "EUR",
+     "ui_strings": {
+      "menu_label": "Open menu",
+      "search_label": "Search",
+      "search_placeholder": "Search products, guides and collections…",
+      "search_close": "Close",
+      "search_no_results": "No results",
+      "account_label": "Account",
+      "account_toast": "Account sign-in is a demo placeholder",
+      "cart_label": "Cart",
+      "cart_title": "Your Cart",
+      "cart_empty": "Your cart is empty.",
+      "cart_total": "Total",
+      "cart_checkout": "Checkout",
+      "checkout_toast": "Checkout is intentionally disabled in this demo",
+      "add_label": "Add",
+      "remove_label": "Remove",
+      "added_toast": "Added to cart",
+      "view_all": "View All",
+      "product_caption": "Curated for you",
+      "collection_toast": "{name}: curated collection preview",
+      "newsletter_placeholder": "Your email address",
+      "newsletter_button": "Subscribe",
+      "newsletter_toast": "Thanks! Your subscription has been recorded for this demo.",
+      "locale_label": "English (EN) · Europe (EUR)",
+      "affinity_toast": "Audience preview: {value}",
+      "question_required": "Enter a question first.",
+      "demo_suggestion_prefix": "Demo suggestion:"
+     },
+     "seo": {
+      "meta_title": "MAISON — Experience Showcase",
+      "meta_description": "Maison — independent Contentstack concept homepage"
+     },
+     "uid": "sample_uid_017",
+     "tags": []
+    }
+   ]
+  },
+  "fr-fr": {
+   "product": [
+    {
+     "uid": "sample_uid_006",
+     "brand_attributes": {
+      "garment_type": "knitwear",
+      "season": "Automne"
+     },
+     "image": {
+      "alt": "Maille signature",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/maison-knitwear.webp",
+       "filename": "maison-knitwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-knitwear",
+       "description": "Cashmere Ribbed Knit",
+       "dimensions": null,
+       "file_size": "5176"
+      }
+     },
+     "price_amount": 245,
+     "price_currency": "EUR",
+     "slug": "signature-knitwear",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "clothing"
+      }
+     ],
+     "title": "Maille signature"
+    },
+    {
+     "uid": "sample_uid_004",
+     "brand_attributes": {
+      "garment_type": "scarf",
+      "materials": [
+       "Soie"
+      ],
+      "season": "Automne"
+     },
+     "image": {
+      "alt": "Foulard en soie signature",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/maison-silk.webp",
+       "filename": "maison-silk.webp",
+       "content_type": "image/webp",
+       "title": "maison-silk",
+       "description": "Silk Signature Scarf",
+       "dimensions": null,
+       "file_size": "5506"
+      }
+     },
+     "price_amount": 120,
+     "price_currency": "EUR",
+     "slug": "silk-signature-scarf",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "accessories"
+      }
+     ],
+     "title": "Foulard en soie signature"
+    },
+    {
+     "uid": "sample_uid_002",
+     "brand_attributes": {
+      "garment_type": "outerwear",
+      "materials": [
+       "Laine"
+      ],
+      "season": "Automne"
+     },
+     "image": {
+      "alt": "Manteau en laine sur mesure",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/maison-outerwear.webp",
+       "filename": "maison-outerwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-outerwear",
+       "description": "Tailored Wool Coat",
+       "dimensions": null,
+       "file_size": "4042"
+      }
+     },
+     "price_amount": 450,
+     "price_currency": "EUR",
+     "slug": "tailored-wool-coat",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "clothing"
+      }
+     ],
+     "title": "Manteau en laine sur mesure"
+    },
+    {
+     "uid": "sample_uid_009",
+     "brand_attributes": {
+      "garment_type": "bag",
+      "materials": [
+       "Cuir"
+      ],
+      "season": "Automne"
+     },
+     "image": {
+      "alt": "Sac en cuir Atelier",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_008",
+       "url": "/presentation/maison-leather.webp",
+       "filename": "maison-leather.webp",
+       "content_type": "image/webp",
+       "title": "maison-leather",
+       "description": "Atelier Leather Bag",
+       "dimensions": null,
+       "file_size": "6096"
+      }
+     },
+     "price_amount": 320,
+     "price_currency": "EUR",
+     "slug": "atelier-leather-bag",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "accessories"
+      }
+     ],
+     "title": "Sac en cuir Atelier"
+    },
+    {
+     "uid": "sample_uid_007",
+     "brand_attributes": {
+      "garment_type": "knitwear",
+      "materials": [
+       "Cachemire"
+      ],
+      "season": "Automne"
+     },
+     "image": {
+      "alt": "Pull côtelé en cachemire",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/maison-knitwear.webp",
+       "filename": "maison-knitwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-knitwear",
+       "description": "Cashmere Ribbed Knit",
+       "dimensions": null,
+       "file_size": "5176"
+      }
+     },
+     "price_amount": 189,
+     "price_currency": "EUR",
+     "slug": "cashmere-ribbed-knit",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "clothing"
+      }
+     ],
+     "title": "Pull côtelé en cachemire"
+    }
+   ],
+   "collection": [
+    {
+     "uid": "sample_uid_010",
+     "image": {
+      "alt": "Pièces signature",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/maison-silk.webp",
+       "filename": "maison-silk.webp",
+       "content_type": "image/webp",
+       "title": "maison-silk",
+       "description": "Silk Signature Scarf",
+       "dimensions": null,
+       "file_size": "5506"
+      }
+     },
+     "kind": "curated",
+     "products": [
+      {
+       "slug": "silk-signature-scarf"
+      },
+      {
+       "slug": "signature-knitwear"
+      }
+     ],
+     "slug": "signature-pieces",
+     "tags": [],
+     "taxonomies": [],
+     "title": "Pièces signature"
+    },
+    {
+     "uid": "sample_uid_011",
+     "image": {
+      "alt": "Vestes et manteaux",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/maison-outerwear.webp",
+       "filename": "maison-outerwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-outerwear",
+       "description": "Tailored Wool Coat",
+       "dimensions": null,
+       "file_size": "4042"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "tailored-wool-coat"
+      }
+     ],
+     "slug": "outerwear",
+     "tags": [],
+     "taxonomies": [],
+     "title": "Vestes et manteaux"
+    },
+    {
+     "uid": "sample_uid_013",
+     "image": {
+      "alt": "Accessoires",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_008",
+       "url": "/presentation/maison-leather.webp",
+       "filename": "maison-leather.webp",
+       "content_type": "image/webp",
+       "title": "maison-leather",
+       "description": "Atelier Leather Bag",
+       "dimensions": null,
+       "file_size": "6096"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "atelier-leather-bag"
+      },
+      {
+       "slug": "silk-signature-scarf"
+      }
+     ],
+     "slug": "accessories",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "accessories"
+      }
+     ],
+     "title": "Accessoires"
+    },
+    {
+     "uid": "sample_uid_012",
+     "image": {
+      "alt": "Maille",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/maison-knitwear.webp",
+       "filename": "maison-knitwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-knitwear",
+       "description": "Cashmere Ribbed Knit",
+       "dimensions": null,
+       "file_size": "5176"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "cashmere-ribbed-knit"
+      },
+      {
+       "slug": "signature-knitwear"
+      }
+     ],
+     "slug": "knitwear",
+     "tags": [],
+     "taxonomies": [],
+     "title": "Maille"
+    }
+   ],
+   "story": [
+    {
+     "uid": "sample_uid_015",
+     "cover": {
+      "alt": "Visuel de la campagne mode",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_014",
+       "url": "/presentation/maison-campaign.webp",
+       "filename": "maison-campaign.webp",
+       "content_type": "image/webp",
+       "title": "maison-campaign",
+       "description": "Fashion campaign imagery",
+       "dimensions": null,
+       "file_size": "16822"
+      }
+     },
+     "cta": {
+      "label": "Lire le journal",
+      "href": "#newsletter",
+      "style": "primary"
+     },
+     "kicker": "LE JOURNAL DE LA MAISON",
+     "slug": "style-culture-and-craft",
+     "summary": "Un récit de saison autour du contraste, de la texture et du mouvement. Découvrez les personnes et les idées qui se cachent derrière la collection.",
+     "tags": [],
+     "taxonomies": [],
+     "title": "Style, culture et savoir-faire"
+    }
+   ],
+   "page": [
+    {
+     "uid": "sample_uid_016",
+     "components": [
+      {
+       "hero": {
+        "eyebrow": "COLLECTION AUTOMNE / 2026",
+        "headline": "L’essentiel\nmoderne",
+        "subtitle": "Des pièces intemporelles pour une garde-robe contemporaine.",
+        "image": {
+         "alt": "Éditorial mode automnal élégant, tons neutres chauds",
+         "licence": "generated",
+         "credit": "AI-generated mockup image (see asset manifest)"
+        },
+        "cta_primary": {
+         "label": "Découvrir la collection",
+         "href": "#collections",
+         "style": "primary"
+        },
+        "cta_secondary": {
+         "label": "Découvrir la campagne",
+         "href": "#journal",
+         "style": "secondary"
+        }
+       }
+      },
+      {
+       "collection_tiles": {
+        "kicker": "SÉLECTIONNÉ POUR VOUS",
+        "title": "Collections à la une",
+        "collections": [
+         {
+          "uid": "sample_uid_012",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_013",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_011",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_010",
+          "_content_type_uid": "collection"
+         }
+        ]
+       }
+      },
+      {
+       "product_grid": {
+        "kicker": "LA SÉLECTION AUTOMNE",
+        "title": "Sélection de la saison",
+        "filters": [
+         {
+          "label": "Tout",
+          "value": "all",
+          "match_terms": []
+         },
+         {
+          "label": "Vêtements",
+          "value": "clothing",
+          "match_terms": [
+           "clothing"
+          ]
+         },
+         {
+          "label": "Accessoires",
+          "value": "accessories",
+          "match_terms": [
+           "accessories"
+          ]
+         }
+        ],
+        "products": [
+         {
+          "uid": "sample_uid_007",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_009",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_002",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_004",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_006",
+          "_content_type_uid": "product"
+         }
+        ]
+       }
+      },
+      {
+       "story_feature": {
+        "story": [
+         {
+          "uid": "sample_uid_015",
+          "_content_type_uid": "story"
+         }
+        ]
+       }
+      },
+      {
+       "platform_showcase": {
+        "eyebrow": "PROPULSÉ PAR CONTENTSTACK",
+        "title": "Une expérience mode composable",
+        "copy": "Créez, personnalisez et déployez des expériences de marque riches sur tous les marchés, avec un contenu structuré et une édition visuelle.",
+        "cta": {
+         "label": "Découvrir l’expérience",
+         "href": "#newsletter",
+         "style": "primary"
+        },
+        "features": [
+         {
+          "icon": "brand_kit",
+          "glyph": "▧",
+          "title": "Brand Kit",
+          "copy": "Une voix de marque cohérente sur tous les marchés."
+         },
+         {
+          "icon": "visual_editor",
+          "glyph": "▣",
+          "title": "Visual Editor",
+          "copy": "Modifiez contenus et expériences directement en contexte."
+         },
+         {
+          "icon": "localization",
+          "glyph": "◎",
+          "title": "Localisation",
+          "copy": "Campagnes localisées et gouvernance régionale des contenus."
+         }
+        ]
+       }
+      }
+     ],
+     "seo": {
+      "meta_title": "MAISON — Vitrine d’expérience",
+      "meta_description": "Maison — page d’accueil conceptuelle Contentstack indépendante"
+     },
+     "slug": "home",
+     "tags": [],
+     "title": "Accueil",
+     "url": "/"
+    }
+   ],
+   "site_settings": [
+    {
+     "uid": "sample_uid_017",
+     "announcement": "Nouvelle collection automne — désormais disponible",
+     "brand_name": "MAISON",
+     "default_currency": "EUR",
+     "footer_columns": [
+      {
+       "title": "Boutique",
+       "links": [
+        {
+         "label": "Tous les produits",
+         "href": "#collections"
+        },
+        {
+         "label": "Nouveautés",
+         "href": "#collections"
+        },
+        {
+         "label": "En vedette",
+         "href": "#collections"
+        },
+        {
+         "label": "Cartes cadeaux",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Découvrir",
+       "links": [
+        {
+         "label": "Histoires",
+         "href": "#collections"
+        },
+        {
+         "label": "Guides",
+         "href": "#collections"
+        },
+        {
+         "label": "Notre histoire",
+         "href": "#collections"
+        },
+        {
+         "label": "Durabilité",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Assistance",
+       "links": [
+        {
+         "label": "Nous contacter",
+         "href": "#collections"
+        },
+        {
+         "label": "Livraison et retours",
+         "href": "#collections"
+        },
+        {
+         "label": "FAQ",
+         "href": "#collections"
+        },
+        {
+         "label": "Garantie",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Entreprise",
+       "links": [
+        {
+         "label": "À propos",
+         "href": "#collections"
+        },
+        {
+         "label": "Partenaires",
+         "href": "#collections"
+        },
+        {
+         "label": "Carrières",
+         "href": "#collections"
+        },
+        {
+         "label": "Presse",
+         "href": "#collections"
+        }
+       ]
+      }
+     ],
+     "footer_copy": "Un style intemporel pour un monde moderne.",
+     "footer_legal": "Confidentialité · Conditions · Cookies · Accessibilité · © 2026 MAISON — Concept de démonstration",
+     "navigation": [
+      {
+       "label": "Femme",
+       "href": "#collections"
+      },
+      {
+       "label": "Homme",
+       "href": "#collections"
+      },
+      {
+       "label": "Collections",
+       "href": "#collections"
+      },
+      {
+       "label": "Éditorial",
+       "href": "#journal"
+      },
+      {
+       "label": "La Maison",
+       "href": "#technology"
+      }
+     ],
+     "newsletter": {
+      "title": "Restez informé",
+      "copy": "Recevez nos récits éditoriaux, des collections exclusives et un accès anticipé à la nouvelle saison."
+     },
+     "seo": {
+      "meta_title": "MAISON — Vitrine d’expérience",
+      "meta_description": "Maison — page d’accueil conceptuelle Contentstack indépendante"
+     },
+     "slug": "site-settings",
+     "tagline": "Collection automne",
+     "tags": [],
+     "title": "MAISON",
+     "ui_strings": {
+      "menu_label": "Ouvrir le menu",
+      "search_label": "Rechercher",
+      "search_placeholder": "Rechercher produits, guides et collections…",
+      "search_close": "Fermer",
+      "search_no_results": "Aucun résultat",
+      "account_label": "Compte",
+      "account_toast": "La connexion au compte n’est qu’un espace de démonstration",
+      "cart_label": "Panier",
+      "cart_title": "Votre panier",
+      "cart_empty": "Votre panier est vide.",
+      "cart_total": "Total",
+      "cart_checkout": "Commander",
+      "checkout_toast": "Le paiement est volontairement désactivé dans cette démo",
+      "add_label": "Ajouter",
+      "remove_label": "Retirer",
+      "added_toast": "Ajouté au panier",
+      "view_all": "Tout voir",
+      "product_caption": "Sélectionné pour vous",
+      "collection_toast": "{name} : aperçu de la collection sélectionnée",
+      "newsletter_placeholder": "Votre adresse e-mail",
+      "newsletter_button": "S’inscrire",
+      "newsletter_toast": "Merci ! Votre inscription a bien été enregistrée pour cette démo.",
+      "locale_label": "Français (FR) · Europe (EUR)",
+      "affinity_toast": "Aperçu de l’audience : {value}",
+      "question_required": "Saisissez d’abord une question.",
+      "demo_suggestion_prefix": "Suggestion de démo :"
+     },
+     "usps": [
+      {
+       "icon": "shipping",
+       "glyph": "♧",
+       "title": "Livraison offerte",
+       "detail": "Dès 150 € d’achat"
+      },
+      {
+       "icon": "returns",
+       "glyph": "⬡",
+       "title": "Retours simplifiés",
+       "detail": "Sous 30 jours"
+      },
+      {
+       "icon": "sustainability",
+       "glyph": "♧",
+       "title": "Choix réfléchis",
+       "detail": "Matières soigneusement choisies"
+      },
+      {
+       "icon": "quality",
+       "glyph": "◇",
+       "title": "La promesse de la Maison",
+       "detail": "Qualité et style durable"
+      }
+     ]
+    }
+   ]
+  },
+  "de-de": {
+   "product": [
+    {
+     "uid": "sample_uid_006",
+     "brand_attributes": {
+      "garment_type": "knitwear",
+      "season": "Herbst"
+     },
+     "image": {
+      "alt": "Signature-Strickware",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/maison-knitwear.webp",
+       "filename": "maison-knitwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-knitwear",
+       "description": "Cashmere Ribbed Knit",
+       "dimensions": null,
+       "file_size": "5176"
+      }
+     },
+     "price_amount": 245,
+     "price_currency": "EUR",
+     "slug": "signature-knitwear",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "clothing"
+      }
+     ],
+     "title": "Signature-Strickware"
+    },
+    {
+     "uid": "sample_uid_004",
+     "brand_attributes": {
+      "garment_type": "scarf",
+      "materials": [
+       "Seide"
+      ],
+      "season": "Herbst"
+     },
+     "image": {
+      "alt": "Signature-Seidenschal",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/maison-silk.webp",
+       "filename": "maison-silk.webp",
+       "content_type": "image/webp",
+       "title": "maison-silk",
+       "description": "Silk Signature Scarf",
+       "dimensions": null,
+       "file_size": "5506"
+      }
+     },
+     "price_amount": 120,
+     "price_currency": "EUR",
+     "slug": "silk-signature-scarf",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "accessories"
+      }
+     ],
+     "title": "Signature-Seidenschal"
+    },
+    {
+     "uid": "sample_uid_002",
+     "brand_attributes": {
+      "garment_type": "outerwear",
+      "materials": [
+       "Wolle"
+      ],
+      "season": "Herbst"
+     },
+     "image": {
+      "alt": "Maßgeschneiderter Wollmantel",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/maison-outerwear.webp",
+       "filename": "maison-outerwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-outerwear",
+       "description": "Tailored Wool Coat",
+       "dimensions": null,
+       "file_size": "4042"
+      }
+     },
+     "price_amount": 450,
+     "price_currency": "EUR",
+     "slug": "tailored-wool-coat",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "clothing"
+      }
+     ],
+     "title": "Maßgeschneiderter Wollmantel"
+    },
+    {
+     "uid": "sample_uid_009",
+     "brand_attributes": {
+      "garment_type": "bag",
+      "materials": [
+       "Leder"
+      ],
+      "season": "Herbst"
+     },
+     "image": {
+      "alt": "Atelier-Ledertasche",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_008",
+       "url": "/presentation/maison-leather.webp",
+       "filename": "maison-leather.webp",
+       "content_type": "image/webp",
+       "title": "maison-leather",
+       "description": "Atelier Leather Bag",
+       "dimensions": null,
+       "file_size": "6096"
+      }
+     },
+     "price_amount": 320,
+     "price_currency": "EUR",
+     "slug": "atelier-leather-bag",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "accessories"
+      }
+     ],
+     "title": "Atelier-Ledertasche"
+    },
+    {
+     "uid": "sample_uid_007",
+     "brand_attributes": {
+      "garment_type": "knitwear",
+      "materials": [
+       "Kaschmir"
+      ],
+      "season": "Herbst"
+     },
+     "image": {
+      "alt": "Gerippter Kaschmirpullover",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/maison-knitwear.webp",
+       "filename": "maison-knitwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-knitwear",
+       "description": "Cashmere Ribbed Knit",
+       "dimensions": null,
+       "file_size": "5176"
+      }
+     },
+     "price_amount": 189,
+     "price_currency": "EUR",
+     "slug": "cashmere-ribbed-knit",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "clothing"
+      }
+     ],
+     "title": "Gerippter Kaschmirpullover"
+    }
+   ],
+   "collection": [
+    {
+     "uid": "sample_uid_010",
+     "image": {
+      "alt": "Signature-Stücke",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_003",
+       "url": "/presentation/maison-silk.webp",
+       "filename": "maison-silk.webp",
+       "content_type": "image/webp",
+       "title": "maison-silk",
+       "description": "Silk Signature Scarf",
+       "dimensions": null,
+       "file_size": "5506"
+      }
+     },
+     "kind": "curated",
+     "products": [
+      {
+       "slug": "silk-signature-scarf"
+      },
+      {
+       "slug": "signature-knitwear"
+      }
+     ],
+     "slug": "signature-pieces",
+     "tags": [],
+     "taxonomies": [],
+     "title": "Signature-Stücke"
+    },
+    {
+     "uid": "sample_uid_011",
+     "image": {
+      "alt": "Oberbekleidung",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_001",
+       "url": "/presentation/maison-outerwear.webp",
+       "filename": "maison-outerwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-outerwear",
+       "description": "Tailored Wool Coat",
+       "dimensions": null,
+       "file_size": "4042"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "tailored-wool-coat"
+      }
+     ],
+     "slug": "outerwear",
+     "tags": [],
+     "taxonomies": [],
+     "title": "Oberbekleidung"
+    },
+    {
+     "uid": "sample_uid_013",
+     "image": {
+      "alt": "Accessoires",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_008",
+       "url": "/presentation/maison-leather.webp",
+       "filename": "maison-leather.webp",
+       "content_type": "image/webp",
+       "title": "maison-leather",
+       "description": "Atelier Leather Bag",
+       "dimensions": null,
+       "file_size": "6096"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "atelier-leather-bag"
+      },
+      {
+       "slug": "silk-signature-scarf"
+      }
+     ],
+     "slug": "accessories",
+     "tags": [],
+     "taxonomies": [
+      {
+       "taxonomy_uid": "product_categories",
+       "term_uid": "accessories"
+      }
+     ],
+     "title": "Accessoires"
+    },
+    {
+     "uid": "sample_uid_012",
+     "image": {
+      "alt": "Strickware",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_005",
+       "url": "/presentation/maison-knitwear.webp",
+       "filename": "maison-knitwear.webp",
+       "content_type": "image/webp",
+       "title": "maison-knitwear",
+       "description": "Cashmere Ribbed Knit",
+       "dimensions": null,
+       "file_size": "5176"
+      }
+     },
+     "kind": "category",
+     "products": [
+      {
+       "slug": "cashmere-ribbed-knit"
+      },
+      {
+       "slug": "signature-knitwear"
+      }
+     ],
+     "slug": "knitwear",
+     "tags": [],
+     "taxonomies": [],
+     "title": "Strickware"
+    }
+   ],
+   "story": [
+    {
+     "uid": "sample_uid_015",
+     "cover": {
+      "alt": "Bildmaterial der Modekampagne",
+      "licence": "generated",
+      "credit": "AI-generated mockup image (see asset manifest)",
+      "image": {
+       "uid": "sample_asset_014",
+       "url": "/presentation/maison-campaign.webp",
+       "filename": "maison-campaign.webp",
+       "content_type": "image/webp",
+       "title": "maison-campaign",
+       "description": "Fashion campaign imagery",
+       "dimensions": null,
+       "file_size": "16822"
+      }
+     },
+     "cta": {
+      "label": "Journal lesen",
+      "href": "#newsletter",
+      "style": "primary"
+     },
+     "kicker": "DAS MAISON-JOURNAL",
+     "slug": "style-culture-and-craft",
+     "summary": "Eine saisonale Geschichte über Kontrast, Textur und Bewegung. Entdecken Sie die Menschen und Ideen hinter der Kollektion.",
+     "tags": [],
+     "taxonomies": [],
+     "title": "Stil, Kultur und Handwerk"
+    }
+   ],
+   "page": [
+    {
+     "uid": "sample_uid_016",
+     "components": [
+      {
+       "hero": {
+        "eyebrow": "HERBSTKOLLEKTION / 2026",
+        "headline": "Moderne\nEssentials",
+        "subtitle": "Zeitlose Stücke für eine zeitgemäße Garderobe.",
+        "image": {
+         "alt": "Eleganter Herbst-Modeeditorial, warme neutrale Farben",
+         "licence": "generated",
+         "credit": "AI-generated mockup image (see asset manifest)"
+        },
+        "cta_primary": {
+         "label": "Zur Kollektion",
+         "href": "#collections",
+         "style": "primary"
+        },
+        "cta_secondary": {
+         "label": "Kampagne entdecken",
+         "href": "#journal",
+         "style": "secondary"
+        }
+       }
+      },
+      {
+       "collection_tiles": {
+        "kicker": "FÜR SIE AUSGEWÄHLT",
+        "title": "Ausgewählte Kollektionen",
+        "collections": [
+         {
+          "uid": "sample_uid_012",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_013",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_011",
+          "_content_type_uid": "collection"
+         },
+         {
+          "uid": "sample_uid_010",
+          "_content_type_uid": "collection"
+         }
+        ]
+       }
+      },
+      {
+       "product_grid": {
+        "kicker": "DIE HERBST-AUSWAHL",
+        "title": "Ausgewählt für die Saison",
+        "filters": [
+         {
+          "label": "Alle",
+          "value": "all",
+          "match_terms": []
+         },
+         {
+          "label": "Bekleidung",
+          "value": "clothing",
+          "match_terms": [
+           "clothing"
+          ]
+         },
+         {
+          "label": "Accessoires",
+          "value": "accessories",
+          "match_terms": [
+           "accessories"
+          ]
+         }
+        ],
+        "products": [
+         {
+          "uid": "sample_uid_007",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_009",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_002",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_004",
+          "_content_type_uid": "product"
+         },
+         {
+          "uid": "sample_uid_006",
+          "_content_type_uid": "product"
+         }
+        ]
+       }
+      },
+      {
+       "story_feature": {
+        "story": [
+         {
+          "uid": "sample_uid_015",
+          "_content_type_uid": "story"
+         }
+        ]
+       }
+      },
+      {
+       "platform_showcase": {
+        "eyebrow": "MIT CONTENTSTACK",
+        "title": "Ein modular aufgebautes Mode-Erlebnis",
+        "copy": "Gestalten, personalisieren und skalieren Sie reichhaltige Markenerlebnisse über alle Märkte hinweg, mit strukturiertem Content und visueller Bearbeitung.",
+        "cta": {
+         "label": "Entdecken Sie das Erlebnis",
+         "href": "#newsletter",
+         "style": "primary"
+        },
+        "features": [
+         {
+          "icon": "brand_kit",
+          "glyph": "▧",
+          "title": "Brand Kit",
+          "copy": "Eine einheitliche Markenstimme auf allen Märkten."
+         },
+         {
+          "icon": "visual_editor",
+          "glyph": "▣",
+          "title": "Visual Editor",
+          "copy": "Bearbeiten Sie Inhalte und Erlebnisse direkt im Kontext."
+         },
+         {
+          "icon": "localization",
+          "glyph": "◎",
+          "title": "Lokalisierung",
+          "copy": "Lokalisierte Kampagnen und regionale Content-Steuerung."
+         }
+        ]
+       }
+      }
+     ],
+     "seo": {
+      "meta_title": "MAISON — Erlebnis-Showcase",
+      "meta_description": "Maison — eigenständige Contentstack-Konzept-Startseite"
+     },
+     "slug": "home",
+     "tags": [],
+     "title": "Startseite",
+     "url": "/"
+    }
+   ],
+   "site_settings": [
+    {
+     "uid": "sample_uid_017",
+     "announcement": "Neue Herbstkollektion — jetzt erhältlich",
+     "brand_name": "MAISON",
+     "default_currency": "EUR",
+     "footer_columns": [
+      {
+       "title": "Shop",
+       "links": [
+        {
+         "label": "Alle Produkte",
+         "href": "#collections"
+        },
+        {
+         "label": "Neuheiten",
+         "href": "#collections"
+        },
+        {
+         "label": "Empfohlen",
+         "href": "#collections"
+        },
+        {
+         "label": "Geschenkkarten",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Entdecken",
+       "links": [
+        {
+         "label": "Geschichten",
+         "href": "#collections"
+        },
+        {
+         "label": "Ratgeber",
+         "href": "#collections"
+        },
+        {
+         "label": "Unsere Geschichte",
+         "href": "#collections"
+        },
+        {
+         "label": "Nachhaltigkeit",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Support",
+       "links": [
+        {
+         "label": "Kontakt",
+         "href": "#collections"
+        },
+        {
+         "label": "Versand & Rückgabe",
+         "href": "#collections"
+        },
+        {
+         "label": "FAQ",
+         "href": "#collections"
+        },
+        {
+         "label": "Garantie",
+         "href": "#collections"
+        }
+       ]
+      },
+      {
+       "title": "Unternehmen",
+       "links": [
+        {
+         "label": "Über uns",
+         "href": "#collections"
+        },
+        {
+         "label": "Partner",
+         "href": "#collections"
+        },
+        {
+         "label": "Karriere",
+         "href": "#collections"
+        },
+        {
+         "label": "Presse",
+         "href": "#collections"
+        }
+       ]
+      }
+     ],
+     "footer_copy": "Zeitloser Stil für eine moderne Welt.",
+     "footer_legal": "Datenschutz · AGB · Cookies · Barrierefreiheit · © 2026 MAISON — Demo-Konzept",
+     "navigation": [
+      {
+       "label": "Damen",
+       "href": "#collections"
+      },
+      {
+       "label": "Herren",
+       "href": "#collections"
+      },
+      {
+       "label": "Kollektionen",
+       "href": "#collections"
+      },
+      {
+       "label": "Editorial",
+       "href": "#journal"
+      },
+      {
+       "label": "Die Maison",
+       "href": "#technology"
+      }
+     ],
+     "newsletter": {
+      "title": "Bleiben Sie in Kontakt",
+      "copy": "Erhalten Sie redaktionelle Geschichten, exklusive Kollektionen und frühen Zugang zur neuen Saison."
+     },
+     "seo": {
+      "meta_title": "MAISON — Erlebnis-Showcase",
+      "meta_description": "Maison — eigenständige Contentstack-Konzept-Startseite"
+     },
+     "slug": "site-settings",
+     "tagline": "Herbstkollektion",
+     "tags": [],
+     "title": "MAISON",
+     "ui_strings": {
+      "menu_label": "Menü öffnen",
+      "search_label": "Suche",
+      "search_placeholder": "Produkte, Ratgeber und Kollektionen suchen…",
+      "search_close": "Schließen",
+      "search_no_results": "Keine Ergebnisse",
+      "account_label": "Konto",
+      "account_toast": "Die Kontoanmeldung ist in dieser Demo nur ein Platzhalter",
+      "cart_label": "Warenkorb",
+      "cart_title": "Ihr Warenkorb",
+      "cart_empty": "Ihr Warenkorb ist leer.",
+      "cart_total": "Gesamt",
+      "cart_checkout": "Zur Kasse",
+      "checkout_toast": "Der Bezahlvorgang ist in dieser Demo bewusst deaktiviert",
+      "add_label": "Hinzufügen",
+      "remove_label": "Entfernen",
+      "added_toast": "Zum Warenkorb hinzugefügt",
+      "view_all": "Alle anzeigen",
+      "product_caption": "Für Sie ausgewählt",
+      "collection_toast": "{name}: Vorschau der ausgewählten Kollektion",
+      "newsletter_placeholder": "Ihre E-Mail-Adresse",
+      "newsletter_button": "Abonnieren",
+      "newsletter_toast": "Danke! Ihre Anmeldung wurde für diese Demo gespeichert.",
+      "locale_label": "Deutsch (DE) · Europa (EUR)",
+      "affinity_toast": "Zielgruppenvorschau: {value}",
+      "question_required": "Bitte geben Sie zuerst eine Frage ein.",
+      "demo_suggestion_prefix": "Demo-Vorschlag:"
+     },
+     "usps": [
+      {
+       "icon": "shipping",
+       "glyph": "♧",
+       "title": "Versand kostenfrei",
+       "detail": "Ab 150 € Bestellwert"
+      },
+      {
+       "icon": "returns",
+       "glyph": "⬡",
+       "title": "Einfache Rücksendung",
+       "detail": "Innerhalb von 30 Tagen"
+      },
+      {
+       "icon": "sustainability",
+       "glyph": "♧",
+       "title": "Durchdachte Auswahl",
+       "detail": "Sorgfältig gewählte Materialien"
+      },
+      {
+       "icon": "quality",
+       "glyph": "◇",
+       "title": "Das Maison-Versprechen",
+       "detail": "Qualität und zeitloser Stil"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

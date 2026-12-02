@@ -1,0 +1,1 @@
+- **Hero (`volt/hero.jpg`):** generated gaming PC image supplied by the project owner (personal demo use only). Not a photograph of a VOLT product.

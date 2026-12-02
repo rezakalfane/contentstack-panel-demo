@@ -1,0 +1,19 @@
+@import "tailwindcss" source(none);
+@source ".";
+@source "../../components/widgets";
+
+@theme {
+  --font-sans: var(--font-inter), Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #FFFFFF;
+  color: #222222;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+:focus-visible { outline: 2px solid #6C5CE7; outline-offset: 2px; border-radius: 4px; }

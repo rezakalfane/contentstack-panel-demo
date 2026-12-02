@@ -1,0 +1,47 @@
+[
+  {
+    "key": "meet-the-harvest-growers",
+    "fields": {
+      "title": "Meet the Growers Behind Our Early Harvest",
+      "slug": "meet-the-harvest-growers",
+      "kicker": "THE TERROIR JOURNAL",
+      "summary": "Single-estate pressing, traceable batches, and honest allergen labeling.",
+      "cover": {
+        "alt": "Meet the Growers Behind Our Early Harvest",
+        "licence": "generated",
+        "credit": "TERROIR template fixture"
+      },
+      "cta": {
+        "label": "Read the Story",
+        "href": "#newsletter",
+        "style": "primary"
+      },
+      "taxonomies": []
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Rencontre avec nos producteurs de récolte précoce",
+        "kicker": "LE JOURNAL TERROIR",
+        "summary": "Pressage au domaine, lots traçables et étiquetage transparent des allergènes.",
+        "cover": {
+          "alt": "Rencontre avec nos producteurs de récolte précoce"
+        },
+        "cta": {
+          "label": "Lire l'article"
+        }
+      },
+      "de-de": {
+        "title": "Die Erzeuger hinter unserer Frühernte",
+        "kicker": "DAS TERROIR-JOURNAL",
+        "summary": "Sortenreine Pressung, rückverfolgbare Chargen und klare Allergenkennzeichnung.",
+        "cover": {
+          "alt": "Die Erzeuger hinter unserer Frühernte"
+        },
+        "cta": {
+          "label": "Beitrag lesen"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

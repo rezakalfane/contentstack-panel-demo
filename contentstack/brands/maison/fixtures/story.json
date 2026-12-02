@@ -1,0 +1,47 @@
+[
+  {
+    "key": "style-culture-and-craft",
+    "fields": {
+      "title": "Style, Culture and Craft",
+      "slug": "style-culture-and-craft",
+      "kicker": "THE MAISON JOURNAL",
+      "summary": "A seasonal story around contrast, texture and movement. Discover the people and ideas behind the collection.",
+      "cover": {
+        "alt": "Fashion campaign imagery",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "cta": {
+        "label": "Read the Journal",
+        "href": "#newsletter",
+        "style": "primary"
+      },
+      "taxonomies": []
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Style, culture et savoir-faire",
+        "kicker": "LE JOURNAL DE LA MAISON",
+        "summary": "Un récit de saison autour du contraste, de la texture et du mouvement. Découvrez les personnes et les idées qui se cachent derrière la collection.",
+        "cover": {
+          "alt": "Visuel de la campagne mode"
+        },
+        "cta": {
+          "label": "Lire le journal"
+        }
+      },
+      "de-de": {
+        "title": "Stil, Kultur und Handwerk",
+        "kicker": "DAS MAISON-JOURNAL",
+        "summary": "Eine saisonale Geschichte über Kontrast, Textur und Bewegung. Entdecken Sie die Menschen und Ideen hinter der Kollektion.",
+        "cover": {
+          "alt": "Bildmaterial der Modekampagne"
+        },
+        "cta": {
+          "label": "Journal lesen"
+        }
+      }
+    },
+    "publish": "preview"
+  }
+]

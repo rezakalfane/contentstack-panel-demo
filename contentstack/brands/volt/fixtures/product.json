@@ -1,0 +1,210 @@
+[
+  {
+    "key": "amd-ryzen-9-9950x",
+    "fields": {
+      "title": "AMD Ryzen 9 9950X",
+      "slug": "amd-ryzen-9-9950x",
+      "price_amount": 699,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "AMD Ryzen 9 9950X",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "cpus"
+        }
+      ],
+      "brand_attributes": {
+        "component_category": "cpu",
+        "manufacturer": "AMD"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "AMD Ryzen 9 9950X",
+        "image": {
+          "alt": "AMD Ryzen 9 9950X"
+        },
+        "brand_attributes": {}
+      },
+      "de-de": {
+        "title": "AMD Ryzen 9 9950X",
+        "image": {
+          "alt": "AMD Ryzen 9 9950X"
+        },
+        "brand_attributes": {}
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "nvidia-geforce-rtx-5080",
+    "fields": {
+      "title": "NVIDIA GeForce RTX 5080",
+      "slug": "nvidia-geforce-rtx-5080",
+      "price_amount": 1199,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "NVIDIA GeForce RTX 5080",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "gpus"
+        }
+      ],
+      "brand_attributes": {
+        "component_category": "gpu",
+        "manufacturer": "NVIDIA"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "NVIDIA GeForce RTX 5080",
+        "image": {
+          "alt": "NVIDIA GeForce RTX 5080"
+        },
+        "brand_attributes": {}
+      },
+      "de-de": {
+        "title": "NVIDIA GeForce RTX 5080",
+        "image": {
+          "alt": "NVIDIA GeForce RTX 5080"
+        },
+        "brand_attributes": {}
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "asus-rog-strix-x870e-e",
+    "fields": {
+      "title": "ASUS ROG Strix X870E-E",
+      "slug": "asus-rog-strix-x870e-e",
+      "price_amount": 499,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "ASUS ROG Strix X870E-E",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "motherboards"
+        }
+      ],
+      "brand_attributes": {
+        "component_category": "motherboard",
+        "manufacturer": "ASUS"
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "ASUS ROG Strix X870E-E",
+        "image": {
+          "alt": "ASUS ROG Strix X870E-E"
+        },
+        "brand_attributes": {}
+      },
+      "de-de": {
+        "title": "ASUS ROG Strix X870E-E",
+        "image": {
+          "alt": "ASUS ROG Strix X870E-E"
+        },
+        "brand_attributes": {}
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "corsair-dominator-ddr5-64gb",
+    "fields": {
+      "title": "Corsair Dominator DDR5 64GB",
+      "slug": "corsair-dominator-ddr5-64gb",
+      "price_amount": 329,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Corsair Dominator DDR5 64GB",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "memory"
+        }
+      ],
+      "brand_attributes": {
+        "component_category": "memory",
+        "manufacturer": "Corsair",
+        "memory_type": "DDR5",
+        "memory_capacity_gb": 64
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Corsair Dominator DDR5 64GB",
+        "image": {
+          "alt": "Corsair Dominator DDR5 64GB"
+        },
+        "brand_attributes": {}
+      },
+      "de-de": {
+        "title": "Corsair Dominator DDR5 64GB",
+        "image": {
+          "alt": "Corsair Dominator DDR5 64GB"
+        },
+        "brand_attributes": {}
+      }
+    },
+    "publish": "preview"
+  },
+  {
+    "key": "samsung-990-pro-2-tb",
+    "fields": {
+      "title": "Samsung 990 PRO 2 TB",
+      "slug": "samsung-990-pro-2-tb",
+      "price_amount": 169,
+      "price_currency": "EUR",
+      "image": {
+        "alt": "Samsung 990 PRO 2 TB",
+        "licence": "generated",
+        "credit": "AI-generated mockup image (see asset manifest)"
+      },
+      "taxonomies": [
+        {
+          "taxonomy_uid": "product_categories",
+          "term_uid": "storage"
+        }
+      ],
+      "brand_attributes": {
+        "component_category": "storage",
+        "manufacturer": "Samsung",
+        "storage_capacity_gb": 2000
+      }
+    },
+    "locales": {
+      "fr-fr": {
+        "title": "Samsung 990 PRO 2 TB",
+        "image": {
+          "alt": "Samsung 990 PRO 2 TB"
+        },
+        "brand_attributes": {}
+      },
+      "de-de": {
+        "title": "Samsung 990 PRO 2 TB",
+        "image": {
+          "alt": "Samsung 990 PRO 2 TB"
+        },
+        "brand_attributes": {}
+      }
+    },
+    "publish": "preview"
+  }
+]

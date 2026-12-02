@@ -1,0 +1,122 @@
+{
+  "global_field": {
+    "title": "Editorial metadata",
+    "uid": "editorial_metadata",
+    "description": "Origin and review trail, used for agent-generated drafts (shared across stacks)",
+    "schema": [
+      {
+        "data_type": "text",
+        "display_name": "Origin",
+        "uid": "origin",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "human"
+            },
+            {
+              "value": "agent"
+            },
+            {
+              "value": "agent_edited"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "human",
+          "version": 3
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Brief reference (entry UID or URL)",
+        "uid": "brief_ref",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Reviewed by",
+        "uid": "reviewed_by",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "non_localizable": true
+      },
+      {
+        "data_type": "isodate",
+        "display_name": "Review date",
+        "uid": "review_date",
+        "mandatory": false,
+        "unique": false,
+        "multiple": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": {}
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Brand check",
+        "uid": "brand_check",
+        "display_type": "dropdown",
+        "enum": {
+          "advanced": false,
+          "choices": [
+            {
+              "value": "not_checked"
+            },
+            {
+              "value": "pass"
+            },
+            {
+              "value": "fail"
+            }
+          ]
+        },
+        "multiple": false,
+        "mandatory": false,
+        "unique": false,
+        "field_metadata": {
+          "description": "",
+          "default_value": "not_checked",
+          "version": 3
+        },
+        "non_localizable": true
+      },
+      {
+        "data_type": "text",
+        "display_name": "Brand check notes",
+        "uid": "brand_check_notes",
+        "field_metadata": {
+          "description": "",
+          "default_value": "",
+          "version": 3,
+          "multiline": true
+        },
+        "mandatory": false,
+        "unique": false,
+        "multiple": false
+      }
+    ]
+  }
+}

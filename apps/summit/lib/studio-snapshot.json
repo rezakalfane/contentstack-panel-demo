@@ -1,0 +1,1095 @@
+{
+ "taken_at": "2026-11-20T21:12:42.509438+00:00",
+ "sources": [
+  "Agent OS agents-api (agents, executions)",
+  "Contentstack Management API (editorial_brief, story, workflows)"
+ ],
+ "project": {
+  "name": "Summit Expedition Studio",
+  "id": "sample_id_001"
+ },
+ "brief": {
+  "uid": "sample_uid_001",
+  "title": "Wild Vanoise — Exploring Alpine Biodiversity Responsibly",
+  "region": "Parc national de la Vanoise, France",
+  "season": "summer",
+  "audience": "Mountain Explorers",
+  "theme": "Alpine biodiversity and responsible exploration",
+  "instructions": "Nature-focused story in SUMMIT's voice. Use only verifiable, sourced facts; flag unsupported claims. No real-time weather, trail access or safety conditions. Recommend only existing SUMMIT products by real name; do not invent specs or prices.",
+  "locales": [
+   "en-us",
+   "fr-fr",
+   "de-de"
+  ],
+  "status": "brief",
+  "generated_story": null,
+  "stage": "Draft",
+  "edit_url": "https://eu-app.contentstack.com/#!/stack/<stack_api_key>/content-type/editorial_brief/en-us/entry/sample_uid_001/edit"
+ },
+ "workflow": [
+  {
+   "name": "Expedition Editorial",
+   "stages": [
+    "Draft",
+    "Brand Check",
+    "Review",
+    "Approved"
+   ],
+   "content_types": [
+    "story",
+    "editorial_brief"
+   ]
+  }
+ ],
+ "agents": [
+  {
+   "title": "Conservation Guardian",
+   "version": 6,
+   "active": true,
+   "instruction_chars": 2711,
+   "tools": [
+    {
+     "name": "Get Single Entry",
+     "type": "action"
+    },
+    {
+     "name": "Set Entry Workflow",
+     "type": "action"
+    }
+   ]
+  },
+  {
+   "title": "Expedition Orchestrator",
+   "version": 6,
+   "active": true,
+   "instruction_chars": 2748,
+   "tools": [
+    {
+     "name": "Conservation Guardian",
+     "type": "agent"
+    },
+    {
+     "name": "Gear Specialist",
+     "type": "agent"
+    },
+    {
+     "name": "Localization Specialist",
+     "type": "agent"
+    },
+    {
+     "name": "Nature Researcher",
+     "type": "agent"
+    },
+    {
+     "name": "Nature Storyteller",
+     "type": "agent"
+    },
+    {
+     "name": "Get Single Entry",
+     "type": "action"
+    },
+    {
+     "name": "Update an Entry",
+     "type": "action"
+    }
+   ]
+  },
+  {
+   "title": "Gear Specialist",
+   "version": 3,
+   "active": true,
+   "instruction_chars": 2301,
+   "tools": [
+    {
+     "name": "Get All Entries by Content Type",
+     "type": "action"
+    }
+   ]
+  },
+  {
+   "title": "Localization Specialist",
+   "version": 6,
+   "active": true,
+   "instruction_chars": 1510,
+   "tools": [
+    {
+     "name": "Get Single Entry",
+     "type": "action"
+    },
+    {
+     "name": "Localize an Entry",
+     "type": "action"
+    },
+    {
+     "name": "Update an Entry",
+     "type": "action"
+    },
+    {
+     "name": "Set Entry Workflow",
+     "type": "action"
+    }
+   ]
+  },
+  {
+   "title": "Nature Researcher",
+   "version": 6,
+   "active": true,
+   "instruction_chars": 25176,
+   "tools": [
+    {
+     "name": "Fetch Web Page",
+     "type": "action"
+    }
+   ]
+  },
+  {
+   "title": "Nature Storyteller",
+   "version": 7,
+   "active": true,
+   "instruction_chars": 3033,
+   "tools": [
+    {
+     "name": "Create an Entry",
+     "type": "action"
+    },
+    {
+     "name": "Update an Entry",
+     "type": "action"
+    },
+    {
+     "name": "Get Single Entry",
+     "type": "action"
+    }
+   ]
+  }
+ ],
+ "executions": [
+  {
+   "execution_id": "sample_id_002",
+   "agent": "Gear Specialist",
+   "status": "success",
+   "started": "2026-11-20T18:27:02.479Z",
+   "duration_ms": 23861,
+   "agent_version": 1,
+   "task_status": "fully_completed",
+   "confidence": 82,
+   "tools": [
+    {
+     "name": "get_all_entries_by_content_type",
+     "status": "success",
+     "ms": 576
+    }
+   ],
+   "output_chars": 3547,
+   "output_text": "{\"recommendations\":[{\"name\":\"Summit Hike Pro Boots\",\"entry_uid\":\"sample_uid_002\",\"slug\":\"summit-hike-pro-boots\",\"price\":{\"price_amount\":189,\"price_currency\":\"EUR\"},\"taxonomies\":[{\"taxonomy_uid\":\"product_categories\",\"term_uid\":\"apparel\"},{\"taxonomy_uid\":\"activities\",\"term_uid\":\"hiking\"}],\"specifications\":{\"activities\":[\"hiking\"],\"capacity_liters\":\"no specification on record\",\"care\":\"no specification on record\",\"conditions\":\"no specification on record\",\"fit_notes\":\"no specification on record\",\"gear_checklist\":\"no specification on record\",\"gear_type\":\"footwear\",\"materials\":\"no specification on record\",\"season_rating\":\"no specification on record\",\"sleeps\":\"no specification on record\",\"temperature_rating_c\":\"no specification on record\",\"waterproof_rating_mm\":\"no specification on record\",\"weight_grams\":\"no specification on record\"},\"fit\":\"Footwear (gear_type: footwear) supports summer hiking-focused Mountain Explorers, aligning with the hiking activity taxonomy for responsible exploration on trails.\"},{\"name\":\"Summit Trail 35L Backpack\",\"entry_uid\":\"sample_uid_003\",\"slug\":\"summit-trail-35l-backpack\",\"price\":{\"price_amount\":159,\"price_currency\":\"EUR\"},\"taxonomies\":[{\"taxonomy_uid\":\"product_categories\",\"term_uid\":\"equipment\"},{\"taxonomy_uid\":\"activities\",\"term_uid\":\"hiking\"}],\"specifications\":{\"activities\":[\"hiking\"],\"capacity_liters\":35,\"gear_type\":\"backpack\"},\"fit\":\"A backpack with 35L capacity supports day-to-overnight summer hiking kit-carry for Mountain Explorers, matching the hiking activity taxonomy.\"},{\"name\":\"Summit Trail GPS Watch\",\"entry_uid\":\"sample_uid_004\",\"slug\":\"summit-trail-gps-watch\",\"price\":{\"price_amount\":349,\"price_currency\":\"EUR\"},\"taxonomies\":[{\"taxonomy_uid\":\"product_categories\",\"term_uid\":\"accessories\"}],\"specifications\":{\"gear_type\":\"wearable\"},\"fit\":\"A wearable GPS-focused product type (gear_type: wearable) is relevant to mountain navigation-focused exploration, complementing responsible route-finding without making any performance claims beyond the product type and name.\"},{\"name\":\"BaseCamp 3 Tent\",\"entry_uid\":\"sample_uid_005\",\"slug\":\"basecamp-3-tent\",\"price\":{\"price_amount\":349,\"price_currency\":\"EUR\"},\"taxonomies\":[{\"taxonomy_uid\":\"product_categories\",\"term_uid\":\"equipment\"},{\"taxonomy_uid\":\"activities\",\"term_uid\":\"camping\"}],\"specifications\":{\"activities\":[\"camping\"],\"gear_type\":\"shelter\",\"sleeps\":3},\"fit\":\"A shelter product (gear_type: shelter) with sleeps: 3 fits summer alpine camping-oriented exploration where overnights are part of the expedition theme.\"},{\"name\":\"Alpine Pro Shell Jacket\",\"entry_uid\":\"sample_uid_006\",\"slug\":\"alpine-pro-shell-jacket\",\"price\":{\"price_amount\":279,\"price_currency\":\"EUR\"},\"taxonomies\":[{\"taxonomy_uid\":\"product_categories\",\"term_uid\":\"apparel\"}],\"specifications\":{\"gear_type\":\"jacket\"},\"fit\":\"An outerwear layer (gear_type: jacket) is relevant for variable alpine conditions in summer for Mountain Explorers, without asserting specific protection features not recorded in the entry.\"}],\"excluded\":[],\"gaps\":[\"Summit Hike Pro Boots: capacity_liters is null\",\"Summit Hike Pro Boots: care is empty\",\"Summit Hike Pro Boots: conditions is empty\",\"Summit Hike Pro Boots: fit_notes is empty\",\"Summit Hike Pro Boots: gear_checklist is empty\",\"Summit Hike Pro Boots: materials is empty\",\"Summit Hike Pro Boots: season_rating is null\",\"Summit Hike Pro Boots: sleeps is null\",\"Summit Hike Pro Boots: temperature_rating_c is null\",\"Summit Hike Pro Boots: waterproof_rating_mm is null\",\"Summit Hike Pro Boots: weight_grams is null\"]}"
+  },
+  {
+   "execution_id": "sample_id_003",
+   "agent": "Nature Researcher",
+   "status": "failed",
+   "started": "2026-11-20T19:09:22.039Z",
+   "duration_ms": 157007,
+   "agent_version": 2,
+   "task_status": null,
+   "confidence": null,
+   "tools": [
+    {
+     "name": "fetch_web_page",
+     "status": "success",
+     "ms": 273
+    },
+    {
+     "name": "fetch_web_page",
+     "status": "success",
+     "ms": 255
+    },
+    {
+     "name": "fetch_web_page",
+     "status": "success",
+     "ms": 194
+    },
+    {
+     "name": "fetch_web_page",
+     "status": "success",
+     "ms": 207
+    },
+    {
+     "name": "fetch_web_page",
+     "status": "success",
+     "ms": 253
+    },
+    {
+     "name": "fetch_web_page",
+     "status": "success",
+     "ms": 217
+    },
+    {
+     "name": "fetch_web_page",
+     "status": "failed",
+     "ms": 497
+    },
+    {
+     "name": "fetch_web_page",
+     "status": "success",
+     "ms": 467
+    },
+    {
+     "name": "fetch_web_page",
+     "status": "success",
+     "ms": 379
+    },
+    {
+     "name": "fetch_web_page",
+     "status": "success",
+     "ms": 435
+    },
+    {
+     "name": "fetch_web_page",
+     "status": "success",
+     "ms": 420
+    },
+    {
+     "name": "fetch_web_page",
+     "status": "success",
+     "ms": 372
+    }
+   ],
+   "output_chars": 2,
+   "findings": [],
+   "unsupported": []
+  },
+  {
+   "execution_id": "sample_id_004",
+   "agent": "Nature Researcher",
+   "status": "failed",
+   "started": "2026-11-20T19:21:32.929Z",
+   "duration_ms": 76861,
+   "agent_version": 4,
+   "task_status": null,
+   "confidence": null,
+   "tools": [],
+   "output_chars": 2,
+   "findings": [],
+   "unsupported": []
+  },
+  {
+   "execution_id": "sample_id_005",
+   "agent": "Nature Researcher",
+   "status": "failed",
+   "started": "2026-11-20T19:26:14.893Z",
+   "duration_ms": 53243,
+   "agent_version": 5,
+   "task_status": null,
+   "confidence": null,
+   "tools": [],
+   "output_chars": 2,
+   "findings": [],
+   "unsupported": []
+  },
+  {
+   "execution_id": "sample_id_006",
+   "agent": "Nature Researcher (Copy)",
+   "status": "failed",
+   "started": "2026-11-20T19:31:22.719Z",
+   "duration_ms": 41553,
+   "agent_version": 1,
+   "task_status": null,
+   "confidence": null,
+   "tools": [],
+   "output_chars": 2,
+   "findings": [],
+   "unsupported": []
+  },
+  {
+   "execution_id": "sample_id_007",
+   "agent": "Nature Researcher (Copy)",
+   "status": "failed",
+   "started": "2026-11-20T19:37:43.179Z",
+   "duration_ms": 32148,
+   "agent_version": 2,
+   "task_status": null,
+   "confidence": null,
+   "tools": [],
+   "output_chars": 2,
+   "findings": [],
+   "unsupported": []
+  },
+  {
+   "execution_id": "sample_id_008",
+   "agent": "Nature Researcher",
+   "status": "success",
+   "started": "2026-11-20T19:46:50.051Z",
+   "duration_ms": 51402,
+   "agent_version": 6,
+   "task_status": "fully_completed",
+   "confidence": 86,
+   "tools": [],
+   "output_chars": 14658,
+   "findings": [
+    {
+     "topic": "ecosystems",
+     "scope": "vanoise",
+     "claim": "The park spans Savoie between the Tarentaise and Maurienne valleys and includes many high-mountain features such as numerous passes and glaciers, with about a hundred summits above 3,000 m.",
+     "source_title": "Overview and zones (Portail des parcs nationaux)",
+     "source_url": "https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise"
+    },
+    {
+     "topic": "conservation",
+     "scope": "vanoise",
+     "claim": "Parc national de la Vanoise was created in 1963 to safeguard the ibex (bouquetin), which was then threatened with extinction.",
+     "source_title": "Overview and zones (Portail des parcs nationaux)",
+     "source_url": "https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise"
+    },
+    {
+     "topic": "ecosystems",
+     "scope": "vanoise",
+     "claim": "The valleys of Bozel and Les Belleville, Haute Maurienne, and Haute Tarentaise are described as a mosaic of very diverse natural environments linked to complex geology.",
+     "source_title": "Overview and zones (Portail des parcs nationaux)",
+     "source_url": "https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise"
+    },
+    {
+     "topic": "wildlife",
+     "scope": "vanoise",
+     "claim": "The park reports about 2,860 plant species recorded, including 65 protected species such as 'chardon bleu' and 'cortuse de Matthiole'.",
+     "source_title": "Overview and zones (Portail des parcs nationaux)",
+     "source_url": "https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise"
+    },
+    {
+     "topic": "wildlife",
+     "scope": "vanoise",
+     "claim": "The park describes a diverse mountain fauna including ibex (bouquetins), chamois, mountain hares ('lièvres variables'), marmots, black grouse ('tétras-lyres'), and also foxes, martens ('fouines'), bats, plus 125 breeding bird species including bearded vulture ('gypaète barbu') and golden eagle.",
+     "source_title": "Overview and zones (Portail des parcs nationaux)",
+     "source_url": "https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise"
+    },
+    {
+     "topic": "responsible_activities",
+     "scope": "vanoise",
+     "claim": "The park indicates it has nearly 400 km of trails and is well-suited to hiking with a wide range of itineraries for all audiences.",
+     "source_title": "Overview and zones (Portail des parcs nationaux)",
+     "source_url": "https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise"
+    },
+    {
+     "topic": "responsible_activities",
+     "scope": "vanoise",
+     "claim": "The park manages a network of 16 modernized refuges, including 4 that are accessible to people with disabilities.",
+     "source_title": "Overview and zones (Portail des parcs nationaux)",
+     "source_url": "https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise"
+    },
+    {
+     "topic": "conservation",
+     "scope": "vanoise",
+     "claim": "The park states that leisure-activity development and climate change drive work on adapting visitor capacity, developing 'mobilites douces', and reducing impacts on fauna and flora.",
+     "source_title": "Overview and zones (Portail des parcs nationaux)",
+     "source_url": "https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise"
+    },
+    {
+     "topic": "conservation",
+     "scope": "vanoise",
+     "claim": "Since 2022, the park has deployed its roadmap 'Envie de Vanoise' to reactivate synergies between the park and communes through a partnership approach.",
+     "source_title": "Overview and zones (Portail des parcs nationaux)",
+     "source_url": "https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise"
+    },
+    {
+     "topic": "conservation",
+     "scope": "vanoise",
+     "claim": "The park is transboundary with Italy and is twinned with Gran Paradiso National Park, and the two contribute to the ALPARC network.",
+     "source_title": "Overview and zones (Portail des parcs nationaux)",
+     "source_url": "https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "In the 'coeur du Parc national', a specific regulation applies, and visitors are asked to behave respectfully toward people and nature as 'un invite discret'.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "The 'coeur' boundary is indicated on-site by panels and blue-white-red markers, where the blue side means you are inside and the red side means you are outside.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "On a trail that runs along the limit of the 'coeur du Parc', you are considered to be outside the core zone.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "The park states that outside the 'coeur', the decree does not add particular environmental regulation beyond rules already in force across national territory, while communes commit to partnership actions (for example limiting advertising and motorized traffic on tracks).",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "Dogs are forbidden in the 'coeur du Parc national', with exceptions for herd protection and herding dogs and dogs accompanying people with disabilities.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "In the 'coeur du Parc', hikers may bring a dog only if it is indispensable to a person with a disability, and the dog must be on a leash with stated documentation requirements.",
+     "source_title": "Randonnée et activités de pleine nature (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/randonnee-et-activites-de-pleine-nature"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "In the 'coeur du Parc national de la Vanoise', all animals are protected and hunting is prohibited.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "In the 'coeur', visitors must not pick or collect flowers, fruit, insects, or minerals.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "In the 'coeur', visitors must carry out all litter, and the park also asks refuge users to take waste down to the valley because refuges cannot manage large quantities.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "In the 'coeur', lighting a fire is forbidden.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "In the 'coeur', visitors must stay on marked paths and avoid cutting switchbacks, because off-trail passage causes erosion and can trample meadow and alpine pasture grass.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "The hiking guidance also instructs visitors to follow waymarking and stay on trails to preserve flora and the tranquility of fauna.",
+     "source_title": "Randonnée et activités de pleine nature (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/randonnee-et-activites-de-pleine-nature"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "In the 'coeur', bivouac is framed as an itinerant practice and the park asks hikers to plan nights near refuges where bivouac is possible, with mandatory reservation with the guardian and limited places.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "In the 'coeur' of Vanoise, national guidance states bivouac is in summer only from 19:00 to 08:00, only near certain refuges during summer guardianship, and with a reservation.",
+     "source_title": "Le bivouac (Portail des parcs nationaux)",
+     "source_url": "https://parcsnationaux.fr/votre-visite/bonnes-pratiques-et-activites/le-bivouac"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "national",
+     "claim": "The national portal distinguishes bivouac (one night, simple setup) from 'camping sauvage' and states that 'camping sauvage' is strictly forbidden in national parks.",
+     "source_title": "Le bivouac (Portail des parcs nationaux)",
+     "source_url": "https://parcsnationaux.fr/votre-visite/bonnes-pratiques-et-activites/le-bivouac"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "In the 'coeur', professional or commercial photo and sound capture (including commercial collaborations on social networks) is forbidden by the park decree, while amateur photography is allowed, with possible derogations granted by the director.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "In the 'coeur', visitors must not use objects or devices in the airspace for sport or leisure, and drones (motorized aircraft) are subject to a general ban on overflight below 1,000 m above ground unless authorized by the director.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "The park notes that zones and periods exist where non-motorized overflight is authorized below 1,000 m, as defined by the regulation.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    },
+    {
+     "topic": "visitor_rules",
+     "scope": "vanoise",
+     "claim": "In the 'coeur', visitors are asked not to disturb wildlife with noise, shouting, or sound devices to maintain quiet for fauna and other hikers.",
+     "source_title": "La réglementation dans le cœur du Parc (Parc national de la Vanoise)",
+     "source_url": "https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc"
+    }
+   ],
+   "unsupported": [
+    {
+     "claim": "Provide specific summer wildlife-viewing hotspots, times of day, and likelihood of seeing species.",
+     "reason": "The references list species presence but do not provide viewing locations, timing, or encounter probabilities."
+    },
+    {
+     "claim": "Give detailed guidance on altitude-lake bathing rules and whether swimming is allowed.",
+     "reason": "The 'Baignade' section explains sensitivity of alpine lakes but does not state an explicit allow/ban rule or conditions."
+    },
+    {
+     "claim": "Summarize the exact list of refuges where bivouac is permitted and the booking process details.",
+     "reason": "The core-zone rules mention a PDF and reservation requirement but do not list the specific refuges or procedures in the provided text."
+    },
+    {
+     "claim": "Provide the mapped boundaries and rules for the 'ZSM' zones for bearded vulture, including seasonal dates and restricted activities.",
+     "reason": "The references describe that ZSM mapping exists and that it defines what is possible, but do not provide the actual mapped rules or dates."
+    },
+    {
+     "claim": "Specify exactly which tracks allow motorized access and which pistes allow VTT riding in the 'coeur', with route names.",
+     "reason": "The references state prohibitions/exceptions and mention decrees/arretes, but the permitted track lists are not included in the provided text."
+    }
+   ]
+  },
+  {
+   "execution_id": "sample_id_009",
+   "agent": "Gear Specialist",
+   "status": "failed",
+   "started": "2026-11-20T20:40:03.877Z",
+   "duration_ms": 17704,
+   "agent_version": 2,
+   "task_status": null,
+   "confidence": null,
+   "tools": [
+    {
+     "name": "get_all_entries_by_content_type",
+     "status": "success",
+     "ms": 400
+    }
+   ],
+   "output_chars": 2,
+   "output_text": "{}"
+  },
+  {
+   "execution_id": "sample_id_010",
+   "agent": "Gear Specialist",
+   "status": "success",
+   "started": "2026-11-20T20:43:53.730Z",
+   "duration_ms": 14094,
+   "agent_version": 3,
+   "task_status": "fully_completed",
+   "confidence": 84,
+   "tools": [
+    {
+     "name": "get_all_entries_by_content_type",
+     "status": "success",
+     "ms": 357
+    }
+   ],
+   "output_chars": 3072,
+   "output_text": "recommendations:\n- name: Summit Hike Pro Boots\n  entry_uid: sample_uid_002\n  slug: summit-hike-pro-boots\n  price_amount: 189\n  price_currency: EUR\n  taxonomies:\n  - taxonomy_uid: product_categories; term_uid: apparel\n  - taxonomy_uid: activities; term_uid: hiking\n  specifications:\n  - activities: hiking\n  - care: no specification on record\n  - conditions: no specification on record\n  - fit_notes: no specification on record\n  - gear_checklist: no specification on record\n  - gear_type: footwear\n  - materials: no specification on record\n  fit: A summer Vanoise hiking brief aligns with a product whose recorded gear_type is footwear and whose recorded activities include hiking.\n\n- name: Summit Trail 35L Backpack\n  entry_uid: sample_uid_003\n  slug: summit-trail-35l-backpack\n  price_amount: 159\n  price_currency: EUR\n  taxonomies:\n  - taxonomy_uid: product_categories; term_uid: equipment\n  - taxonomy_uid: activities; term_uid: hiking\n  specifications:\n  - activities: hiking\n  - capacity_liters: 35\n  - gear_type: backpack\n  fit: A summer Mountain Explorers hiking brief aligns with a product whose recorded gear_type is backpack, recorded capacity_liters is 35, and recorded activities include hiking.\n\n- name: Summit Trail GPS Watch\n  entry_uid: sample_uid_004\n  slug: summit-trail-gps-watch\n  price_amount: 349\n  price_currency: EUR\n  taxonomies:\n  - taxonomy_uid: product_categories; term_uid: accessories\n  specifications:\n  - gear_type: wearable\n  fit: For responsible exploration themes that often pair with navigation/trackable accessories, this fits at the category level as an accessories product with recorded gear_type wearable.\n\n- name: Alpine Pro Shell Jacket\n  entry_uid: sample_uid_006\n  slug: alpine-pro-shell-jacket\n  price_amount: 279\n  price_currency: EUR\n  taxonomies:\n  - taxonomy_uid: product_categories; term_uid: apparel\n  specifications:\n  - gear_type: jacket\n  fit: For summer alpine conditions where an outer layer may be selected, this fits at the product-type level as apparel with recorded gear_type jacket.\n\nexcluded:\n- name: BaseCamp 3 Tent\n  reason: Brief is focused on summer alpine biodiversity and responsible exploration for Mountain Explorers (not explicitly camping); also, for shelters/camping gear in Parc national de la Vanoise, camping/bivouac rules must be checked in sourced material before recommending.\n\ngaps:\n- product: Summit Hike Pro Boots\n  missing:\n  - season_rating\n  - weight_grams\n  - materials\n  - conditions\n- product: Summit Trail 35L Backpack\n  missing:\n  - weight_grams\n  - materials\n  - conditions\n- product: Summit Trail GPS Watch\n  missing:\n  - activities\n  - conditions\n  - materials\n  - weight_grams\n- product: Alpine Pro Shell Jacket\n  missing:\n  - activities\n  - season_rating\n  - waterproof_rating_mm\n  - materials\n  - weight_grams\n  - conditions\n\nneeds_regulation_check:\n- If any shelter/camping gear is considered for Parc national de la Vanoise, verify current camping and bivouac rules from official/primary sources before recommending or positioning a tent for this trip.\n"
+  },
+  {
+   "execution_id": "sample_id_011",
+   "agent": "Nature Storyteller",
+   "status": "success",
+   "started": "2026-11-20T20:44:52.543Z",
+   "duration_ms": 42749,
+   "agent_version": 5,
+   "task_status": "fully_completed",
+   "confidence": 92,
+   "tools": [
+    {
+     "name": "get_single_entry",
+     "status": "success",
+     "ms": 582
+    },
+    {
+     "name": "get_a_single_content_type",
+     "status": "success",
+     "ms": 85
+    },
+    {
+     "name": "create_an_entry",
+     "status": "success",
+     "ms": 240
+    }
+   ],
+   "output_chars": 639,
+   "output_text": "story_entry_uid: sample_uid_007\n\ntitle: Wild Vanoise - Exploring Alpine Biodiversity Responsibly\n\nsources_used:\n- https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise\n- https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc\n- https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/randonnee-et-activites-de-pleine-nature\n- https://parcsnationaux.fr/votre-visite/bonnes-pratiques-et-activites/le-bivouac\n\nproducts_used:\n- Summit Hike Pro Boots\n- Summit Trail 35L Backpack\n- Summit Trail GPS Watch\n- Alpine Pro Shell Jacket\n\nchanges: none"
+  },
+  {
+   "execution_id": "sample_id_012",
+   "agent": "Conservation Guardian",
+   "status": "success",
+   "started": "2026-11-20T20:46:34.997Z",
+   "duration_ms": 11107,
+   "agent_version": 4,
+   "task_status": "fully_completed",
+   "confidence": 92,
+   "tools": [
+    {
+     "name": "get_single_entry",
+     "status": "success",
+     "ms": 176
+    },
+    {
+     "name": "set_entry_workflow",
+     "status": "success",
+     "ms": 150
+    }
+   ],
+   "output_chars": 46,
+   "review": {
+    "verdict": "PASS",
+    "checked_sentences": null,
+    "unsupported_count": null,
+    "issues": []
+   }
+  },
+  {
+   "execution_id": "sample_id_013",
+   "agent": "Conservation Guardian",
+   "status": "success",
+   "started": "2026-11-20T20:50:58.310Z",
+   "duration_ms": 53554,
+   "agent_version": 5,
+   "task_status": "fully_completed",
+   "confidence": 92,
+   "tools": [
+    {
+     "name": "get_single_entry",
+     "status": "success",
+     "ms": 142
+    }
+   ],
+   "output_chars": 18313,
+   "review": {
+    "verdict": "FAIL",
+    "checked_sentences": 33,
+    "unsupported_count": 12,
+    "issues": [
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "The park sits in Savoie between the Tarentaise and Maurienne valleys, and its map is stitched with high passes and glaciers, with around a hundred summits rising above 3,000 meters. citeturn0",
+      "problem": "Contains leftover citation marker text (cite turn digits)."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "Vanoise was created in 1963 to safeguard the ibex, or bouquetin, at a time when the species was threatened with extinction. citeturn0",
+      "problem": "Contains leftover citation marker text (cite turn digits)."
+     },
+     {
+      "severity": "high",
+      "category": "unsupported_fact",
+      "quote": "That origin story still shows in the park’s priorities today: conserve habitats first, then welcome visitors as careful guests.",
+      "problem": "States current park priorities/order ('conserve habitats first, then welcome visitors') not present in the approved findings."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "Its valleys and high basins are described as a mosaic of very diverse natural environments linked to complex geology. citeturn0",
+      "problem": "Contains leftover citation marker text (cite turn digits)."
+     },
+     {
+      "severity": "high",
+      "category": "unsupported_fact",
+      "quote": "On a summer hike you can move through several ecological neighborhoods in a single day:",
+      "problem": "Implies a typical hiking experience (several ecological zones in one day) not stated in approved findings."
+     },
+     {
+      "severity": "high",
+      "category": "unsupported_fact",
+      "quote": "Valley and slope habitats where human villages and pasture edges meet wilder ground.",
+      "problem": "Specific habitat characterization (villages, pasture edges meeting wild ground) not in approved findings."
+     },
+     {
+      "severity": "high",
+      "category": "unsupported_fact",
+      "quote": "These lower elevations often act as corridors between protected core areas and the surrounding communes.",
+      "problem": "Ecological corridor claim is not supported by approved sources."
+     },
+     {
+      "severity": "high",
+      "category": "unsupported_fact",
+      "quote": "Alpine meadows and pastures where grasses and flowering plants are vulnerable to trampling and erosion when feet stray off track.",
+      "problem": "Generalized ecological vulnerability claim goes beyond the approved rule text (which mentions erosion and trampling of meadow and alpine pasture grass when off-trail/cutting switchbacks)."
+     },
+     {
+      "severity": "high",
+      "category": "unsupported_fact",
+      "quote": "High passes and glaciated landscapes that hold snow late into the season and concentrate travel onto a few durable lines.",
+      "problem": "'Hold snow late into the season' and 'concentrate travel' are not in the approved findings."
+     },
+     {
+      "severity": "high",
+      "category": "unsupported_fact",
+      "quote": "Because these zones are stacked tightly, the way you travel matters as much as where you travel.",
+      "problem": "Interpretive generalization not stated in approved findings."
+     },
+     {
+      "severity": "high",
+      "category": "unsupported_fact",
+      "quote": "A bootprint across a wet meadow or a shortcut through a switchback can last longer than a summer.",
+      "problem": "Impact duration claim is not supported."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "(In the core zone, the park explicitly notes that off-trail passage and cutting switchbacks causes erosion and can trample meadow and alpine pasture grass.) citeturn0turn0",
+      "problem": "Contains leftover citation marker text and duplicated marker formatting."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "The park reports about 2,860 plant species recorded, including 65 protected species, with examples such as chardon bleu and the cortuse de Matthiole. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "Above the cliffs and forest edges, the park notes 125 breeding bird species, and names raptors such as the bearded vulture (gypaete barbu) and golden eagle. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "high",
+      "category": "unsupported_fact",
+      "quote": "Treat every encounter as a bonus, and give wildlife the space to keep feeding, resting, and moving.",
+      "problem": "Wildlife behavioral framing (feeding/resting/moving) is not explicitly stated in approved findings."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "Vanoise contains a protected core zone called the coeur du Parc national. A specific regulation applies there, and visitors are asked to behave respectfully toward people and nature as an invite discret, a discreet guest. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "The park explains that the core boundary is indicated on site by panels and blue white red markers: the blue side means you are inside, and the red side means you are outside. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "If a trail runs along the limit of the core zone, you are considered to be outside the core zone. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "In the core, visitors must stay on marked paths and avoid cutting switchbacks to limit erosion and protect vegetation. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "The park’s hiking guidance also tells visitors to follow waymarking and stay on trails to preserve flora and the tranquility of fauna. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "In the core zone, all animals are protected and hunting is prohibited. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "Visitors must not pick or collect flowers, fruit, insects, or minerals. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "high",
+      "category": "unsupported_fact",
+      "quote": "If you are learning alpine plants, treat identification as a visual practice: observe, photograph, and move on.",
+      "problem": "Practical advice not stated in approved findings."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "In the core, visitors must carry out all litter. The park also asks refuge users to take waste down to the valley because refuges cannot manage large quantities. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "high",
+      "category": "unsupported_fact",
+      "quote": "Pack a small extra bag and assume that even compostable scraps will not disappear quickly at altitude.",
+      "problem": "Advice and decomposition-rate claim not supported."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "Lighting a fire is forbidden in the core zone. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "high",
+      "category": "unsupported_fact",
+      "quote": "Sound carries far in steep terrain,",
+      "problem": "Generalization about sound propagation not in approved findings."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "...the park asks visitors not to disturb wildlife with noise, shouting, or sound devices to maintain quiet for fauna and for other hikers. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "In the core, visitors must not use objects or devices in the airspace for sport or leisure, and drones (motorized aircraft) are subject to a general ban on overflight below 1,000 meters above ground unless authorized by the director. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "The park also states that professional or commercial photo and sound capture... is forbidden... while amateur photography is allowed... citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "Dogs are forbidden in the core zone, with exceptions for herd protection and herding dogs and dogs accompanying people with disabilities. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "...in the core, a hiker may bring a dog only if it is indispensable to a person with a disability, and the dog must be on a leash with documentation requirements... citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "...the park frames bivouac as an itinerant practice... mandatory reservation... limited places. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "National guidance also states that in the core of Vanoise, bivouac is in summer only from 19:00 to 08:00... citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "The national portal distinguishes bivouac... from camping sauvage and states that camping sauvage is strictly forbidden in national parks. citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "medium",
+      "category": "leftover_markers",
+      "quote": "The park indicates it has nearly 400 km of trails and is well-suited to hiking... citeturn0",
+      "problem": "Contains leftover citation marker text."
+     },
+     {
+      "severity": "high",
+      "category": "product_capability",
+      "quote": "Summit Trail GPS Watch (gear type: wearable). Use it to log your route and check time on long days, without relying on loud cues or external speakers.",
+      "problem": "Product capability/benefit claims (log your route; implication about speakers) are not allowed because Gear Specialist output only records gear_type wearable (no capabilities listed)."
+     },
+     {
+      "severity": "high",
+      "category": "product_capability",
+      "quote": "Alpine Pro Shell Jacket (gear type: jacket). An outer layer can be part of a summer alpine system when weather shifts, especially on high passes.",
+      "problem": "Implies performance/conditions suitability ('when weather shifts') not recorded in product fields."
+     },
+     {
+      "severity": "medium",
+      "category": "product_capability",
+      "quote": "Summit Hike Pro Boots... Choose a fit that lets you place each step accurately on marked paths.",
+      "problem": "Product benefit language not in allowed product fields."
+     },
+     {
+      "severity": "medium",
+      "category": "product_capability",
+      "quote": "Summit Trail 35L Backpack... A mid-sized pack helps you carry water, a spare layer, and your waste back down.",
+      "problem": "Product benefit language not in allowed product fields."
+     }
+    ]
+   }
+  },
+  {
+   "execution_id": "sample_id_014",
+   "agent": "Nature Storyteller",
+   "status": "success",
+   "started": "2026-11-20T20:52:26.791Z",
+   "duration_ms": 30726,
+   "agent_version": 6,
+   "task_status": "fully_completed",
+   "confidence": 92,
+   "tools": [
+    {
+     "name": "get_single_entry",
+     "status": "success",
+     "ms": 416
+    },
+    {
+     "name": "update_an_entry",
+     "status": "success",
+     "ms": 1048
+    }
+   ],
+   "output_chars": 1605,
+   "output_text": "story_entry_uid: sample_uid_007\ntitle: Wild Vanoise — Exploring Alpine Biodiversity Responsibly\nsources_used:\n- https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise\n- https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc\n- https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/randonnee-et-activites-de-pleine-nature\n- https://parcsnationaux.fr/votre-visite/bonnes-pratiques-et-activites/le-bivouac\nproducts_used:\n- Summit Hike Pro Boots\n- Summit Trail 35L Backpack\n- Summit Trail GPS Watch\n- Alpine Pro Shell Jacket\nchanges:\n- Removed all leftover citation markers (the text 'cite' followed by 'turn' and digits) from the body.\n- Deleted or rewrote every Guardian-flagged unsupported sentence, including: inferred park priority ordering, the 'single day ecological neighborhoods' framing, corridor/ecological stacking claims, snow-late/route-concentration claims, impact-duration claim, and unsourced plant-ID and compostable-scraps advice.\n- Tightened the off-trail/switchback section to only the sourced rule language about erosion and trampling meadow and alpine pasture grass.\n- Rewrote the gear section to list each product using only recorded fields (name, gear_type, capacity where recorded, activities where recorded, and price), removing all capability/benefit language.\n- Set the entry title to exactly: Wild Vanoise — Exploring Alpine Biodiversity Responsibly.\n- Preserved the existing Sources section, related_products references, and taxonomies (destinations: alps; activities: hiking)."
+  },
+  {
+   "execution_id": "sample_id_015",
+   "agent": "Conservation Guardian",
+   "status": "blocked",
+   "started": "2026-11-20T20:53:26.141Z",
+   "duration_ms": 8956,
+   "agent_version": 5,
+   "task_status": "blocked",
+   "confidence": 32,
+   "tools": [
+    {
+     "name": "get_single_entry",
+     "status": "failed",
+     "ms": 188
+    }
+   ],
+   "output_chars": 743,
+   "review": {
+    "verdict": null,
+    "checked_sentences": null,
+    "unsupported_count": null,
+    "issues": []
+   }
+  },
+  {
+   "execution_id": "sample_id_016",
+   "agent": "Conservation Guardian",
+   "status": "failed",
+   "started": "2026-11-20T20:58:32.704Z",
+   "duration_ms": 11570,
+   "agent_version": 6,
+   "task_status": null,
+   "confidence": null,
+   "tools": [
+    {
+     "name": "get_single_entry",
+     "status": "success",
+     "ms": 228
+    },
+    {
+     "name": "set_entry_workflow",
+     "status": "success",
+     "ms": 151
+    }
+   ],
+   "output_chars": 137,
+   "review": {
+    "verdict": "PASS",
+    "checked_sentences": 26,
+    "unsupported_count": 0,
+    "issues": []
+   }
+  },
+  {
+   "execution_id": "sample_id_017",
+   "agent": "Localization Specialist",
+   "status": "success",
+   "started": "2026-11-20T20:59:21.104Z",
+   "duration_ms": 72138,
+   "agent_version": 6,
+   "task_status": "fully_completed",
+   "confidence": 86,
+   "tools": [
+    {
+     "name": "get_all_languages",
+     "status": "success",
+     "ms": 118
+    },
+    {
+     "name": "get_a_single_content_type",
+     "status": "success",
+     "ms": 67
+    },
+    {
+     "name": "get_single_entry",
+     "status": "success",
+     "ms": 167
+    },
+    {
+     "name": "localize_an_entry",
+     "status": "success",
+     "ms": 182
+    },
+    {
+     "name": "localize_an_entry",
+     "status": "success",
+     "ms": 185
+    },
+    {
+     "name": "set_entry_workflow",
+     "status": "success",
+     "ms": 119
+    }
+   ],
+   "output_chars": 761,
+   "output_text": "fr_fr: done\n\nde_de: done\n\nworkflow_stage: Review\n\nnotes:\n- Confirmed both target locales exist in stack (fr-fr, de-de).\n- Localized entry sample_uid_007 into fr-fr and de-de in branch main (draft), updating the requested fields: title, kicker, summary, body, and cta.label (cta present but label is empty in the source; left empty in both locales).\n- Preserved exactly as requested: Parc national de la Vanoise and other place names, species names (including French names already in the text), product names (Summit Hike Pro Boots, Summit Trail 35L Backpack, Summit Trail GPS Watch, Alpine Pro Shell Jacket), prices, all source URLs, and the Sources section structure.\n- Did not modify editorial_brief.\n- Set workflow stage to Review (sample_uid_008)."
+  }
+ ],
+ "story": {
+  "en-us": {
+   "locale": "en-us",
+   "title": "Wild Vanoise — Exploring Alpine Biodiversity Responsibly",
+   "kicker": "NATURE · RESPONSIBLE EXPLORATION",
+   "summary": "In France’s Parc national de la Vanoise, summer walking routes cross a mosaic of alpine environments shaped by complex geology, from valley forests to high passes and glaciers. This guide focuses on what lives here, and on small, practical choices that help keep the park quiet, clean, and resilient.",
+   "body": "In summer, Parc national de la Vanoise reads like a field notebook written in stone and ice. The park sits in Savoie between the Tarentaise and Maurienne valleys, and its map is stitched with high passes and glaciers, with around a hundred summits rising above 3,000 meters.\n\nVanoise was created in 1963 to safeguard the ibex, or bouquetin, at a time when the species was threatened with extinction.\n\n## Habitats: a mosaic of very diverse natural environments\nThe valleys of Bozel and Les Belleville, Haute Maurienne, and Haute Tarentaise are described as a mosaic of very diverse natural environments linked to complex geology.\n\n## Wildlife: what the park says lives here\nThe park reports about 2,860 plant species recorded, including 65 protected species such as chardon bleu and cortuse de Matthiole.\n\nThe park describes a diverse mountain fauna including ibex (bouquetins), chamois, mountain hares (lievres variables), marmots, black grouse (tetras-lyres), and also foxes, martens (fouines), bats, plus 125 breeding bird species including bearded vulture (gypaete barbu) and golden eagle.\n\nThis is intentionally not a promise of sightings. The park’s pages confirm presence and diversity, not where or when you will see animals.\n\n## Responsible practice in Vanoise: core-zone rules you can follow on foot\nVanoise contains a protected core zone called the coeur du Parc national. A specific regulation applies there, and visitors are asked to behave respectfully toward people and nature as un invite discret, a discreet guest.\n\n### Know when you are inside the core\nThe park explains that the core boundary is indicated on site by panels and blue white red markers: the blue side means you are inside, and the red side means you are outside.\n\nOn a trail that runs along the limit of the coeur du Parc, you are considered to be outside the core zone.\n\n### Stay on marked paths\nIn the core, visitors must stay on marked paths and avoid cutting switchbacks, because off-trail passage causes erosion and can trample meadow and alpine pasture grass. The hiking guidance also instructs visitors to follow waymarking and stay on trails to preserve flora and the tranquility of fauna.\n\n### Leave wild things where they are\nIn the coeur du Parc national de la Vanoise, all animals are protected and hunting is prohibited. Visitors must not pick or collect flowers, fruit, insects, or minerals.\n\n### Carry out what you carry in\nIn the coeur, visitors must carry out all litter, and the park also asks refuge users to take waste down to the valley because refuges cannot manage large quantities.\n\n### Keep fire out of the core\nIn the coeur, lighting a fire is forbidden.\n\n### Quiet, drones, and filming\nIn the coeur, visitors are asked not to disturb wildlife with noise, shouting, or sound devices to maintain quiet for fauna and other hikers.\n\nIn the coeur, visitors must not use objects or devices in the airspace for sport or leisure, and drones (motorized aircraft) are subject to a general ban on overflight below 1,000 m above ground unless authorized by the director. The park notes that zones and periods exist where non-motorized overflight is authorized below 1,000 m, as defined by the regulation.\n\nIn the coeur, professional or commercial photo and sound capture, including commercial collaborations on social networks, is forbidden by the park decree, while amateur photography is allowed, with possible derogations granted by the director.\n\n### Dogs\nDogs are forbidden in the coeur du Parc national, with exceptions for herd protection and herding dogs and dogs accompanying people with disabilities.\n\nIn the coeur du Parc, hikers may bring a dog only if it is indispensable to a person with a disability, and the dog must be on a leash with stated documentation requirements.\n\n### A note on overnighting: bivouac is framed and limited\nIn the coeur, bivouac is framed as an itinerant practice and the park asks hikers to plan nights near refuges where bivouac is possible, with mandatory reservation with the guardian and limited places.\n\nIn the coeur of Vanoise, national guidance states bivouac is in summer only from 19:00 to 08:00, only near certain refuges during summer guardianship, and with a reservation.\n\nThe national portal distinguishes bivouac (one night, simple setup) from camping sauvage and states that camping sauvage is strictly forbidden in national parks.\n\n## Gear: recorded product details\n- Summit Hike Pro Boots. Gear type: footwear. Activities: hiking. Price: 189 EUR.\n- Summit Trail 35L Backpack. Gear type: backpack. Capacity: 35 L. Activities: hiking. Price: 159 EUR.\n- Summit Trail GPS Watch. Gear type: wearable. Price: 349 EUR.\n- Alpine Pro Shell Jacket. Gear type: jacket. Price: 279 EUR.\n\n## Sources\n- https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise\n- https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc\n- https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/randonnee-et-activites-de-pleine-nature\n- https://parcsnationaux.fr/votre-visite/bonnes-pratiques-et-activites/le-bivouac\n",
+   "version": 2,
+   "stage": "Review",
+   "published": false,
+   "updated_at": "2026-11-20T20:52:50.522Z",
+   "related_products": [
+    "sample_uid_002",
+    "sample_uid_003",
+    "sample_uid_004",
+    "sample_uid_006"
+   ],
+   "edit_url": "https://eu-app.contentstack.com/#!/stack/<stack_api_key>/content-type/story/en-us/entry/sample_uid_007/edit"
+  },
+  "fr-fr": {
+   "locale": "fr-fr",
+   "title": "Vanoise sauvage - explorer la biodiversite alpine avec respect",
+   "kicker": "NATURE · EXPLORATION RESPONSABLE",
+   "summary": "Dans le Parc national de la Vanoise, en France, les itineraires d'ete traversent une mosaique d'environnements alpins faconnes par une geologie complexe, des forets de vallee aux cols d'altitude et aux glaciers. Ce guide se concentre sur ce qui vit ici, et sur des choix simples et concrets qui aident a garder le parc calme, propre et resilient.",
+   "body": "En ete, Parc national de la Vanoise se lit comme un carnet de terrain grave dans la pierre et la glace. Le parc se trouve en Savoie, entre les vallees de la Tarentaise et de la Maurienne, et sa carte est cousue de cols d'altitude et de glaciers, avec environ une centaine de sommets au-dessus de 3 000 metres.\n\nLa Vanoise a ete creee en 1963 pour proteger le bouquetin (ibex), a une epoque ou l'espece etait menacee d'extinction.\n\n## Habitats : une mosaique de milieux naturels tres divers\nLes vallees de Bozel et des Belleville, la Haute Maurienne et la Haute Tarentaise sont decrites comme une mosaique de milieux naturels tres divers, lies a une geologie complexe.\n\n## Faune et flore : ce que le parc dit abriter\nLe parc indique qu'environ 2 860 especes vegetales ont ete recensees, dont 65 especes protegees comme le chardon bleu et la cortuse de Matthiole.\n\nLe parc decrit une faune montagnarde diversifiee, notamment des ibex (bouquetins), des chamois, des lievres variables (mountain hares), des marmottes, des tetras-lyres (black grouse), ainsi que des renards, des fouines (martens), des chauves-souris, et 125 especes d'oiseaux nicheurs dont le gypaete barbu (bearded vulture) et l'aigle royal.\n\nIl ne s'agit volontairement pas d'une promesse d'observation. Les pages du parc confirment une presence et une diversite, pas ou et quand vous verrez des animaux.\n\n## Pratique responsable en Vanoise : des regles de coeur que l'on peut suivre a pied\nLa Vanoise comprend une zone centrale protegee, appelee le coeur du Parc national. Une reglementation specifique s'y applique, et il est demande aux visiteurs d'agir avec respect envers les personnes et la nature, en un invite discret, un hote discret.\n\n### Savoir quand vous etes dans le coeur\nLe parc explique que la limite du coeur est materialisee sur place par des panneaux et des balises bleu blanc rouge : le cote bleu indique que vous etes a l'interieur, et le cote rouge que vous etes a l'exterieur.\n\nSur un sentier qui longe la limite du coeur du Parc, vous etes considere comme etant hors du coeur.\n\n### Rester sur les sentiers balises\nDans le coeur, les visiteurs doivent rester sur les sentiers balises et eviter de couper les lacets, car le passage hors sentier provoque de l'erosion et peut pietiner les prairies et les herbes des alpages. Les conseils de randonnee indiquent aussi de suivre le balisage et de rester sur les chemins pour preserver la flore et la tranquillite de la faune.\n\n### Laisser le sauvage la ou il est\nDans le coeur du Parc national de la Vanoise, tous les animaux sont proteges et la chasse est interdite. Les visiteurs ne doivent pas cueillir ni ramasser de fleurs, de fruits, d'insectes ou de mineraux.\n\n### Redescendre ce que vous montez\nDans le coeur, les visiteurs doivent remporter tous leurs dechets, et le parc demande aussi aux usagers des refuges de redescendre leurs dechets dans la vallee, car les refuges ne peuvent pas gerer de grandes quantites.\n\n### Garder le feu hors du coeur\nDans le coeur, allumer un feu est interdit.\n\n### Calme, drones et prises de vue\nDans le coeur, il est demande aux visiteurs de ne pas deranger la faune par le bruit, les cris ou les appareils sonores, afin de maintenir le calme pour la faune et les autres randonneurs.\n\nDans le coeur, les visiteurs ne doivent pas utiliser d'objets ou d'appareils dans l'espace aerien a des fins sportives ou de loisir, et les drones (aeronefs motorises) font l'objet d'une interdiction generale de survol en dessous de 1 000 m au-dessus du sol, sauf autorisation du directeur. Le parc precise qu'il existe des zones et des periodes ou le survol non motorise est autorise en dessous de 1 000 m, comme defini par la reglementation.\n\nDans le coeur, les prises de vue photo et sonores a but professionnel ou commercial, y compris les collaborations commerciales sur les reseaux sociaux, sont interdites par l'arrete du parc, tandis que la photographie amateur est autorisee, avec d'eventuelles derogations accordees par le directeur.\n\n### Chiens\nLes chiens sont interdits dans le coeur du Parc national, avec des exceptions pour les chiens de protection de troupeaux et les chiens de conduite, ainsi que les chiens accompagnant les personnes en situation de handicap.\n\nDans le coeur du Parc, un randonneur ne peut amener un chien que s'il est indispensable a une personne en situation de handicap, et le chien doit etre tenu en laisse, avec des exigences de justificatifs indiquees.\n\n### A propos de la nuit : le bivouac est encadre et limite\nDans le coeur, le bivouac est encadre comme une pratique itinerante, et le parc demande aux randonneurs de prevoir des nuits pres des refuges ou le bivouac est possible, avec reservation obligatoire aupres du gardien et un nombre de places limite.\n\nDans le coeur de la Vanoise, les consignes nationales indiquent que le bivouac est possible en ete uniquement de 19:00 a 08:00, uniquement pres de certains refuges pendant le gardiennage estival, et avec une reservation.\n\nLe portail national distingue le bivouac (une nuit, installation simple) du camping sauvage, et indique que le camping sauvage est strictement interdit dans les parcs nationaux.\n\n## Equipement : details produits enregistres\n- Summit Hike Pro Boots. Type d'equipement : footwear. Activites : hiking. Prix : 189 EUR.\n- Summit Trail 35L Backpack. Type d'equipement : backpack. Capacite : 35 L. Activites : hiking. Prix : 159 EUR.\n- Summit Trail GPS Watch. Type d'equipement : wearable. Prix : 349 EUR.\n- Alpine Pro Shell Jacket. Type d'equipement : jacket. Prix : 279 EUR.\n\n## Sources\n- https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise\n- https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc\n- https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/randonnee-et-activites-de-pleine-nature\n- https://parcsnationaux.fr/votre-visite/bonnes-pratiques-et-activites/le-bivouac\n",
+   "version": 1,
+   "stage": "Draft",
+   "published": false,
+   "updated_at": "2026-11-20T21:00:00.496Z",
+   "related_products": [
+    "sample_uid_002",
+    "sample_uid_003",
+    "sample_uid_004",
+    "sample_uid_006"
+   ],
+   "edit_url": "https://eu-app.contentstack.com/#!/stack/<stack_api_key>/content-type/story/fr-fr/entry/sample_uid_007/edit"
+  },
+  "de-de": {
+   "locale": "de-de",
+   "title": "Wilde Vanoise - alpine Biodiversitat verantwortungsvoll entdecken",
+   "kicker": "NATUR · VERANTWORTUNGSVOLL UNTERWEGS",
+   "summary": "Im Parc national de la Vanoise in Frankreich fuhren Sommerwege durch ein Mosaik alpiner Lebensraume, gepragt von komplexer Geologie - von Waldern im Tal bis zu hohen Passen und Gletschern. Dieser Guide fokussiert darauf, was hier lebt, und auf kleine, praktische Entscheidungen, die helfen, den Park ruhig, sauber und widerstandsfahig zu halten.",
+   "body": "Im Sommer liest sich Parc national de la Vanoise wie ein Feldnotizbuch aus Stein und Eis. Der Park liegt in der Savoie zwischen den Talen der Tarentaise und der Maurienne, und seine Karte ist mit hohen Passen und Gletschern vernäht, mit rund hundert Gipfeln uber 3.000 Metern.\n\nDie Vanoise wurde 1963 geschaffen, um den ibex, oder bouquetin, zu schutzen - zu einer Zeit, als die Art vom Aussterben bedroht war.\n\n## Lebensraume: ein Mosaik sehr unterschiedlicher Naturraume\nDie Taler von Bozel und Les Belleville, die Haute Maurienne und die Haute Tarentaise werden als Mosaik sehr unterschiedlicher Naturraume beschrieben, verbunden durch eine komplexe Geologie.\n\n## Tierwelt: was der Park als hier vorkommend beschreibt\nDer Park berichtet von etwa 2.860 erfassten Pflanzenarten, darunter 65 geschutzte Arten wie chardon bleu und cortuse de Matthiole.\n\nDer Park beschreibt eine vielfaltige Bergfauna, darunter ibex (bouquetins), Gamsen, Schneehase (lievres variables), Murmeltiere, Birkhuhn (tetras-lyres) sowie Fuchse, Steinmarder (fouines), Fledermause und 125 brütende Vogelarten, darunter bartgeier (gypaete barbu) und Steinadler.\n\nDas ist bewusst kein Versprechen fur Sichtungen. Die Seiten des Parks bestatigen Vorkommen und Vielfalt - nicht, wo und wann Sie Tiere sehen werden.\n\n## Verantwortungsvolles Unterwegssein in der Vanoise: Regeln fur die Kernzone, die Sie zu Fuss umsetzen konnen\nDie Vanoise umfasst eine geschutzte Kernzone namens coeur du Parc national. Dort gilt eine eigene Regelung, und Besucher werden gebeten, Menschen und Natur respektvoll zu begegnen - als un invite discret, ein unaufdringlicher Gast.\n\n### Wissen, wann Sie im coeur sind\nDer Park erklart, dass die Grenze des coeur vor Ort durch Tafeln sowie blau-weiss-rote Markierungen angezeigt wird: Die blaue Seite bedeutet, dass Sie sich innerhalb befinden, und die rote Seite, dass Sie ausserhalb sind.\n\nAuf einem Weg, der entlang der Grenze des coeur du Parc verlauft, gelten Sie als ausserhalb der Kernzone.\n\n### Auf markierten Wegen bleiben\nIm coeur mussen Besucher auf markierten Wegen bleiben und Abkurzungen uber Serpentinen vermeiden, weil Querfeldeingehen Erosion verursacht und Wiesen- und Almgras zertreten kann. Die Wanderhinweise empfehlen ausserdem, der Markierung zu folgen und auf den Wegen zu bleiben, um Flora und die Ruhe der Fauna zu bewahren.\n\n### Wilde Dinge dort lassen, wo sie sind\nIm coeur du Parc national de la Vanoise sind alle Tiere geschutzt, und die Jagd ist verboten. Besucher durfen keine Blumen, Fruchte, Insekten oder Mineralien pflucken oder sammeln.\n\n### Alles wieder mitnehmen\nIm coeur mussen Besucher jeden Abfall wieder mitnehmen, und der Park bittet auch Nutzer von refuges, Abfall ins Tal hinunter zu nehmen, da refuges keine grossen Mengen bewaltigen konnen.\n\n### Kein Feuer in der Kernzone\nIm coeur ist das Entzunden eines Feuers verboten.\n\n### Ruhe, Drohnen und Aufnahmen\nIm coeur werden Besucher gebeten, Wildtiere nicht durch Larm, Schreien oder Tonquellen zu storen, damit es ruhig bleibt - fur die Fauna und fur andere Wandernde.\n\nIm coeur durfen Besucher keine Objekte oder Gerate im Luftraum zu Sport- oder Freizeitzwecken nutzen, und Drohnen (motorisierte Luftfahrzeuge) unterliegen einem allgemeinen Uberflugverbot unter 1.000 m uber Grund, sofern nicht durch den Direktor genehmigt. Der Park weist darauf hin, dass es Zonen und Zeitraume gibt, in denen nicht-motorisierter Uberflug unter 1.000 m zugelassen ist, wie in der Regelung festgelegt.\n\nIm coeur sind professionelle oder kommerzielle Foto- und Tonaufnahmen, einschliesslich kommerzieller Kooperationen in sozialen Netzwerken, laut Parkdekret verboten, wahrend Amateurfotografie erlaubt ist, mit moglichen Ausnahmen, die vom Direktor gewahrt werden.\n\n### Hunde\nHunde sind im coeur du Parc national verboten, mit Ausnahmen fur Herdenschutzhunde und Hutehunde sowie Hunde, die Menschen mit Behinderungen begleiten.\n\nIm coeur du Parc darf ein Wanderer einen Hund nur mitbringen, wenn er fur eine Person mit Behinderung unentbehrlich ist, und der Hund muss an der Leine gefuhrt werden, mit angegebenen Nachweispflichten.\n\n### Hinweis zum Ubernachten: Bivouac ist geregelt und begrenzt\nIm coeur ist bivouac als itinerante Praxis geregelt, und der Park bittet Wandernde, Nachte in der Nahe von refuges zu planen, wo bivouac moglich ist - mit verpflichtender Reservierung beim guardian und begrenzten Platzen.\n\nIm coeur der Vanoise geben nationale Hinweise an, dass bivouac im Sommer nur von 19:00 bis 08:00 erlaubt ist, nur in der Nahe bestimmter refuges wahrend der Sommerbewirtschaftung und mit Reservierung.\n\nDas nationale Portal unterscheidet bivouac (eine Nacht, einfacher Aufbau) von camping sauvage und stellt fest, dass camping sauvage in Nationalparks strikt verboten ist.\n\n## Ausrustung: erfasste Produktdetails\n- Summit Hike Pro Boots. Gear type: footwear. Activities: hiking. Price: 189 EUR.\n- Summit Trail 35L Backpack. Gear type: backpack. Capacity: 35 L. Activities: hiking. Price: 159 EUR.\n- Summit Trail GPS Watch. Gear type: wearable. Price: 349 EUR.\n- Alpine Pro Shell Jacket. Gear type: jacket. Price: 279 EUR.\n\n## Sources\n- https://parcsnationaux.fr/qui-sommes-nous/les-11-parcs-nationaux/parc-national-de-la-vanoise\n- https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/la-reglementation-dans-le-coeur-du-parc\n- https://vanoise-parcnational.fr/votre-visite/preparer-sa-visite/randonnee-et-activites-de-pleine-nature\n- https://parcsnationaux.fr/votre-visite/bonnes-pratiques-et-activites/le-bivouac\n",
+   "version": 1,
+   "stage": "Draft",
+   "published": false,
+   "updated_at": "2026-11-20T21:00:25.142Z",
+   "related_products": [
+    "sample_uid_002",
+    "sample_uid_003",
+    "sample_uid_004",
+    "sample_uid_006"
+   ],
+   "edit_url": "https://eu-app.contentstack.com/#!/stack/<stack_api_key>/content-type/story/de-de/entry/sample_uid_007/edit"
+  }
+ }
+}
